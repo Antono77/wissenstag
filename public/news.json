@@ -1,26 +1,681 @@
 {
- "stand": "2026-11-29T05:14:08.718Z",
+ "stand": "2026-11-29T10:58:14.552Z",
  "quellen": [
   {
    "name": "tagesschau",
    "seite": "https://www.tagesschau.de",
    "ok": true,
-   "anzahl": 28
+   "anzahl": 11
   },
   {
    "name": "ZDFheute",
    "seite": "https://www.zdfheute.de",
    "ok": true,
-   "anzahl": 175
+   "anzahl": 180
   },
   {
    "name": "Deutschlandfunk",
    "seite": "https://www.deutschlandfunk.de",
    "ok": true,
-   "anzahl": 21
+   "anzahl": 31
   }
  ],
  "meldungen": [
+  {
+   "id": "zdf-en1qhr",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Großeinsatz und Festnahmen nach Spiel",
+   "titel": "Razzia im Dynamo-Block - Klub mahnt Verhältnismäßigkeit an",
+   "text": "Nach dem Sieg von Dynamo Dresden gegen den FC St. Pauli gab es am Stadion eine große Razzia gegen Angehörige der \"Ultras Dynamo\". Der Klub bezweifelt die Verhältnismäßigkeit.",
+   "datum": "2026-11-29T10:38:00.000Z",
+   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/zweite-bundesliga-dresden-razzia-ultras-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1dxus66",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Bericht der Washington Post",
+   "titel": "Nutzte Iran Musks Starlink bei Angriffen auf US-Truppen?",
+   "text": "Die Washington Post berichtet, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll",
+   "datum": "2026-11-29T10:36:45.930Z",
+   "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/amerika/musk-iran-starlink-102.json",
+   "stichworte": [
+    "Elon Musk",
+    "Iran",
+    "Starlink",
+    "Iran-Krieg"
+   ]
+  },
+  {
+   "id": "zdf-1w0rm76",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Geteilter Gazastreifen",
+   "titel": "Angst an der \"Gelben Linie\" in Gaza",
+   "text": "Die \"Gelbe Linie\" teilt den Gazastreifen: Auf einer Seite kontrolliert die israelische Armee, auf der anderen die Hamas. Das Flüchtlingslager Dschabalia liegt direkt an der Linie.",
+   "datum": "2026-11-29T10:33:00.000Z",
+   "link": "https://www.zdfheute.de/video/gelbe-linie-gazastreifen-video-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-15i1wvf",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nach der Parlamentswahl",
+   "titel": "Israelischer Oppositionsführer Eisenkot und Netanjahu sprechen über Einheitsregierung",
+   "text": "In Israel ist der mit der Regierungsbildung beauftragte Oppositionsführer Eisenkot mit dem amtierenden Ministerpräsidenten Netanjahu zu Gesprächen über eine Einheitsregierung zusammengekommen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/israelischer-oppositionsfuehrer-eisenkot-und-netanjahu-sprechen-ueber-einheitsregierung-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-h7y8kp",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Spanien",
+   "titel": "Parlaments-Neuwahl hat begonnen - Ministerpräsident Sanchez droht der Machtverlust",
+   "text": "In Spanien hat die vorgezogene Parlamentswahl begonnen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/parlaments-neuwahl-hat-begonnen-ministerpraesident-sanchez-droht-der-machtverlust-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-13inxcx",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Vorgezogene Neuwahlen",
+   "titel": "Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht",
+   "text": "In Spanien wählen die Bürger heute ein neues Parlament. Die konservative Oppositionspartei Partido Popular und die rechtsgerichtete Vox liegen in Umfragen vorn. Ministerpräsident Sánchez von der sozialdemokratischen PSOE könnte sein Amt verlieren.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/worum-es-bei-der-heutigen-parlamentswahl-in-spanien-vor-allem-geht-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-txg8py",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Gesetzliche Altersvorsorge",
+   "titel": "SPD-Chef Klingbeil wirbt für Schweitzers Renten-Konzept",
+   "text": "Der SPD-Vorsitzende Klingbeil hat das Rentenreform-Konzept seines Parteikollegen, Arbeitsminister Schweitzer, gegen Kritik verteidigt.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/spd-chef-klingbeil-wirbt-fuer-schweitzers-renten-konzept-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-e6sodh",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nahost",
+   "titel": "Pakistan entsendet Truppen nach Saudi-Arabien.",
+   "text": "Pakistan entsendet Truppen nach Saudi-Arabien.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/pakistan-entsendet-truppen-nach-saudi-arabien-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-11x9cqx",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Welt-Aids-Tag",
+   "titel": "HIV-Neuinfektionen in Deutschland leicht gestiegen",
+   "text": "Die Zahl der Neuinfektionen mit HIV ist im vergangenen Jahr in Deutschland leicht gestiegen. Das Robert Koch-Institut schätzt sie auf 2.400. Das sind etwa 100 mehr Neuinfektionen als im Jahr zuvor, wie einem RKI-Bericht anlässlich des Welt-Aids-Tages am 1. Dezember zu entnehmen ist.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/hiv-neuinfektionen-in-deutschland-leicht-gestiegen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-xqh5hj",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Medienbericht",
+   "titel": "\"Washington Post\": Iran nutzte amerikanisches \"Starlink\"-Satellitensystem bei Angriffen auf US-Truppen",
+   "text": "Das iranische Militär hat einem Medienbericht zufolge den Satelliten-Internetdienst Starlink des amerikanischen Unternehmen \"SpaceX\" bei Angriffen auf US-Streitkräfte genutzt.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/washington-post-iran-nutzte-amerikanisches-starlink-satellitensystem-bei-angriffen-auf-us-truppen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-uhk0sl",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Bundesinnenminister",
+   "titel": "Dobrindt sieht angesichts von Spionage und Sabotage \"Schattenfront\" in Deutschland",
+   "text": "Bundesinnenminister Dobrindt warnt angesichts zunehmender Spionage- und Sabotageakte hierzulande vor einer sogenannten \"Schattenfront\".",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1khmf5f",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nach Parteitag",
+   "titel": "Breite Kritik am AfD-Beschluss des BSW",
+   "text": "Der BSW-Beschluss über eine punktuelle Zusammenarbeit mit der AfD stößt bei anderen Parteien auf Kritik. Die Grünen-Fraktionsvorsitzende im Bundestag, Haßelmann, sagte der Nachrichenagentur dpa, damit habe sich das BSW endgültig aus dem Spektrum der demokratischen Parteien hierzulande verabschiedet.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/breite-kritik-am-afd-beschluss-des-bsw-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1i383x0",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Popmusik",
+   "titel": "Beach-Boys-Mitgründer Mike Love ist tot",
+   "text": "In den USA ist der Mitgründer der Beach Boys, Mike Love, im Alter von 85 Jahren gestorben.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/beach-boys-mitgruender-mike-love-ist-tot-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-g7qdjc",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Georgien",
+   "titel": "Zehntausende demonstrieren für Annäherung an EU",
+   "text": "In Georgien haben zehntausende Anhänger der Opposition für eine Annäherung des Landes an die EU und gegen die pro-russische Regierung demonstriert.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-10gxyk",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Keine Häufchenkontrolle",
+   "titel": "Pläne für Hunde-Datenbank in Südtirol gestoppt",
+   "text": "Südtirol verzichtet auf eine geplante Datenbank, in der das Erbmaterial von mehr als 42.000 einheimischen Hunden gespeichert werden sollte. Eigentlich wollte die nördlichste Region Italiens mithilfe der Datenbank liegengebliebene Kothaufen zuordnen und die Hundebesitzer zur Kasse bitten.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/plaene-fuer-hunde-datenbank-in-suedtirol-gestoppt-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1xsuu6y",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Güterverkehr auf Wasserstraßen",
+   "titel": "Verkehrsminister Bilger (CDU) will zügigen Rhein-Ausbau",
+   "text": "Bundesverkehrsminister Bilger dringt zur Sicherung des Güterverkehrs auf ‌einen Ausbau ⁠des Rheins.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/verkehrsminister-bilger-cdu-will-zuegigen-rhein-ausbau-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-152swej",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Krieg",
+   "titel": "In der Nacht erneut ukrainische und russische Angriffe",
+   "text": "Russlands Flugabwehr hat in der Nacht hunderte ukrainische Drohnen abgefangen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/in-der-nacht-erneut-ukrainische-und-russische-angriffe-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-l5fd0f",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nahost",
+   "titel": "Israelische Armee tötet Palästinenser im Westjordanland",
+   "text": "Im Norden des besetzten Westjordanlands haben israelische Soldaten einen Palästinenser getötet.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/israelische-armee-toetet-palaestinenser-im-westjordanland-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1shmfd6",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Seefahrt",
+   "titel": "Somalische Piraten verlassen gekaperten Frachter",
+   "text": "Somalische Piraten haben einen vor der jemenitischen Küste gekaperten Frachter wieder verlassen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/somalische-piraten-verlassen-gekaperten-frachter-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1dpnewb",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Frankreich",
+   "titel": "Zehntausende Menschen demonstrieren für Frauenrechte und gegen hohe Lebenshaltungskosten",
+   "text": "In Frankreich haben sich erneut zehntausende Menschen an Protesten beteiligt.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/zehntausende-menschen-demonstrieren-fuer-frauenrechte-und-gegen-hohe-lebenshaltungskosten-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-l8gw6j",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Fußball-Bundesliga",
+   "titel": "Union Berlin trennt sich von Trainer Lustrinelli",
+   "text": "Fußball-Bundesligist Union Berlin hat sich von Trainer Mauro Lustrinelli getrennt.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/union-berlin-trennt-sich-von-trainer-lustrinelli-106.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1lndgkd",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Jemen",
+   "titel": "Huthi-Miliz meldet weitere Angriffe auf Saudi-Arabien",
+   "text": "Die pro-iranische Huthi-Miliz im Jemen hat nach eigenen Angaben weitere Ziele in Saudi-Arabien angegriffen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/huthi-miliz-meldet-weitere-angriffe-auf-saudi-arabien-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-16jn0wr",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Kalifornien",
+   "titel": "Erdbeben trifft Großraum um Los Angeles - Keine Berichte von Verletzten oder Schäden",
+   "text": "Das Erdbeben der Stärke 5,0 im Großraum Los Angeles ist offenbar ohne größere Folgen geblieben.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/erdbeben-trifft-grossraum-um-los-angeles-keine-berichte-von-verletzten-oder-schaeden-106.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1pxcxpf",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Fußball-Bundesliga",
+   "titel": "Paderborn schlägt Schalke mit 8:1 - Bayern spielt 0:0 in Hamburg",
+   "text": "In der Fußball-Bundesliga hat der SC Paderborn mit 8:1 gegen Schalke 04 gewonnen. Einen Kantersieg konnte auch der der 1. FC Köln verbuchen: Die Partie gegen den SV Elversberg endete 5:0.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/paderborn-schlaegt-schalke-mit-8-1-bayern-spielt-0-0-in-hamburg-106.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-19gz8wk",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Spanien",
+   "titel": "Parlaments-Neuwahl beginnt, Sanchez kämpft um Machterhalt",
+   "text": "In Spanien findet heute eine vorgezogene Parlamentswahl statt.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/parlaments-neuwahl-beginnt-sanchez-kaempft-um-machterhalt-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1fthz84",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Boxen",
+   "titel": "Schwergewichtler Agit Kabayel verteidigt WBC-Weltmeistertitel",
+   "text": "Der deutsche Profiboxer Agit Kabayel hat seinen WBC-Weltmeistertitel im Schwergewicht erfolgreich verteidigt.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/schwergewichtler-agit-kabayel-verteidigt-wbc-weltmeistertitel-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1q02i2d",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Referendum",
+   "titel": "Schweizer stimmen über Lockerung von Waffenexporten und Böllerverbot ab",
+   "text": "In der Schweiz stimmen die Bürgerinnen und Bürger heute über eine mögliche Lockerung der Exportbeschränkungen für Rüstungsgüter ab.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/schweizer-stimmen-ueber-lockerung-von-waffenexporten-und-boellerverbot-ab-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-qdw9vh",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Dachverband",
+   "titel": "Zentralrat der Juden in Deutschland wählt Präsidium",
+   "text": "Der Zentralrat der Juden in Deutschland wählt heute ein neues Präsidium.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/zentralrat-der-juden-in-deutschland-waehlt-praesidium-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1nm6c5p",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wohltätigkeit",
+   "titel": "Kirchliche Hilfswerke beginnen Spendenaktionen zur Weihnachtszeit",
+   "text": "Am heutigen ersten Advent beginnen die kirchlichen Hilfswerke ihre traditionellen Spendenaktionen zur Weihnachtszeit.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/kirchliche-hilfswerke-beginnen-spendenaktionen-zur-weihnachtszeit-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-10avkx3",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Afghanistan",
+   "titel": "Mindestens zehn Tote bei versehentlicher Sprengstoff-Explosion - bis zu 110 Verletzte",
+   "text": "In Afghanistan sind bei einer versehentlichen Explosion mindestens zehn Schüler ums Leben gekommen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/mindestens-zehn-tote-bei-versehentlicher-sprengstoff-explosion-bis-zu-110-verletzte-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-wrm6ft",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Interview der Woche",
+   "titel": "Energiekosten: Verbraucherzentrale Bundesverband für weitere Entlastungen",
+   "text": "Der Verbraucherzentrale Bundesverband fordert weitergehende Maßnahmen zur Entlastung der Bürger bei den Energiekosten. Die Vorständin des Bundesverbands, Pop, sagte im \"Interview der Woche\" des Deutschlandfunks, die von der Regierung beschlossene Stromsteuersenkung für alle sei zwar richtig, derzeit allerdings auf ein …",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/energiekosten-verbraucherzentrale-bundesverband-fuer-weitere-entlastungen-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-12xkys1",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Biathlon",
+   "titel": "Saison-Auftakt: Deutsches Team holt drei Podestplatzierungen",
+   "text": "Zum Auftakt der Biathlon-Saison hat das deutsche Team mehrere Podestplatzierungen erreicht. Das Duo in der Single-Mixed-Staffel mit Marlene Fichtner und Justus Strelow landete im finnischen Kontiolahti überraschend auf Platz zwei hinter dem Sieger Schweden.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/saison-auftakt-deutsches-team-holt-drei-podestplatzierungen-106.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-hl2y00",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Ultras Dynamo",
+   "titel": "Razzia gegen Fußball-Ultras in Dresden",
+   "text": "Die sächsische Polizei ist mit einer großangelegten Razzia direkt nach einem Zweitliga-Spiel von Dynamo Dresden gegen mutmaßliche Straftäter vorgegangen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/razzia-gegen-fussball-ultras-in-dresden-106.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-16vy6yo",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wetter",
+   "titel": "Im Südosten gebietsweise heiter, im Nordwesten etwas Regen, -2 bis +5 Grad",
+   "text": "Das Wetter: In der Südosthälfte abseits von zähen Nebel- und Hochnebelfeldern heiter, von Nordwesten her zunehmende Bewölkung. Im Westen und Nordwesten etwas Regen, langsam in die Landesmitte ausbreitend. Höchstwerte - 2 bis +5 Grad. Morgen im Westen zunehmend heiter mit Auflockerungen.",
+   "datum": "2026-11-29T10:32:47.000Z",
+   "link": "https://www.deutschlandfunk.de/im-suedosten-gebietsweise-heiter-im-nordwesten-etwas-regen-2-bis-5-grad-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1gjloao",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Fehler bei Heizkosten",
+   "titel": "Wenn Mieter zu viel zahlen müssen",
+   "text": "Falls trotz heruntergedrehter Heizung eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen.",
+   "datum": "2026-11-29T10:17:27.460Z",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/gesellschaft/heizkosten-abrechnung-mieter-100.json",
+   "stichworte": [
+    "Heizkosten"
+   ]
+  },
+  {
+   "id": "zdf-1dbrdyo",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Gelungener Auftakt in den Weltcup-Winter",
+   "titel": "Snowboard-Weltcup: Deutscher Teamsieg und Sensations-Podest",
+   "text": "Ein erfolgreicher Start in den Winter: Die Alpin-Boarder fahren beim Mixed-Team-Event im chinesischen Snow Ruyi zum Sieg. Auch ein deutscher Weltcup-Debütant darf feiern.",
+   "datum": "2026-11-29T10:12:10.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport/snowboard-weltcup-china-mixed-team-melanie-hochreiter-stefan-baumeister-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-91tz8l",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Entscheidung über Sánchez' Zukunft",
+   "titel": "Parlamentswahl in Spanien: Das sind die zentralen Fragen",
+   "text": "Verliert Ministerpräsident Sánchez sein Amt? Wird eine Rechtsaußen-Partei Teil der nächsten Regierung? Was sind die Themen? Die zentralen Fragen zur Wahl in Spanien.",
+   "datum": "2026-11-29T10:05:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/spanien-wahl-faq-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1s6d57u",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Migration übers Mittelmeer",
+   "titel": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+   "text": "Die Regierung in Athen macht Libyen Vorwürfe.",
+   "datum": "2026-11-29T10:00:15.982Z",
+   "link": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.json",
+   "stichworte": [
+    "Migration",
+    "Griechenland",
+    "Kreta"
+   ]
+  },
+  {
+   "id": "zdf-18y58cl",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Wintersport im Liveticker",
+   "titel": "Wintersport am Sonntag",
+   "text": "Ski Alpin, Biathlon, Skispringen, Langlauf und Nordische Kombination im Liveticker mit Ergebnissen, Weltcupständen und dem Kalender.",
+   "datum": "2026-11-29T09:56:00.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport-news-ergebnisse-liveticker-zeitplan-aktuell-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-tlmxca",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "SailGP",
+   "titel": "SailGP: Das Saisonfinale in Abu Dhabi",
+   "text": "SailGP live im Stream: Der abschließende Renntag beim Saisonfinale vor Abu Dhabi. Es kommentiert Kristin Recke. Experte: Felix van den Hövel.",
+   "datum": "2026-11-29T09:55:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/sail-gp-segeln-regatta-live-100/sailgp-2026-abu-dhabi-sonntag-livestream-live-100",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-wgppw7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+   "text": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
+   "datum": "2026-11-29T09:51:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1hfjvfw",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Newsticker",
+   "titel": "Schlagzeilen",
+   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+   "datum": "2026-11-29T09:50:00.000Z",
+   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-blz6m7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Aktuelles zum Krieg in der Ukraine",
+   "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+   "datum": "2026-11-29T09:50:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1yvj6k1",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Austritte beim BSW",
+   "titel": "Wie Sahra Wagenknecht Herrn Rudolph aus Sachsen verlor",
+   "text": "Mehr als 30 BSW-Mitglieder wollen aus Protest gegen den Rechtskurs der Partei austreten. Die Geschichte eines Enttäuschten.",
+   "datum": "2026-11-29T09:15:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1fabutq",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Protest in Georgien gegen Moskau-Nähe",
+   "titel": "\"Das wäre kein Leben, sondern einfach nur Horror\"",
+   "text": "Gegen eine Annäherung an Moskau sind in Georgien Zehntausende Menschen auf die Straße gegangen.",
+   "datum": "2026-11-29T09:14:56.568Z",
+   "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/georgien-proteste-172.json",
+   "stichworte": [
+    "Georgien",
+    "Proteste"
+   ]
+  },
+  {
+   "id": "zdf-azv4sm",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Satelliteninternet im Nahost-Konflikt",
+   "titel": "Elon Musk-Netzwerk: Iran nutzte wohl Starlink für Angriffe",
+   "text": "Nach Beginn des US-israelischen Angriffs hat Iran mithilfe von Starlink-Daten Gegenschläge gestartet. Das berichtet die \"Washington Post\" mit Berufung auf Insider.",
+   "datum": "2026-11-29T09:02:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-starlink-elon-musk-washington-post-usa-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-da5a6l",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Mögliche Rotationsregierung in Israel",
+   "titel": "Netanjahu würde Eisenkot den Vortritt lassen",
+   "text": "Netanjahu hat Eisenkot angeboten, dass er als Erster das Amt des Regierungschefs übernehmen könne.",
+   "datum": "2026-11-29T08:45:10.018Z",
+   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/nahost-israel-regierungsbildung-100.json",
+   "stichworte": [
+    "Israel",
+    "Netanjahu",
+    "Nahost-Konflikt",
+    "Regierungsbildung",
+    "Hamas"
+   ]
+  },
+  {
+   "id": "zdf-1kd6b8h",
+   "quelle": "ZDFheute",
+   "thema": "Wirtschaft",
+   "kontext": "Deutsche Firmen im Visier",
+   "titel": "Wie anfällig ist die Wirtschaft in Deutschland für Spionage?",
+   "text": "Der Fall Nvidia macht es deutlich: Technologisches Wissen ist ein Machtfaktor. Auch deutsche Unternehmen verfügen über wertvolles Know-how. Wer besonders im Visier ist.",
+   "datum": "2026-11-29T08:25:00.000Z",
+   "link": "https://www.zdfheute.de/wirtschaft/wirtschaftsspionage-deutschland-industrie-hacker-sicherheit-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1pp99cq",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Entwurf von Schweitzer",
+   "titel": "Klingbeil verteidigt Rentenkonzept als \"klugen Kompromiss\"",
+   "text": "Arbeitsminister Schweitzer hat für seinen Vorschlag Kritik geerntet. Vizekanzler Klingbeil stellt sich hinter ihn.",
+   "datum": "2026-11-29T08:08:24.235Z",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.json",
+   "stichworte": [
+    "Klingbeil",
+    "Schweitzer",
+    "Rentenreform",
+    "Rente"
+   ]
+  },
+  {
+   "id": "zdf-n7pfas",
+   "quelle": "ZDFheute",
+   "thema": "Panorama",
+   "kontext": "Abschied von einer legendären US-Stimme",
+   "titel": "Sound der 60er: Beach-Boys-Sänger Mike Love mit 85 gestorben",
+   "text": "\"Surfin’ USA\", \"California Girls\" - der Sound von Sommer, Strand und guter Laune machte die Beach Boys weltberühmt. Jetzt ist Sänger und Mitgründer Mike Love gestorben.",
+   "datum": "2026-11-29T08:07:00.000Z",
+   "link": "https://www.zdfheute.de/panorama/mike-love-beach-boys-tot-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1y3mx37",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Linke gegen Rechte",
+   "titel": "Kopf-an-Kopf-Rennen vor Spaniens Parlamentswahl",
+   "text": "Die Sozialisten von Pedro Sànchez und die Konservative liegen in Umfragen nahezu gleichauf. Für eine Mehrheit benötigen beide Lager Partner. Davon könnte Vox profitieren.",
+   "datum": "2026-11-29T07:46:00.000Z",
+   "link": "https://www.zdfheute.de/video/politik-spanien-vor-neuwahl-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1p0qbof",
+   "quelle": "ZDFheute",
+   "thema": "Wissen",
+   "kontext": "Die Wissens-Kolumne von NANO und Terra X",
+   "titel": "Waren die ersten Deutschen schwarz?",
+   "text": "Helle Haut ist in Europa jünger als gedacht. Wie Ernährung, zu wenig Sonne und zwei große Migrationsbewegungen das Aussehen der Menschen veränderten.",
+   "datum": "2026-11-29T07:19:00.000Z",
+   "link": "https://www.zdfheute.de/wissen/deutschland-archaeogenetik-terrax-nano-philipp-stockhammer-kolumne-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-12jvc0u",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Kommunalwahlen in Taiwan",
+   "titel": "Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+   "text": "Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen",
+   "datum": "2026-11-29T06:12:08.543Z",
+   "link": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/taiwan-wahlen-122.json",
+   "stichworte": [
+    "Taiwan",
+    "China"
+   ]
+  },
+  {
+   "id": "ts-1c4rm2r",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Vorgezogene Parlamentswahl",
+   "titel": "Was die Wahl in Spanien entscheiden könnte",
+   "text": "Die Menschen in Spanien wählen heute ein neues Parlament. Vier Themen sind wahlentscheidend.",
+   "datum": "2026-11-29T06:04:05.115Z",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/spanien-parlamentswahl-116.json",
+   "stichworte": [
+    "Spanien",
+    "Sánchez"
+   ]
+  },
+  {
+   "id": "zdf-127js98",
+   "quelle": "ZDFheute",
+   "thema": "Panorama",
+   "kontext": "Wetterwarnung am ersten Advent",
+   "titel": "Gefrierender Regen: Hier droht am Sonntag Glättegefahr",
+   "text": "Am Adventssonntag kann es in Teilen Deutschlands rutschig werden. Grund ist überfrierende Nässe, warnt der Deutsche Wetterdienst.",
+   "datum": "2026-11-29T05:53:00.000Z",
+   "link": "https://www.zdfheute.de/panorama/wetter-dwd-gefrierender-regen-glaette-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-zvynin",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Winterblüher für Garten und Balkon",
+   "titel": "Diese Pflanzen bringen bunte Blüten in die kalte Jahreszeit",
+   "text": "Schneeball, Zaubernuss oder Christrose - die Auswahl an Winterblühern ist überraschend groß. Warum sie ausgerechnet im Winter blühen und welche Arten sich für den Garten eignen.",
+   "datum": "2026-11-29T05:21:00.000Z",
+   "link": "https://www.zdfheute.de/ratgeber/winterblueher-pflanzen-winter-garten-balkon-christrose-heide-zaubernuss-100.html",
+   "stichworte": []
+  },
   {
    "id": "zdf-zifgv5",
    "quelle": "ZDFheute",
@@ -58,28 +713,6 @@
    ]
   },
   {
-   "id": "dlf-uhk0sl",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": null,
-   "titel": "Dobrindt sieht angesichts von Spionage und Sabotage \"Schattenfront\" in Deutschland",
-   "text": "Bundesinnenminister Dobrindt warnt angesichts zunehmender Spionage- und Sabotageakte vor einer sogenannten \"Schattenfront\".",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1khmf5f",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Nach Parteitag",
-   "titel": "Breite Kritik am AfD-Beschluss des BSW",
-   "text": "Der BSW-Beschluss zur einer Form von Zusammenarbeit mit der AfD stößt auf Kritik.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/breite-kritik-am-afd-beschluss-des-bsw-102.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-1w3w4c4",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -91,39 +724,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-1xsuu6y",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Güterverkehr auf Wasserstraßen",
-   "titel": "Verkehrsminister Bilger (CDU) will zügigen Rhein-Ausbau",
-   "text": "Bundesverkehrsminister Bilger dringt zur Sicherung des Güterverkehrs auf ‌einen Ausbau ⁠des Rheins.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/verkehrsminister-bilger-cdu-will-zuegigen-rhein-ausbau-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-g7qdjc",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Georgien",
-   "titel": "Zehntausende demonstrieren für Annäherung an EU",
-   "text": "In Georgien haben zehntausende Anhänger der Opposition für eine Annäherung des Landes an die EU und gegen die pro-russische Regierung demonstriert.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-l5fd0f",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Nahost",
-   "titel": "Israelische Armee tötet Palästinenser im Westjordanland",
-   "text": "Im Norden des besetzten Westjordanlands haben israelische Soldaten einen Palästinenser getötet.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/israelische-armee-toetet-palaestinenser-im-westjordanland-100.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-1bja94w",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -132,160 +732,6 @@
    "text": "Somalische Piraten haben den vor der jemenitischen Küste gekaperten Frachter wieder verlassen.",
    "datum": "2026-11-29T04:18:17.000Z",
    "link": "https://www.deutschlandfunk.de/somalische-piraten-kapern-frachter-vor-jemenitischer-kueste-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1dpnewb",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Frankreich",
-   "titel": "Zehntausende Menschen demonstrieren für Frauenrechte und gegen hohe Lebenshaltungskosten",
-   "text": "In Frankreich haben sich erneut zehntausende Menschen an Protesten beteiligt.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/zehntausende-menschen-demonstrieren-fuer-frauenrechte-und-gegen-hohe-lebenshaltungskosten-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1lndgkd",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Jemen",
-   "titel": "Huthi-Miliz meldet weitere Angriffe auf Saudi-Arabien",
-   "text": "Die pro-iranische Huthi-Miliz im Jemen hat nach eigenen Angaben weitere Ziele in Saudi-Arabien angegriffen.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/huthi-miliz-meldet-weitere-angriffe-auf-saudi-arabien-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-16jn0wr",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Kalifornien",
-   "titel": "Erdbeben trifft Großraum um Los Angeles - Keine Berichte von Verletzten oder Schäden",
-   "text": "Das Erdbeben der Stärke 5,0 im Großraum Los Angeles ist offenbar ohne größere Folgen geblieben.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/erdbeben-trifft-grossraum-um-los-angeles-keine-berichte-von-verletzten-oder-schaeden-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1pxcxpf",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Fußball-Bundesliga",
-   "titel": "Paderborn schlägt Schalke mit 8:1 - Bayern spielt 0:0 in Hamburg",
-   "text": "In der Fußball-Bundesliga hat der SC Paderborn mit 8:1 gegen Schalke 04 gewonnen. Einen Kantersieg konnte auch der der 1. FC Köln verbuchen: Die Partie gegen den SV Elversberg endete 5:0.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/paderborn-schlaegt-schalke-mit-8-1-bayern-spielt-0-0-in-hamburg-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-l8gw6j",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Fußball-Bundesliga",
-   "titel": "Union Berlin trennt sich von Trainer Lustrinelli",
-   "text": "Fußball-Bundesligist Union Berlin hat sich von Trainer Mauro Lustrinelli getrennt.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/union-berlin-trennt-sich-von-trainer-lustrinelli-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-19gz8wk",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Spanien",
-   "titel": "Parlaments-Neuwahl beginnt, Sanchez kämpft um Machterhalt",
-   "text": "In Spanien findet heute eine vorgezogene Parlamentswahl statt.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/parlaments-neuwahl-beginnt-sanchez-kaempft-um-machterhalt-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1q02i2d",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Referendum",
-   "titel": "Schweizer stimmen über Lockerung von Waffenexporten und Böllerverbot ab",
-   "text": "In der Schweiz stimmen die Bürgerinnen und Bürger heute über eine mögliche Lockerung der Exportbeschränkungen für Rüstungsgüter ab.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/schweizer-stimmen-ueber-lockerung-von-waffenexporten-und-boellerverbot-ab-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-qdw9vh",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Dachverband",
-   "titel": "Zentralrat der Juden in Deutschland wählt Präsidium",
-   "text": "Der Zentralrat der Juden in Deutschland wählt heute ein neues Präsidium.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/zentralrat-der-juden-in-deutschland-waehlt-praesidium-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1nm6c5p",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wohltätigkeit",
-   "titel": "Kirchliche Hilfswerke beginnen Spendenaktionen zur Weihnachtszeit",
-   "text": "Am heutigen ersten Advent beginnen die kirchlichen Hilfswerke ihre traditionellen Spendenaktionen zur Weihnachtszeit.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/kirchliche-hilfswerke-beginnen-spendenaktionen-zur-weihnachtszeit-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-10avkx3",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Afghanistan",
-   "titel": "Mindestens zehn Tote bei versehentlicher Sprengstoff-Explosion - bis zu 110 Verletzte",
-   "text": "In Afghanistan sind bei einer versehentlichen Explosion mindestens zehn Schüler ums Leben gekommen.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/mindestens-zehn-tote-bei-versehentlicher-sprengstoff-explosion-bis-zu-110-verletzte-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-wrm6ft",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Interview der Woche",
-   "titel": "Energiekosten: Verbraucherzentrale Bundesverband für weitere Entlastungen",
-   "text": "Der Verbraucherzentrale Bundesverband fordert weitergehende Maßnahmen zur Entlastung der Bürger bei den Energiekosten. Die Vorständin des Bundesverbands, Pop, sagte im \"Interview der Woche\" des Deutschlandfunks, die von der Regierung beschlossene Stromsteuersenkung für alle sei zwar richtig, derzeit allerdings auf ein …",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/energiekosten-verbraucherzentrale-bundesverband-fuer-weitere-entlastungen-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-12xkys1",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Biathlon",
-   "titel": "Saison-Auftakt: Deutsches Team holt drei Podestplatzierungen",
-   "text": "Zum Auftakt der Biathlon-Saison hat das deutsche Team mehrere Podestplatzierungen erreicht. Das Duo in der Single-Mixed-Staffel mit Marlene Fichtner und Justus Strelow landete im finnischen Kontiolahti überraschend auf Platz zwei hinter dem Sieger Schweden.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/saison-auftakt-deutsches-team-holt-drei-podestplatzierungen-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-hl2y00",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Ultras Dynamo",
-   "titel": "Razzia gegen Fußball-Ultras in Dresden",
-   "text": "Die sächsische Polizei ist mit einer großangelegten Razzia direkt nach einem Zweitliga-Spiel von Dynamo Dresden gegen mutmaßliche Straftäter vorgegangen.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/razzia-gegen-fussball-ultras-in-dresden-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-16vy6yo",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wetter",
-   "titel": "Im Südosten gebietsweise heiter, im Nordwesten etwas Regen, -2 bis +5 Grad",
-   "text": "Das Wetter: In der Südosthälfte abseits von zähen Nebel- und Hochnebelfeldern heiter, von Nordwesten her zunehmende Bewölkung. Im Westen und Nordwesten etwas Regen, langsam in die Landesmitte ausbreitend. Höchstwerte - 2 bis +5 Grad. Morgen im Westen zunehmend heiter mit Auflockerungen.",
-   "datum": "2026-11-29T04:18:17.000Z",
-   "link": "https://www.deutschlandfunk.de/im-suedosten-gebietsweise-heiter-im-nordwesten-etwas-regen-2-bis-5-grad-102.html",
    "stichworte": []
   },
   {
@@ -308,28 +754,10 @@
    "thema": "Sport",
    "kontext": "Southampton-Trainer und \"Spygate\"",
    "titel": "Eckert: \"Ein Stück weit weg, dass ich darüber lachen kann\"",
-   "text": "Tonda Eckert war der Shootingstar unter den Trainern auf der Insel, bis ein Regelverstoß ihn bremste. Im aktuellen Sportstudio spricht er über die Folgen und die Aufstiegschancen.",
+   "text": "Tonda Eckert war der Shootingstar unter den Trainern auf der Insel, bis ein Regelverstoß ihn bremste. Im aktuellen sportstudio spricht er über die Folgen und die Aufstiegschancen.",
    "datum": "2026-11-29T02:33:00.000Z",
    "link": "https://www.zdfheute.de/sport/fussball-tonda-eckert-sportstudio-fc-southampton-100.html",
    "stichworte": []
-  },
-  {
-   "id": "ts-da5a6l",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Mögliche Rotationsregierung in Israel",
-   "titel": "Netanjahu will Eisenkot den Vortritt lassen",
-   "text": "Netanjahu hat Eisenkot angeboten, dass er als Erster das Amt des Regierungschefs übernehmen könne.",
-   "datum": "2026-11-29T01:43:27.359Z",
-   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/asien/nahost-israel-regierungsbildung-100.json",
-   "stichworte": [
-    "Israel",
-    "Netanjahu",
-    "Nahost-Konflikt",
-    "Regierungsbildung",
-    "Hamas"
-   ]
   },
   {
    "id": "ts-l1bbio",
@@ -358,36 +786,14 @@
    "stichworte": []
   },
   {
-   "id": "zdf-1yvj6k1",
+   "id": "zdf-10t3we8",
    "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Austritte beim BSW",
-   "titel": "Wie Sahra Wagenknecht Herrn Rudolph aus Sachsen verlor",
-   "text": "Mehr als 30 BSW-Mitglieder wollen aus Protest gegen den Rechtskurs der Partei austreten. Die Geschichte eines Enttäuschten.",
-   "datum": "2026-11-28T22:59:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-wgppw7",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-   "text": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
-   "datum": "2026-11-28T22:29:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-blz6m7",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Aktuelles zum Krieg in der Ukraine",
-   "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-   "datum": "2026-11-28T22:28:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+   "thema": "Sport",
+   "kontext": "Vor großer Kulisse in Düsseldorf",
+   "titel": "Boxen: Kabayel verteidigt WM-Titel vor Megakulisse mühelos",
+   "text": "Agit Kabayel hat seinen WM-Titel im Schwergewichtsboxen erfolgreich verteidigt. Gegner Nelson Hysa hatte kaum eine Chance.",
+   "datum": "2026-11-28T23:07:00.000Z",
+   "link": "https://www.zdfheute.de/sport/boxen-agit-kabayel-wm-titel-verteidigt-100.html",
    "stichworte": []
   },
   {
@@ -564,6 +970,17 @@
    "stichworte": []
   },
   {
+   "id": "zdf-t1w3be",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Konservativen liegen vorn",
+   "titel": "Spanien: Sánchez kämpft um Wiederwahl",
+   "text": "Vor Spaniens vorgezogener Parlamentswahl liegen die Konservativen in Umfragen vorn. Sie schließen ein Bündnis mit der extremen Rechten nicht aus. Regierungschef Sánchez kämpft um sein Amt.",
+   "datum": "2026-11-28T18:00:00.000Z",
+   "link": "https://www.zdfheute.de/video/heute-nachrichten/spanien-sanchez-parlamentswahl-video-100.html",
+   "stichworte": []
+  },
+  {
    "id": "ts-7bqlum",
    "quelle": "tagesschau",
    "thema": "Wirtschaft",
@@ -607,17 +1024,6 @@
     "Heil",
     "Schwesig"
    ]
-  },
-  {
-   "id": "zdf-en1qhr",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Razzia nach Spiel gegen FC St. Pauli",
-   "titel": "Großer Polizeieinsatz gegen Dynamo-Ultras",
-   "text": "Nach dem Last-Minute-Sieg von Dynamo Dresden gegen den FC St. Pauli hat am Stadion eine große Razzia gegeben. Hintergrund sind Ermittlungen gegen Angehörige der \"Ultras Dynamo\".",
-   "datum": "2026-11-28T17:00:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/zweite-bundesliga-dresden-razzia-ultras-100.html",
-   "stichworte": []
   },
   {
    "id": "dlf-h9vqws",
@@ -967,17 +1373,6 @@
    ]
   },
   {
-   "id": "zdf-1hfjvfw",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Newsticker",
-   "titel": "Schlagzeilen",
-   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-   "datum": "2026-11-28T16:10:00.000Z",
-   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-19b52ij",
    "quelle": "ZDFheute",
    "thema": "Sport",
@@ -1140,17 +1535,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-127js98",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Wetterwarnung am ersten Advent",
-   "titel": "Gefrierender Regen: Hier droht am Sonntag Glättegefahr",
-   "text": "Am Adventssonntag kann es in Teilen Deutschlands rutschig werden. Grund ist überfrierende Nässe, warnt der Deutsche Wetterdienst.",
-   "datum": "2026-11-28T13:09:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/wetter-dwd-gefrierender-regen-glaette-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-1funq9z",
    "quelle": "tagesschau",
    "thema": "Inland",
@@ -1292,17 +1676,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-18y58cl",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Wintersport im Liveticker",
-   "titel": "Wintersport am Samstag",
-   "text": "Ski Alpin, Biathlon, Skispringen, Langlauf und Nordische Kombination im Liveticker mit Ergebnissen, Weltcupständen und dem Kalender.",
-   "datum": "2026-11-28T11:20:00.000Z",
-   "link": "https://www.zdfheute.de/sport/wintersport-news-ergebnisse-liveticker-zeitplan-aktuell-100.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-knu5qa",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -1311,116 +1684,6 @@
    "text": "Die deutsche Basketball-Nationalmannschaft hat sich für die Weltmeisterschaft im nächsten Jahr in Katar qualifiziert.",
    "datum": "2026-11-28T10:53:11.000Z",
    "link": "https://www.deutschlandfunk.de/titelverteidiger-deutsche-nationalmannschaft-der-maenner-fuer-wm-qualifiziert-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-dv0u8o",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Bundesparteitag in Dresden",
-   "titel": "BSW-Vorsitzender De Masi wirbt für eine sachbezogene Zusammenarbeit mit der AfD",
-   "text": "Im BSW wird über die Frage einer Zusammenarbeit mit der AfD gestritten. Der Vorsitzende De Masi warnte seine Partei vor einer Spaltung in dieser Frage. Er warb für eine sachbezogene Zusammenarbeit.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/bsw-vorsitzender-de-masi-wirbt-fuer-eine-sachbezogene-zusammenarbeit-mit-der-afd-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1ird15l",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Bundeskongress",
-   "titel": "Juso-Chef wirft SPD Orientierungs- und Mutlosigkeit vor",
-   "text": "Juso-Chef Türmer hat der SPD Orientierungs- und Mutlosigkeit vorgeworfen.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/juso-chef-wirft-spd-orientierungs-und-mutlosigkeit-vor-108.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-xp3i2f",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sozialpolitik",
-   "titel": "Bundesarbeitsminister Schweitzer verteidigt Entwurf für Rentenreform",
-   "text": "Bundesarbeitsminister Schweitzer hat seinen Entwurf für eine Rentenreform verteidigt. Der SPD-Politiker sprach in der ARD von einem tragfähigen Kompromissvorschlag. Auch seien die Gemeinsamkeiten in der schwarz-roten Koalition größer als die Unterschiede. Die Union hatte zuvor zurückhaltend reagiert.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/bundesarbeitsminister-schweitzer-verteidigt-entwurf-fuer-rentenreform-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-u79pmd",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Afghanistan",
-   "titel": "Mindestens sieben Tote bei Sprengstoff-Explosion - Ursache unbekannt",
-   "text": "In Afghanistan sind bei einer Explosion mindestens sieben Menschen ums Leben gekommen.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/mindestens-sieben-tote-bei-sprengstoff-explosion-ursache-unbekannt-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-6cnm68",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sicherheit",
-   "titel": "Flugbetrieb in Köln-Bonn nach Drohnensichtung gestoppt",
-   "text": "Eine Drohne hat den Betrieb am Flughafen Köln/Bonn für über zwei Stunden lahmgelegt.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/flugbetrieb-in-koeln-bonn-nach-drohnensichtung-gestoppt-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-cbm3sy",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sicherheit",
-   "titel": "\"Spiegel\": Proiranische Gruppe plante auch Anschlag auf Synagoge in Schweden",
-   "text": "Im Fall der mutmaßlichen Terrorgruppe, die einen Anschlag auf eine Kölner Synagoge geplant haben soll, gibt es offenbar auch eine Spur nach Schweden.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/spiegel-proiranische-gruppe-plante-auch-anschlag-auf-synagoge-in-schweden-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-ez34ee",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sicherheit",
-   "titel": "Ukraine ⁠will Waffenruhe im Schwarzen Meer zur Sicherung des Lebensmittelexports",
-   "text": "Die Ukraine ⁠strebt nach eigenen Angaben eine Waffenruhe im Schwarzen Meer zur Sicherung des Lebensmittelexports an.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/ukraine-will-waffenruhe-im-schwarzen-meer-zur-sicherung-des-lebensmittelexports-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1ruc3pi",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Neues Bündnis",
-   "titel": "Türkei ratifiziert Verteidigungspakt mit Saudi-Arabien und Pakistan",
-   "text": "Durch die Zustimmung des türkischen Präsidenten Erdogan ist das neue Verteidigungsabkommen des Landes mit Saudi-Arabien und Pakistan in Kraft getreten.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/tuerkei-ratifiziert-verteidigungspakt-mit-saudi-arabien-und-pakistan-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-dzai3z",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Hamburg",
-   "titel": "Sadistisches Online-Netzwerk: Höchststrafe für \"White Tiger\" beantragt",
-   "text": "Die Hamburger Staatsanwaltschaft fordert die Höchststrafe für den heute 22-Jährigen, der unter dem Namen \"White Tiger\" führendes Mitglied eines sadistischen Online-Netzwerks gewesen sein soll.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/sadistisches-online-netzwerk-hoechststrafe-fuer-white-tiger-beantragt-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-dcm3d",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wetter",
-   "titel": "Viel Nebel, sonnige Abschnitte im Westen, -2 bis +3 Grad",
-   "text": "Das Wetter: Sonnige Abschnitte vor allem im Westen, am Alpenrand und in Teilen der Osthälfte. Sonst gebietsweise ganztägig trüb durch Hochnebel. Höchstwerte -2 bis +3 Grad.",
-   "datum": "2026-11-28T10:53:11.000Z",
-   "link": "https://www.deutschlandfunk.de/viel-nebel-sonnige-abschnitte-im-westen-2-bis-3-grad-100.html",
    "stichworte": []
   },
   {
@@ -1439,7 +1702,7 @@
    "quelle": "ZDFheute",
    "thema": "Ausland",
    "kontext": "Premier Sánchez kämpft um Wiederwahl",
-   "titel": "Spanien vor historischem Machtwechsel?",
+   "titel": "Parlamentswahl in Spanien: Droht ein Rechtsruck im Land?",
    "text": "Die Konservativen gehen als Favorit in die spanischen Parlamentswahlen. Erstmals seit dem Ende der Diktatur könnten sie eine Allianz mit der extremen Rechten eingehen.",
    "datum": "2026-11-28T10:20:00.000Z",
    "link": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-sanchez-feijoo-extreme-rechte-100.html",
@@ -1539,17 +1802,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-15ft13x",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Nach Brandstiftung",
-   "titel": "Kehlsteinhaus: Nazi-Bau wird notdürftig renoviert",
-   "text": "Das Kehlsteinhaus am Obersalzberg in Berchtesgaden wird nach der Brandstiftung notdürftig renoviert. Warum der Wiederaufbau so schwierig ist.",
-   "datum": "2026-11-28T07:23:00.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-hitler-kehlsteinhaus-wiederaufbau-video-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-e51smm",
    "quelle": "tagesschau",
    "thema": "Wirtschaft",
@@ -1596,94 +1848,6 @@
    ]
   },
   {
-   "id": "zdf-1beui3i",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Schwergewichts-WM im Boxen",
-   "titel": "Agit Kabayel vor WM-Kampf: \"Es ist jetzt meine Ära\"",
-   "text": "Das erste Mal seit Max Schmeling verteidigt ein deutscher Boxer Samstag den WM-Titel im Schwergewicht. Mit einem Sieg will Agit Kabayel aus dem Schatten seines Vorgängers treten.",
-   "datum": "2026-11-28T05:33:00.000Z",
-   "link": "https://www.zdfheute.de/sport/boxen-wm-schwergewicht-agit-kabayel-vorbericht-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-fq04ww",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Spiele gegen Argentinien und Peru",
-   "titel": "Was sich die DFB-Frauen von den Tests in Südamerika erwarten",
-   "text": "Als Vorgeschmack auf die Bedingungen bei der WM 2027 in Brasilien reisen die deutschen Fußballerinnen nach Südamerika. Der erste Test steigt in der Nacht auf Montag in Argentinien.",
-   "datum": "2026-11-28T05:33:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-dfb-frauen-testspiele-suedamerika-berger-gwinn-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1wnyckk",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Vor Topspiel gegen Frankfurt",
-   "titel": "VfB-Keeper Seimen: \"Müssen eine Schippe drauflegen\"",
-   "text": "Mit einem Sieg im Topspiel gegen Eintracht Frankfurt kann der VfB Stuttgart an den Hessen vorbeiziehen. Doch dazu müsste er die notorische Abschlussschwäche abstellen.",
-   "datum": "2026-11-28T05:33:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-vfb-stuttgart-eintracht-frankfurt-vorbericht-dennis-seimen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1e6vr4y",
-   "quelle": "ZDFheute",
-   "thema": "Wirtschaft",
-   "kontext": "Nach dem Goldrausch",
-   "titel": "Goldpreis auf Tiefstand: Was Anleger jetzt wissen sollten",
-   "text": "Gold hat seit seinem Allzeithoch rund 38 Prozent seines Wertes verloren. In Krisenzeiten ist das Edelmetall normalerweise ein sicherer Hafen. Warum das diesmal nicht so ist.",
-   "datum": "2026-11-28T05:00:00.000Z",
-   "link": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-qeswr5",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Tierkauf gut vorbereiten",
-   "titel": "Haustier anschaffen: Was Sie vorher beachten sollten",
-   "text": "Hund, Katze oder Kaninchen: Die Bedürfnisse eines Haustieres müssen zur eigenen Lebenssituation passen. Eine Checkliste zeigt, welche Fragen es vor der Anschaffung zu klären gilt.",
-   "datum": "2026-11-28T04:24:00.000Z",
-   "link": "https://www.zdfheute.de/ratgeber/haustier-kaufen-hund-katze-tierheim-aoption-checkliste-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1393r4n",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "ZDFinfo Doku",
-   "titel": "Frankreichs Marine in Alarmbereitschaft",
-   "text": "Der französische Flugzeugträger \"Charles de Gaulle\" ist eine schwimmende Militärbasis. Die Ausbildung für den Einsatz auf See verlangt jungen Marinepiloten alles ab.",
-   "datum": "2026-11-28T04:00:00.000Z",
-   "link": "https://www.zdf.de/video/dokus/zdfinfo-der-neue-kalte-krieg-100/zdfinfo-der-neue-kalte-krieg-frankreichs-marine-in-alarmbereitschaft-100",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1l4mvza",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Erderwärmung",
-   "titel": "Umweltminister Schneider für Umbau an Rheins",
-   "text": "Bundesumweltminister Schneider plädiert angesichts des voranschreitenden Klimawandels für Änderungen am Rhein.",
-   "datum": "2026-11-28T03:43:02.000Z",
-   "link": "https://www.deutschlandfunk.de/umweltminister-schneider-fuer-umbau-an-rheins-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-hkxaxr",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Parteien",
-   "titel": "BSW-Parteitag in Dresden: Streit über Umgang mit der AfD",
-   "text": "Auf dem BSW-Bundesparteitag ringen die Delegierten über den künftigen Kurs.",
-   "datum": "2026-11-28T03:43:02.000Z",
-   "link": "https://www.deutschlandfunk.de/bsw-parteitag-in-dresden-streit-ueber-umgang-mit-der-afd-110.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-8g7yii",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1715,17 +1879,6 @@
    ]
   },
   {
-   "id": "zdf-15lncpp",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Nach Wetter-Chaos",
-   "titel": "New Yorker Thanksgiving-Parade in den Startlöchern",
-   "text": "Heftige Stürme hatten für eine Verschiebung der berühmten Parade gesorgt. Nun bereiten sich Tausende sich in New York auf den Nachholtermin vor.",
-   "datum": "2026-11-28T02:12:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/thanksgiving-parade-new-york-vorbereitungen-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-61eai8",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1740,17 +1893,6 @@
     "Durchsuchung",
     "Frankreich"
    ]
-  },
-  {
-   "id": "zdf-15wbazr",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Koalitionsstreit in Schwarz-Rot",
-   "titel": "Rente mit 63: Schweitzer plant Reform \"nicht ohne Schmerzen\"",
-   "text": "Mit seinem Konzept für die Rente hat SPD-Arbeitsminister Schweitzer die Union irritiert. Im ZDF-Interview verteidigt er die Pläne - und auch die Einschnitte bei der \"Rente mit 63\".",
-   "datum": "2026-11-27T23:01:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/alexander-schweitzer-rente-reform-vorschlag-spd-cdu-kritik-koalition-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1k0y2vm",
@@ -1768,39 +1910,6 @@
     "Schweitzer",
     "tagesthemen"
    ]
-  },
-  {
-   "id": "zdf-x08r2d",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Auftakt des 11. Bundesliga-Spieltags",
-   "titel": "Bremen mit furiosem Schlussspurt gegen Gladbach",
-   "text": "Borussia Mönchengladbach hat in Bremen den zweiten Saisonsieg vor Augen. Doch in der Schlussphase dreht Werder noch einmal auf und rettet einen Punkt.",
-   "datum": "2026-11-27T21:34:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-werder-bremen-borussia-moenchengladbach-spieltag-11-26-27-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1055gij",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Star-Aufgebot bei \"Wetten, dass..?\"",
-   "titel": "Die Gästeliste der Kaulitz-Brüder",
-   "text": "Am 5. Dezember moderieren Bill und Tom Kaulitz „Wetten, dass..?“. Jetzt steht fest, welche Prominenten alle in der Show zu Gast sein werden.",
-   "datum": "2026-11-27T21:00:00.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-wetten-dass-promi-gaeste-kaulitz-brueder-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-ff5w29",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Original \"Erika\" diente Nazi-Propaganda",
-   "titel": "Heino nutzt Text aus NS-Marschlied für neuen Song",
-   "text": "Heino hat sich für seinen neuen Song bei Liedgut aus der NS-Zeit bedient. Er verwende das Marschlied \"ohne jeden Kontext\", so ein Experte. Sein Management weist Kritik vehement ab.",
-   "datum": "2026-11-27T20:25:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/prominente/heino-erika-lied-text-ns-zeit-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1fwjoyd",
@@ -1865,117 +1974,6 @@
     "Stromsteuer",
     "Zuckersteuer",
     "Alkohol"
-   ]
-  },
-  {
-   "id": "ts-8qpng7",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Schiffsunglück vor Ibiza",
-   "titel": "Gefahr für Umwelt durch gekenterten Tanker gering",
-   "text": "Erste Erkenntnisse zeigen: Vom gekenterten Dieseltanker vor Ibiza scheint keine direkte Umweltgefahr auszugehen.",
-   "datum": "2026-11-27T15:03:21.689Z",
-   "link": "https://www.tagesschau.de/ausland/europa/tankerunglueck-ibiza-vorsichtige-entwarnung-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/tankerunglueck-ibiza-vorsichtige-entwarnung-100.json",
-   "stichworte": [
-    "Schiffsunglück",
-    "Ibiza",
-    "Umweltkatastrophe",
-    "Seenot"
-   ]
-  },
-  {
-   "id": "ts-1u7l6jx",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Vorwürfe der AfD-Chefin",
-   "titel": "Zentralrat der Juden reagiert scharf auf Weidel-Kritik",
-   "text": "Der Zentralrat positioniert sich klar gegen die AfD. Nun attackiert Parteichefin Weidel den Verband.",
-   "datum": "2026-11-27T14:13:55.958Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.json",
-   "stichworte": [
-    "AfD",
-    "Weidel",
-    "Zentralrat der Juden"
-   ]
-  },
-  {
-   "id": "ts-1e014d5",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Spionageverdacht",
-   "titel": "Früherer BND-Chef Hanning bleibt in Untersuchungshaft",
-   "text": "Die Festnahme des Ex-BND-Chefs hatte im Oktober international Schlagzeilen produziert.",
-   "datum": "2026-11-27T14:10:01.618Z",
-   "link": "https://www.tagesschau.de/inland/bnd-hanning-untersuchungshaft-spionageverdacht-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/bnd-hanning-untersuchungshaft-spionageverdacht-100.json",
-   "stichworte": [
-    "BND",
-    "Spionage-Vorwurf",
-    "August Hanning"
-   ]
-  },
-  {
-   "id": "ts-1hue2xp",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Bundeshaushalt beschlossen",
-   "titel": "So viel Geld bekommen die Ministerien 2027",
-   "text": "Der Bundestag hat den Haushalt für 2027 beschlossen. Wer profitiert, wer verliert?",
-   "datum": "2026-11-27T13:55:11.433Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/haushalt-2027-ueberblick-102.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/haushalt-2027-ueberblick-102.json",
-   "stichworte": [
-    "Haushalt"
-   ]
-  },
-  {
-   "id": "ts-1w08r5v",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Nach Rekord-Börsengang",
-   "titel": "Anthropics wilde erste Börsenwoche",
-   "text": "Der KI-Konzern Anthropic war mit großen Erwartungen an die Börse gegangen. Die erste Börsenwoche verlief dramatisch",
-   "datum": "2026-11-27T13:44:03.666Z",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.json",
-   "stichworte": [
-    "Anthropic",
-    "KI",
-    "Börsengang"
-   ]
-  },
-  {
-   "id": "ts-1nmrxvo",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Präsidentschaftswahl in Serbien",
-   "titel": "Studenten nominieren Chemieprofessor als Staatsoberhaupt",
-   "text": "Die Parlamentswahl im September hatten Serbiens Studentenliste bereits überraschend gewonnen.",
-   "datum": "2026-11-27T13:37:34.327Z",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-professor-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/serbien-praesidentschaftswahl-professor-100.json",
-   "stichworte": [
-    "Serbien",
-    "Vucic"
-   ]
-  },
-  {
-   "id": "ts-1sahisv",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Designierter nächster EZB-Chef",
-   "titel": "Eine Neubesetzung im Sinne Frankreichs",
-   "text": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron.",
-   "datum": "2026-11-27T13:20:03.721Z",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.json",
-   "stichworte": [
-    "Europäische Zentralbank",
-    "EZB",
-    "Geldpolitik",
-    "Inflation"
    ]
   }
  ]
