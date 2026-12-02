@@ -1,32 +1,959 @@
 {
- "stand": "2026-12-02T12:17:47.436Z",
+ "stand": "2026-12-02T18:00:03.890Z",
  "quellen": [
   {
    "name": "tagesschau",
    "seite": "https://www.tagesschau.de",
    "ok": true,
-   "anzahl": 20
+   "anzahl": 33
   },
   {
    "name": "ZDFheute",
    "seite": "https://www.zdfheute.de",
    "ok": true,
-   "anzahl": 183
+   "anzahl": 189
   },
   {
    "name": "Deutschlandfunk",
    "seite": "https://www.deutschlandfunk.de",
    "ok": true,
-   "anzahl": 31
+   "anzahl": 41
   }
  ],
  "meldungen": [
+  {
+   "id": "ts-xkii6c",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "Erholung geht weiter",
+   "titel": "DAX schließt erneut im Plus",
+   "text": "Nach dem schwachen November hat der deutsche Aktienmarkt wieder Fahrt aufgenommen.",
+   "datum": "2026-12-02T17:30:23.532Z",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.json",
+   "stichworte": [
+    "Marktbericht",
+    "Börse",
+    "DAX",
+    "Dow Jones",
+    "Aktien"
+   ]
+  },
+  {
+   "id": "dlf-7e1u8z",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Sicherheit",
+   "titel": "NATO-Generalsekretär Rutte: Kein Konsens im Bündnis, ob Polen über der Ukraine russische Raketen abwehren soll",
+   "text": "In der NATO gibt es derzeit kein Einvernehmen, ob Polen notfalls auch über der Ukraine russische Raketen abwehren soll. Das erklärte NATO-Generalsekretär Rutte in Brüssel nach einem Treffen mit den Außenministern des Verteidgungsbündnisses.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/nato-generalsekretaer-rutte-kein-konsens-im-buendnis-ob-polen-ueber-der-ukraine-russische-raketen-ab-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-47wtyo",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Ukrainekrieg",
+   "titel": "Russische Drohne stürzt nahe der deutschen Botschaft in Kiew ab",
+   "text": "Bei Luftangriffen auf die ukrainische Hauptstadt Kiew hat offenbar eine russische Drohne Teile der deutschen Botschaft beschädigt. Das Flugobjekt schlug in der Nähe des Botschaftsgebäudes ein.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/russische-drohne-stuerzt-nahe-der-deutschen-botschaft-in-kiew-ab-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1xnnkgx",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Herbstsitzung",
+   "titel": "Innenminister von Bund und Ländern beraten in Hamburg",
+   "text": "Die Innenminister von Bund und Ländern kommen in Hamburg zu ihrer Herbstsitzung zusammen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/innenminister-von-bund-und-laendern-beraten-in-hamburg-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-5sub5c",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Empfehlungen veröffentlicht",
+   "titel": "Deutscher Ethikrat sieht Pflege als \"Prüfstein unserer Gesellschaftspolitik\"",
+   "text": "Der Deutsche Ethikrat wirbt dafür, Pflege nicht nur als Kostenproblem der Sozialversicherung zu begreifen. Wer das tue, verkenne ihre Bedeutung, sagte die Sprecherin des Gremiums, Riedel, bei der Veröffentlichung einer Stellungsnahme zum Thema in Berlin. Auf mehr als 100 Seiten gibt der Ethikrat 31 Empfehlungen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/deutscher-ethikrat-sieht-pflege-als-pruefstein-unserer-gesellschaftspolitik-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-meacea",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Mehr Personal, mehr Bodycams",
+   "titel": "Deutsche Bahn: 45 Millionen mehr pro Jahr für die Sicherheit",
+   "text": "Die Deutsche Bahn will mehr Geld in die Sicherheit von Beschäftigten und Fahrgästen investieren. Wie DB-Personalvorstand Seiler bei einem Termin mit Bundesverkehrsminister Bilger mitteilte, soll das jährliche Budget dafür ab 2027 um 45 Millionen Euro auf dann 245 Millionen steigen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/deutsche-bahn-45-millionen-mehr-pro-jahr-fuer-die-sicherheit-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1hgm5x3",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Benzin und Diesel",
+   "titel": "Kritik am geplanten Spritpreisdeckel",
+   "text": "Die von der Bundesregierung verabschiedeten Regeln zum geplanten Spritpreisdeckel stoßen auf Kritik. Der Bundesverband Freier Tankstellen warnte vor wirtschaftlichen Risiken für unabhängige Tankstellenunternehmen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/kritik-am-geplanten-spritpreisdeckel-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-cq72a1",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Kraftstoff",
+   "titel": "Wie der neue Spritpreisdeckel funktionieren soll",
+   "text": "Der Tankrabatt läuft Ende Dezember aus. Ab Januar soll deshalb ein sogenannter Spritpreisdeckel starke Preissprünge an den Tankstellen begrenzen. Das Kabinett hat die Regelung auf den Weg gebracht. Wie funktioniert sie – und was bedeutet sie für Autofahrer? Ein Überblick.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-tvnvxm",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Kabinettsbeschluss",
+   "titel": "Geteiltes Echo auf Gesetzentwurf Gebäudetyp E - Hubig: \"Schallschutz so ausgeprägt, als seien wir ein Volk von Stepptänzern\"",
+   "text": "In Deutschland soll Bauen einfacher und damit auch günstiger werden. Das Bundeskabinett verabschiedete einen Gesetzentwurf zum sogenannten Gebäudetyp E. Die Reaktionen fallen unterschiedlich aus. So spricht etwa der Zentralverband Deutsches Baugewerbe von einem Schritt in die richtige Richtung.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/geteiltes-echo-auf-gesetzentwurf-gebaeudetyp-e-hubig-schallschutz-so-ausgepraegt-als-seien-wir-ein-v-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-12oqgkw",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Vorschlag der EU-Kommission",
+   "titel": "EU-Kommission will keine festen Füllziele mehr für Gasspeicher",
+   "text": "Die EU-Kommission will den europäischen Staaten künftig nicht mehr fest vorschreiben, wie viel Gas sie für den Winter vorhalten müssen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/eu-kommission-will-keine-festen-fuellziele-mehr-fuer-gasspeicher-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-z5nkbo",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Rechtsstreit",
+   "titel": "Grüne gegen Agrarminister Rainer: Bundesverfassungsgericht erklärt Organklage zur Aufhebung der Stoffstrombilanzverordnung für nicht zulässig",
+   "text": "Die Bundestagsfraktion von Bündnis 90/Die Grünen ist vor dem Bundesverfassungsgericht mit einer Organklage gegen das Bundesagrarministerium wegen der Aufhebung der Stoffstrombilanzverordnung gescheitert.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/gruene-gegen-agrarminister-rainer-bundesverfassungsgericht-erklaert-organklage-zur-aufhebung-der-sto-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-ybj9ii",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Deutschen Rentenversicherung",
+   "titel": "Immer mehr Menschen arbeiten neben vorzeitiger Rente",
+   "text": "Immer mehr Menschen arbeiten neben ihrer Altersrente – Hunderttausende auch bei vorzeitiger Rente.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/immer-mehr-menschen-arbeiten-neben-vorzeitiger-rente-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-e3xmt",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Medienbericht",
+   "titel": "Ex-CDU-Politiker Kurth soll Finanzminister in einer möglichen AfD-geführten Landesregierung in Sachsen-Anhalt werden",
+   "text": "Der ehemalige CDU-Politiker Kurth soll einem Medienbericht zufolge Finanzminister in einer möglichen AfD-geführten Landesregierung in Sachsen-Anhalt werden.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/ex-cdu-politiker-kurth-soll-finanzminister-in-einer-moeglichen-afd-gefuehrten-landesregierung-in-sac-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-jyah80",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Energie",
+   "titel": "Kenia beginnt mit kommerzieller Erdölförderung",
+   "text": "Kenia hat mit der kommerziellen Förderung von Erdöl begonnen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/kenia-beginnt-mit-kommerzieller-erdoelfoerderung-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1v5dwd5",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Kriminalität",
+   "titel": "Neue Festnahme bei Ermittlungen gegen Online-Sadisten: Rädelsführer gefasst",
+   "text": "In einem Ermittlungskomplex um Onlinesadisten hat die Bundesanwaltschaft einen weiteren Tatverdächtigen festnehmen lassen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/neue-festnahme-bei-ermittlungen-gegen-online-sadisten-raedelsfuehrer-gefasst-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-ipvwnx",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Sicherheitspolitik",
+   "titel": "Pentagon meldet chinesischen Waffentest im Weltraum",
+   "text": "China hat nach US-Angaben ein Waffensystem in der Erdumlaufbahn getestet. Der Vorfall zeige, dass der Weltraum zunehmend als Schauplatz militärischer Auseinandersetzungen betrachtet werde, erklärte das Pentagon in Washington. China entwickle Fähigkeiten, die die nationale Sicherheit der USA bedrohten.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/pentagon-meldet-chinesischen-waffentest-im-weltraum-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-dgccmm",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Baden-Württemberg",
+   "titel": "Umfrage unter Praxen: Fast die Hälfte will weniger Termine für Kassenpatienten anbieten",
+   "text": "Laut einer aktuellen Umfrage unter niedergelassenen Ärzten und Psychotherapeuten in Baden-Württemberg plant fast die Hälfte von ihnen, die Termine für Kassenpatienten zu reduzieren.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/umfrage-unter-praxen-fast-die-haelfte-will-weniger-termine-fuer-kassenpatienten-anbieten-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1t41v43",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "\"Orakel von Omaha\"",
+   "titel": "\"Wir haben eine Legende verloren\": US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
+   "text": "Schon zu Lebzeiten bekam er das Prädikat einer Legende: Der US-amerikanische Investor und Milliardär Warren Buffett ist im Alter von 96 Jahren gestorben. Das gab seine Investmentfirma \"Berkshire Hathaway\" bekannt. Buffett war einer der bekanntesten Investoren weltweit.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1wwaq17",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "USA",
+   "titel": "Weltweite Anerkennung nach Tod von Börsenlegende Warren Buffet",
+   "text": "International ist mit Anerkennung auf den Tod der US-Börsenlegende Warren Buffett reagiert worden.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/weltweite-anerkennung-nach-tod-von-boersenlegende-warren-buffet-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-gj3w2f",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "KI",
+   "titel": "Macron warnt vor Abhänigkeit von Nvidia",
+   "text": "Der französische Präsident Emmanuel Macron hat vor einer Abhängigkeit vom US-Techkonzern Nvidia gewarnt.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/macron-warnt-vor-abhaenigkeit-von-nvidia-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1c11q4o",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "USA",
+   "titel": "Alicia Keys tritt bei Super Bowl auf",
+   "text": "Die Sängerin Alicia Keys wird im kommenden Jahr beim Super Bowl auftreten.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/alicia-keys-tritt-bei-super-bowl-auf-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-sjaqo0",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Theater",
+   "titel": "Mehr als 40 Jahre beim Ohnsorg-Theater: Schauspielerin Ursula Hinrichs ist tot",
+   "text": "Die Schauspielerin Ursula Hinrichs ist im Alter von 91 Jahren gestorben.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/mehr-als-40-jahre-beim-ohnsorg-theater-schauspielerin-ursula-hinrichs-ist-tot-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-17ou6wd",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Milchstraße",
+   "titel": "ESA veröffentlicht 400 Terabyte Daten unter anderem zu ruhenden Schwarzen Löchern",
+   "text": "Die Europäische Weltraumorganisation ESA hat neue Daten zur Milchstraße veröffentlicht.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/esa-veroeffentlicht-400-terabyte-daten-unter-anderem-zu-ruhenden-schwarzen-loechern-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-mecdm4",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Australien, Luxemburg, Pakistan",
+   "titel": "Unser Blick in die Medien weltweit am 02.12.2026",
+   "text": "Heute mit diesen Themen: Als letzter australischer Bundesstaat hat nun auch Tasmanien einen Automaten für kostenlose HIV-Tests aufgestellt. In Luxemburg gibt es Kritik an einem möglichen Aus für das Dreisprachenmodell in der Sekundarstufe.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/unser-blick-in-die-medien-weltweit-am-02-12-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-19zvvv1",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Bundesinstitut für Bevölkerungsforschung",
+   "titel": "Geburtenanteil auf dem Land fällt auf tiefsten Stand seit 30 Jahren",
+   "text": "Wenn es um die Zahl der Kinder geht, verliert der ländliche Raum in Deutschland zunehmend an Bedeutung.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/geburtenanteil-auf-dem-land-faellt-auf-tiefsten-stand-seit-30-jahren-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1fohjnb",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": null,
+   "titel": "Papst verurteilt Angriffe auf Kirchen im Westjordanland als \"rassistisch\"",
+   "text": "Papst Leo XIV. hat die Angriffe radikaler israelischer Siedler auf christliche Gotteshäuser im Westjordanland als \"rassistisch\" verurteilt.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/papst-verurteilt-angriffe-auf-kirchen-im-westjordanland-als-rassistisch-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-cn94a2",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Brasilien",
+   "titel": "Zahl der Brände im Amazonasgebiet extrem gestiegen",
+   "text": "Die Zahl der Waldbrände im brasilianischen Amazonasgebiet ist im November auf den höchsten Stand seit 22 Jahren gestiegen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/zahl-der-braende-im-amazonasgebiet-extrem-gestiegen-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1v7ebs9",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Gesellschaft",
+   "titel": "Kältester November seit 25 Jahren: Wohnungslosenhilfe kritisiert Alkoholverbot an Bahnhöfen",
+   "text": "Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe hat auf die Folgen des seit Mitte Oktober bundesweit geltenden Alkoholverbots an Bahnhöfen hingewiesen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/kaeltester-november-seit-25-jahren-wohnungslosenhilfe-kritisiert-alkoholverbot-an-bahnhoefen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1day4n3",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Gesundheit",
+   "titel": "Ärztepräsident fordert Aus für \"Quengelzonen\" an Supermarktkassen",
+   "text": "Im Bemühen um gesunde Ernährung schlägt Bundesärztekammer-Präsident Reinhardt ein Ende gezielt platzierter Süßwaren im Kassenbereich von Supermärkten vor.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/aerztepraesident-fordert-aus-fuer-quengelzonen-an-supermarktkassen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-jsnip4",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Vereinte Nationen",
+   "titel": "Chinesische Küche, Baklava aus Aserbaidschan und der Türkei sowie Ka’ak Al-Quds ist immaterielles UNESCO-Kulturerbe",
+   "text": "Die chinesische Küche ist zum immateriellen Kulturerbe erklärt worden.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/chinesische-kueche-baklava-aus-aserbaidschan-und-der-tuerkei-sowie-ka-ak-al-quds-ist-immaterielles-u-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-18jzi7o",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Medienberichte",
+   "titel": "\"Der kleine Lord\", Ekel Alfred, \"Weihnachten bei den Hoppenstedts\" mit Warnhinweisen in ARD-Mediathek versehen",
+   "text": "Medienberichten zufolge gibt die ARD in ihrer Mediathek Warnhinweise vor der Ausstrahlung bestimmter Film- und Serienklassiker.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/der-kleine-lord-ekel-alfred-weihnachten-bei-den-hoppenstedts-mit-warnhinweisen-in-ard-mediathek-vers-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-wof6f9",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "KI und Internet",
+   "titel": "EU verbietet \"Nudifier-Apps\": Digitales Ausziehen beliebiger Personen ohne Zustimmung",
+   "text": "Ab heute sind in der Europäischen Union Online-Anwendungen verboten, mit denen sich Menschen auf Fotos ohne deren Zustimmung digital ausziehen lassen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/eu-verbietet-nudifier-apps-digitales-ausziehen-beliebiger-personen-ohne-zustimmung-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1aikbqm",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Rassismus-Debatte",
+   "titel": "\"John Wayne Airport\" wird wieder in \"Orange County Airport\" umbenannt",
+   "text": "Der John-Wayne-Flughafen im US-Bundesstaat Kalifornien wird umbenannt und erhält seinen alten Namen \"Orange County Airport\" zurück. Das beschloss der zuständige Bezirksrat mit drei zu zwei Stimmen. Ausschlaggebend waren auch rassistische und diskriminierende Äußerungen des Hollywoodstars.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/john-wayne-airport-wird-wieder-in-orange-county-airport-umbenannt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-df1ppv",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Krieg",
+   "titel": "Vereinigte Arabische Emirate ziehen sich aus Vermittlergruppe für den Sudan zurück",
+   "text": "Die Vereinigten Arabischen Emirate haben sich mit sofortiger Wirkung aus der Vermittlergruppe zur ⁠Beendigung des Krieges im ⁠Sudan zurückgezogen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/vereinigte-arabische-emirate-ziehen-sich-aus-vermittlergruppe-fuer-den-sudan-zurueck-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-semajs",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nachfolge von Guterres",
+   "titel": "Ecuadors Ex-Ministerin Espinosa zieht Kandidatur für UNO-Generalsekretärsamt zurück",
+   "text": "Die frühere Außenministerin Ecuadors, Espinosa, hat ihre Kandidatur für das Amt der UNO-Generalsekretärin zurückgezogen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/ecuadors-ex-ministerin-espinosa-zieht-kandidatur-fuer-uno-generalsekretaersamt-zurueck-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-195w3p9",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "USA",
+   "titel": "Unwetter in Südkalifornien: Rettung mit Hubschraubern und Booten",
+   "text": "Ein Sturm hat den Süden des US-Bundestaates Kalifornien mit massiven Regenfällen überzogen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/unwetter-in-suedkalifornien-rettung-mit-hubschraubern-und-booten-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-qfkn15",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Israel",
+   "titel": "Linken-Abgeordneter van Aken sieht internationale Stabilisierungstruppe für Gaza mit vorsichtigem Optimismus - und fordert mehr Druck aus Europa in dem Konflikt",
+   "text": "Der Bundestagsabgeordnete der Linken van Aken hat sich angesichts der geplanten Stationierung einer internationalen Stabilisierungstruppe im Gazastreifen vorsichtig optimistisch geäußert.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/linken-abgeordneter-van-aken-sieht-internationale-stabilisierungstruppe-fuer-gaza-mit-vorsichtigem-o-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-kwa2ui",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Koalition",
+   "titel": "Unionsfraktionschef Frei bestätigt: Gespräche über Rentenreform kurz vor der Einigung",
+   "text": "Unionsfraktionschef Frei hat Medienberichte bestätigt, wonach in der Koalition eine Einigung über die Rentenreform bevorsteht. Frei sagte am Abend im ZDF, zwar sei man noch in einer Phase intensiver Verhandlungen, doch befänden sich Union und SPD seiner Einschätzung nach \"auf der Zielgeraden.\"",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/unionsfraktionschef-frei-bestaetigt-gespraeche-ueber-rentenreform-kurz-vor-der-einigung-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1ya9ypt",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Primärversorgungssystem",
+   "titel": "Ärztepräsident Reinhardt hält Sanktionen für unnötige Zusatzarzttermine für denkbar",
+   "text": "Ärztepräsident Reinhardt hat sich dafür ausgesprochen, dass Patienten mittelfristig für eigens angestrebte Zusatzarzttermine einen Extrabetrag zahlen sollen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/aerztepraesident-reinhardt-haelt-sanktionen-fuer-unnoetige-zusatzarzttermine-fuer-denkbar-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-yy9lgu",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "USA",
+   "titel": "Nvidia-Chef Huang wird nach Anhörung im Kongress Naivität bezüglich Chinas vorgeworfen",
+   "text": "US-Kongressabgeordnete haben dem Chef des Chipherstellers Nvidia, Huang, Naivität bezüglich China vorgeworfen.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/nvidia-chef-huang-wird-nach-anhoerung-im-kongress-naivitaet-bezueglich-chinas-vorgeworfen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1tstb7d",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "\"Humboldt-Ranking\"",
+   "titel": "Auswertung: Ausländische Forscher zieht es vor allem nach Berlin und München",
+   "text": "Die großen Universitätsstädte Berlin und München sind auch weiterhin bevorzugte Orte von nach Deutschland kommenden Wissenschaftlern.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/auswertung-auslaendische-forscher-zieht-es-vor-allem-nach-berlin-und-muenchen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1tc4o1l",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wetter",
+   "titel": "Nachts vielfach regnerisch, örtlich Glatteis - +6 bis -6 Grad",
+   "text": "Das Wetter: Nachts im Norden und in der Mitte regnerisch, stellenweise Glatteisgefahr. Im Süden neblig-trüb. Tiefstwerte plus 6 Grad bis minus 6 Grad.",
+   "datum": "2026-12-02T17:25:38.000Z",
+   "link": "https://www.deutschlandfunk.de/nachts-vielfach-regnerisch-oertlich-glatteis-6-bis-6-grad-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1no9bij",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "USA unter Druck",
+   "titel": "Pentagon: China hat neue Waffe im Weltraum getestet",
+   "text": "China soll ein neues Waffensystem im All getestet haben. Die USA sehen darin eine Bedrohung ihrer Sicherheit und warnen vor einer zunehmenden Militarisierung des Weltraums.",
+   "datum": "2026-12-02T17:23:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-qwdppf",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Selenskyj: \"Hinterhältiger\" Terror",
+   "titel": "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+   "text": "In unmittelbarer Nähe der deutschen Botschaft in Kiew ist eine russische Drohne abgestürzt. Der ukrainische Präsident Selenskyj sprach von \"hinterhältigem\" Terror Russlands.",
+   "datum": "2026-12-02T17:11:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-uu3by7",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Eiseskälte in Bulgarien",
+   "titel": "Ohne Heizung und Warmwasser - Sofias Stromnetz vor Kollaps",
+   "text": "Bulgariens Fernwärmenetz ist marode, doch die Sanierung geht nur schleppend voran.",
+   "datum": "2026-12-02T17:09:04.261Z",
+   "link": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/bulgarien-krise-strom-fernwaerme-100.json",
+   "stichworte": [
+    "Bulgarien",
+    "Stromnetz",
+    "Fernwärme",
+    "Winter",
+    "Kälte"
+   ]
+  },
+  {
+   "id": "ts-hjwi0g",
+   "quelle": "tagesschau",
+   "thema": "Investigativ",
+   "kontext": "Pläne der Bundesregierung",
+   "titel": "Milliarden für die Weltraumbewaffnung",
+   "text": "Die Bundesregierung will im Eiltempo Offensivwaffen für den Weltraum beschaffen.",
+   "datum": "2026-12-02T17:00:09.901Z",
+   "link": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html",
+   "details": "https://www.tagesschau.de/api2u/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.json",
+   "stichworte": [
+    "Bundesregierung",
+    "Verteidigung",
+    "Weltall"
+   ]
+  },
+  {
+   "id": "zdf-1hfjvfw",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Newsticker",
+   "titel": "Schlagzeilen",
+   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+   "datum": "2026-12-02T17:00:00.000Z",
+   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-blz6m7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Aktuelles zum Krieg in der Ukraine",
+   "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+   "datum": "2026-12-02T17:00:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-zpr6vs",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Nato-Außenministertreffen",
+   "titel": "USA warnen eindringlich vor Eskalation des Ukraine-Kriegs",
+   "text": "Die USA sehen eine wachsende Gefahr, dass Russlands Krieg auf weitere Länder übergreift. Nato-Staaten beraten über Gegenmaßnahmen. Doch wie weit darf das Bündnis gehen?",
+   "datum": "2026-12-02T16:46:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/usa-warnung-ausweitung-ukraine-krieg-russland-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1qm1ve6",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Russlands Krieg gegen die Ukraine",
+   "titel": "Drohne schlägt vor deutscher Botschaft in Kiew ein",
+   "text": "Russland hat die Ukraine mit einer neuen Angriffswelle überzogen, eine Drohne schlug nahe der deutschen Botschaft ein",
+   "datum": "2026-12-02T16:43:26.368Z",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/ukraine-kiew-angriffe-114.json",
+   "stichworte": [
+    "Ukraine",
+    "Kiew",
+    "Russland"
+   ]
+  },
+  {
+   "id": "zdf-tpxuvp",
+   "quelle": "ZDFheute",
+   "thema": "Panorama",
+   "kontext": "Dokufilm über Tech-Hochstaplerin Holmes",
+   "titel": "\"You Can See Everything\": Berechtigter Hype um US-Kinohit?",
+   "text": "\"You Can See Everything\" begleitet die Tech-Betrügerin Elizabeth Holmes vor ihrem Haftantritt. Der Film mit besonderer Machart bricht Rekorde. Ein Oscar-Kandidat?",
+   "datum": "2026-12-02T16:42:00.000Z",
+   "link": "https://www.zdfheute.de/panorama/you-can-see-everything-kino-film-elizabeth-holmes-hype-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-c0zvw5",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Achtelfinale DFB-Pokal",
+   "titel": "Wer bleibt im Rennen? Leverkusen gegen Leipzig live",
+   "text": "Das ZDF überträgt die Achtelfinal-Partie des DFB-Pokals 2026/27 zwischen Bayer 04 Leverkusen und RB Leipzig.",
+   "datum": "2026-12-02T16:40:00.000Z",
+   "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/dfb-pokal-achtelfinale---bayer-04-leverkusen---rb-leipzig-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-19ddn4y",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Sturmtief mit Starkregen",
+   "titel": "Unwetter verschärft Not im Gazastreifen",
+   "text": "Unwetter sorgt in Gaza für überschwemmte Notunterkünfte, beschädigte Zelte und einsturzgefährdete Gebäude.",
+   "datum": "2026-12-02T16:24:08.978Z",
+   "link": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.json",
+   "stichworte": [
+    "Gaza",
+    "Flüchtlingslager",
+    "Unwetter",
+    "Überschwemmungen"
+   ]
+  },
+  {
+   "id": "ts-1qbjbxh",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Angriffe auf Kirchen im Westjordanland",
+   "titel": "\"Rassistische und anti-christliche Gewalt\"",
+   "text": "Mit scharfen Worten hat Papst Leo XIV. die Angriffe auf Kirchen und ein Kloster im Westjordanland angeprangert.",
+   "datum": "2026-12-02T16:03:38.730Z",
+   "link": "https://www.tagesschau.de/ausland/asien/papst-angriffe-kirchen-westjordanland-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/papst-angriffe-kirchen-westjordanland-100.json",
+   "stichworte": [
+    "Papst",
+    "Westjordanland"
+   ]
+  },
+  {
+   "id": "zdf-1gjds5m",
+   "quelle": "ZDFheute",
+   "thema": "Wirtschaft",
+   "kontext": "45 Millionen Euro mehr",
+   "titel": "DB erhöht Investitionen in Sicherheit",
+   "text": "Zum Schutz von Personal und Fahrgästen will die DB ihr Sicherheitsbudget weiter aufstocken. Damit sollen Maßnahmen aus einem im Februar vorgestellten Aktionsplan umgesetzt werden.",
+   "datum": "2026-12-02T16:02:00.000Z",
+   "link": "https://www.zdfheute.de/wirtschaft/unternehmen/deutsche-bahn-mehr-sicherheit-budget-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-11a8882",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Niedriger Höchstpreis",
+   "titel": "Regierung einigt sich auf Spritpreisdeckel",
+   "text": "Benzin und Diesel sollen ab Januar einen Preisdeckel bekommen. Nach langem Ringen hat die Koalition sich nun auf Details geeinigt. Schon gibt es erste kritische Reaktionen.",
+   "datum": "2026-12-02T16:02:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1px8lof",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Update am Abend",
+   "titel": "Deckel für Spritpreise, die Bahn und ein verstummtes Orakel",
+   "text": "Die Koalition deckelt den Spritpreis. Die Bahn investiert weitere Millionen in Sicherheit. Und mit Warren Buffett stirbt eine Investment-Legende.",
+   "datum": "2026-12-02T16:00:00.000Z",
+   "link": "https://www.zdfheute.de/briefing/spritpreisdeckel-bahn-sicherheit-buffett-zdfheute-update-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1uf6w2a",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Ukrainischer Taucher Wolodymyr Zhuravlev",
+   "titel": "Kroatien stoppt Auslieferung eines Nord-Stream-Verdächtigen",
+   "text": "Ein mutmaßlicher Nord-Stream-Saboteur steht bereits in Hamburg vor Gericht. Auch ein zweiter Ukrainer sollte dafür aus Kroatien ausgeliefert werden. Daraus wird vorerst nichts.",
+   "datum": "2026-12-02T15:58:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/nord-stream-anschlag-auslieferung-kroatien-ukrainer-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-720zqk",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Überflutungen in Kalifornien",
+   "titel": "Surfen durch die Straßen von San Diego",
+   "text": "Außergewöhnlicher Straßenverkehr in Südkalifornien: Nach heftigem Dauerregen nutzen Surfer in San Diego die überfluteten Straßen für eine Session.",
+   "datum": "2026-12-02T15:42:00.000Z",
+   "link": "https://www.zdfheute.de/video/kalifornien-strassen-surfen-fluten-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1ifxk9e",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Gescheiterte Hinrichtung in den USA",
+   "titel": "Christa Pike darf Krankenstation verlassen",
+   "text": "Christa Pike überlebte im September zwei Giftspritzen. Nach zwei Monaten darf die zum Tode verurteilte Frau die Krankenstation des Gefängnisses in Nashville verlassen.",
+   "datum": "2026-12-02T15:26:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/christa-pike-krankenstation-haft-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-17djocd",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "US-Verteidigungsministerium",
+   "titel": "China hat laut Pentagon neue Waffe im All getestet",
+   "text": "Ein Pentagon-Vertreter sagte, Peking entwickle Waffen, die die nationale Sicherheit der USA bedrohen.",
+   "datum": "2026-12-02T15:18:13.157Z",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/amerika/usa-china-waffen-weltraum-100.json",
+   "stichworte": [
+    "China",
+    "Waffen",
+    "Weltraum",
+    "USA"
+   ]
+  },
+  {
+   "id": "ts-d5vdd",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Berechnung von Wirtschaftsforschern",
+   "titel": "Spritpreisdeckel sorgt kaum für Entlastung",
+   "text": "Der neue Spritpreisdeckel der Bundesregierung wird die Preise an den Tankstellen wahrscheinlich nur minimal verringern.",
+   "datum": "2026-12-02T14:36:18.708Z",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/spritpreisdeckel-entlastung-100.json",
+   "stichworte": [
+    "Spritpreise",
+    "Tankrabatt"
+   ]
+  },
+  {
+   "id": "ts-kq64dl",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "13 Millionen DHL-Sendungen",
+   "titel": "Neuer Paket-Rekord nach dem Black Friday",
+   "text": "Nach den Rabattaktionen im Handel ist die Zahl der Pakete pro Tag auf einen neuen Höchststand gestiegen.",
+   "datum": "2026-12-02T14:30:26.275Z",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/verbraucher/dhl-pakete-rekord-100.json",
+   "stichworte": [
+    "DHL",
+    "Pakete"
+   ]
+  },
+  {
+   "id": "ts-1bfohm0",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Afghanistan",
+   "titel": "Streichen die Taliban wirklich die Namen von Frauen?",
+   "text": "Das Gerücht, die Taliban strichen die Namen von Frauen aus Krankenakten, stimmt offenbar nicht.",
+   "datum": "2026-12-02T14:24:47.639Z",
+   "link": "https://www.tagesschau.de/ausland/asien/afghanistan-frauen-namen-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/afghanistan-frauen-namen-100.json",
+   "stichworte": [
+    "Afghanistan",
+    "Frauen",
+    "Taliban",
+    "Unterdrückung"
+   ]
+  },
+  {
+   "id": "ts-1604ir5",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Krieg gegen die Ukraine",
+   "titel": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
+   "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei sechs Menschen getötet.",
+   "datum": "2026-12-02T14:21:53.211Z",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.json",
+   "stichworte": [
+    "Ukraine",
+    "Charkiw",
+    "Russland",
+    "Kiew"
+   ]
+  },
+  {
+   "id": "zdf-wgppw7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+   "text": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
+   "datum": "2026-12-02T14:14:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1hcok8i",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Kabinett bringt Gesetz auf den Weg",
+   "titel": "Spritpreisdeckel kommt: Was kann er bringen?",
+   "text": "Das Bundeskabinett hat den Entwurf für einen Spritpreisdeckel beschlossen, der ab Januar 2027 gelten soll. Erste Berechnungen sprechen von zehn bis 15 Euro Entlastungen pro Jahr.",
+   "datum": "2026-12-02T14:13:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-681c8f",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "phoenix vor ort",
+   "titel": "Bilger: \"Das Sofortprogramm zeigt Wirkung\"",
+   "text": "Bundesverkehrsminister Steffen Bilger (CDU) zieht eine Zwischenbilanz zum Aktionsplan für mehr Sicherheit auf den Schienen.",
+   "datum": "2026-12-02T14:03:00.000Z",
+   "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251697",
+   "stichworte": []
+  },
+  {
+   "id": "ts-19ynq9h",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Umweltbelastung",
+   "titel": "Widerstand gegen intransparentes KI-Rechenzentrum",
+   "text": "Deutschlandweit sind KI-Rechenzentren geplant. Die Auswirkungen auf die Umwelt bleiben dabei oft geheim.",
+   "datum": "2026-12-02T13:56:02.640Z",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.json",
+   "stichworte": [
+    "KI-Rechenzentrum",
+    "Umweltschutz"
+   ]
+  },
+  {
+   "id": "zdf-681c8d",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "phoenix vor ort",
+   "titel": "Hubig: \"Wir bauen zu wenig und zu teuer\"",
+   "text": "Nach der Kabinettssitzung geben Verbraucherschutzministerin Stefanie Hubig (SPD), Digitalminister Karsten Wildberger (CDU) und Bauministerin Verena Hubertz (SPD) eine gemeinsame Pressekonferenz.",
+   "datum": "2026-12-02T13:32:00.000Z",
+   "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251695",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-681c8b",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "phoenix vor ort",
+   "titel": "Riedel: \"Es geht um das Mindestmaß guter Pflege\"",
+   "text": "Der Deutsche Ethikrat nimmt Stellung zum Thema \"Langzeitpflege als eine gesellschaftliche Verantwortung\". Es sprechen Prof. Helmut Frister (Vorsitzender), Prof. Annette Riedel, Prof. Kerstin Schlögl-Flierl und Prof. Nils Goldschmidt",
+   "datum": "2026-12-02T13:23:00.000Z",
+   "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5251693",
+   "stichworte": []
+  },
+  {
+   "id": "ts-f34xva",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "DAX-Erholung verliert an Schwung",
+   "titel": "Ölpreise legen wieder zu",
+   "text": "Das Thema Ölpreise ist zurück an den Märkten.",
+   "datum": "2026-12-02T13:07:03.705Z",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/oelpreise-boerse-marktbericht-100.json",
+   "stichworte": [
+    "Marktbericht",
+    "Börse",
+    "Ölpreis",
+    "DAX"
+   ]
+  },
+  {
+   "id": "ts-1f10x8p",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "NATO-Außenministertreffen",
+   "titel": "Entschlossen gegenüber Russland",
+   "text": "Die NATO-Außenminister beraten ab heute darüber, wie sie mit den zunehmenden Provokationen Russlands umgehen sollen.",
+   "datum": "2026-12-02T13:02:51.749Z",
+   "link": "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/nato-aussenminister-106.json",
+   "stichworte": [
+    "NATO",
+    "USA",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "zdf-16k59js",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Bedrohung durch Russland",
+   "titel": "Estland: In dieser Stadt spüren Menschen die Grenzschließung",
+   "text": "Estland hat seine Grenze zu Russland für mindestens sechs Monate geschlossen. Besonders betroffen: die Grenzstadt Narva. Die Bevölkerung hier ist überwiegend russischstämmig.",
+   "datum": "2026-12-02T12:51:00.000Z",
+   "link": "https://www.zdfheute.de/video/politik-estland-russland-grenze-narva-schliessung-video-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-nox1h3",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "Angriffe auf Mitarbeitende",
+   "titel": "Bahn will Ausgaben für die Sicherheit erhöhen",
+   "text": "Mehrmals täglich werden Bahnmitarbeitende Opfer von Angriffen. Mit den Investitionen will die Bahn gegensteuern.",
+   "datum": "2026-12-02T12:48:15.244Z",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-sicherheit-investition-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/unternehmen/bahn-sicherheit-investition-100.json",
+   "stichworte": [
+    "Deutsche Bahn",
+    "Sicherheit",
+    "Investitionen"
+   ]
+  },
+  {
+   "id": "zdf-jmfea9",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Pistorius in Litauen",
+   "titel": "So geht es den deutschen Soldaten an der Nato-Ostflanke",
+   "text": "Es ist eine historische Bundeswehr-Mission: die Panzerbrigade 45 in Litauen. Beim Weihnachtsbesuch des Ministers berichten die Soldaten von ihrem Dienst an der Nato-Ostflanke.",
+   "datum": "2026-12-02T12:19:00.000Z",
+   "link": "https://www.zdfheute.de/politik/pistorius-reise-litauen-brigade-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-uns64a",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "\"Noch ein bisschen Strecke zu gehen\"",
+   "titel": "Klüssendorf lässt Zustimmung zum Rentenkompromiss offen",
+   "text": "Bei der abschlagsfreien Rente war Schwarz-Rot sich eigentlich einig. SPD-Generalsekretär Klüssendorf lässt dennoch offen, ob die Fraktion dem Kompromiss zustimmen wird.",
+   "datum": "2026-12-02T12:14:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/kluessendorf-rente-debatte-streit-spd-100.html",
+   "stichworte": []
+  },
   {
    "id": "ts-d48btx",
    "quelle": "tagesschau",
    "thema": "Wirtschaft",
    "kontext": "Wachstum auf Pump",
-   "titel": "Kann sich Europa aus der Krise finanzieren?",
+   "titel": "Wie Deutschlands Schulden andere Eurostaaten belasten",
    "text": "Deutschlands Aufschwung auf Pump könnte andere Eurostaaten Milliarden kosten.",
    "datum": "2026-12-02T12:13:03.253Z",
    "link": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html",
@@ -58,39 +985,6 @@
    ]
   },
   {
-   "id": "dlf-cq72a1",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Kraftstoff",
-   "titel": "Wie der neue Spritpreisdeckel funktionieren soll",
-   "text": "Der Tankrabatt läuft Ende Dezember aus. Ab Januar soll deshalb ein sogenannter Spritpreisdeckel starke Preissprünge an den Tankstellen begrenzen. Das Kabinett hat die Regelung auf den Weg gebracht. Wie funktioniert sie – und was bedeutet sie für Autofahrer? Ein Überblick.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-ipvwnx",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sicherheitspolitik",
-   "titel": "Pentagon meldet chinesischen Waffentest im Weltraum",
-   "text": "China hat nach US-Angaben ein Waffensystem in der Erdumlaufbahn getestet. Der Vorfall zeige, dass der Weltraum zunehmend als Schauplatz militärischer Auseinandersetzungen betrachtet werde, erklärte das Pentagon in Washington. China entwickle Fähigkeiten, die die nationale Sicherheit der USA bedrohten.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/pentagon-meldet-chinesischen-waffentest-im-weltraum-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-cn94a2",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Brasilien",
-   "titel": "Zahl der Brände im Amazonasgebiet extrem gestiegen",
-   "text": "Die Zahl der Waldbrände im brasilianischen Amazonasgebiet ist im November auf den höchsten Stand seit 22 Jahren gestiegen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/zahl-der-braende-im-amazonasgebiet-extrem-gestiegen-102.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-xcxkyj",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -99,50 +993,6 @@
    "text": "Der ehemalige CDU-Politiker Kurth soll einem Medienbericht zufolge Finanzminister in einer möglichen AfD-geführten Landesregierung in Sachsen-Anhalt werden.",
    "datum": "2026-12-02T11:59:03.000Z",
    "link": "https://www.deutschlandfunk.de/medienbericht-ueber-personalplaene-einer-afd-gefuehrten-landesregierung-in-sachsen-anhalt-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1t41v43",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "\"Orakel von Omaha\"",
-   "titel": "\"Wir haben eine Legende verloren\": US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
-   "text": "Schon zu Lebzeiten bekam er das Prädikat einer Legende: Der US-amerikanische Investor und Milliardär Warren Buffett ist im Alter von 96 Jahren gestorben. Das gab seine Investmentfirma \"Berkshire Hathaway\" bekannt. Buffett war einer der bekanntesten Investoren weltweit.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1wwaq17",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "USA",
-   "titel": "Weltweite Anerkennung nach Tod von Börsenlegende Warren Buffet",
-   "text": "International ist mit Anerkennung auf den Tod der US-Börsenlegende Warren Buffett reagiert worden.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/weltweite-anerkennung-nach-tod-von-boersenlegende-warren-buffet-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1v7ebs9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Gesellschaft",
-   "titel": "Kältester November seit 25 Jahren: Wohnungslosenhilfe kritisiert Alkoholverbot an Bahnhöfen",
-   "text": "Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe hat auf die Folgen des seit Mitte Oktober bundesweit geltenden Alkoholverbots an Bahnhöfen hingewiesen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/kaeltester-november-seit-25-jahren-wohnungslosenhilfe-kritisiert-alkoholverbot-an-bahnhoefen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1day4n3",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Gesundheit",
-   "titel": "Ärztepräsident fordert Aus für \"Quengelzonen\" an Supermarktkassen",
-   "text": "Im Bemühen um gesunde Ernährung schlägt Bundesärztekammer-Präsident Reinhardt ein Ende gezielt platzierter Süßwaren im Kassenbereich von Supermärkten vor.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/aerztepraesident-fordert-aus-fuer-quengelzonen-an-supermarktkassen-100.html",
    "stichworte": []
   },
   {
@@ -165,17 +1015,6 @@
    "text": "Die chinesische Küche ist zum immateriellen Kulturerbe erklärt worden.",
    "datum": "2026-12-02T11:59:03.000Z",
    "link": "https://www.deutschlandfunk.de/chinesische-kueche-zaehlt-nun-zum-immateriellen-kulturerbe-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-wof6f9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "KI und Internet",
-   "titel": "EU verbietet \"Nudifier-Apps\": Digitales Ausziehen beliebiger Personen ohne Zustimmung",
-   "text": "Ab heute sind in der Europäischen Union Online-Anwendungen verboten, mit denen sich Menschen auf Fotos ohne deren Zustimmung digital ausziehen lassen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/eu-verbietet-nudifier-apps-digitales-ausziehen-beliebiger-personen-ohne-zustimmung-100.html",
    "stichworte": []
   },
   {
@@ -223,39 +1062,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-1aikbqm",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Rassismus-Debatte",
-   "titel": "\"John Wayne Airport\" wird wieder in \"Orange County Airport\" umbenannt",
-   "text": "Der John-Wayne-Flughafen im US-Bundesstaat Kalifornien wird umbenannt und erhält seinen alten Namen \"Orange County Airport\" zurück. Das beschloss der zuständige Bezirksrat mit drei zu zwei Stimmen. Ausschlaggebend waren auch rassistische und diskriminierende Äußerungen des Hollywoodstars.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/john-wayne-airport-wird-wieder-in-orange-county-airport-umbenannt-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-df1ppv",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Krieg",
-   "titel": "Vereinigte Arabische Emirate ziehen sich aus Vermittlergruppe für den Sudan zurück",
-   "text": "Die Vereinigten Arabischen Emirate haben sich mit sofortiger Wirkung aus der Vermittlergruppe zur ⁠Beendigung des Krieges im ⁠Sudan zurückgezogen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/vereinigte-arabische-emirate-ziehen-sich-aus-vermittlergruppe-fuer-den-sudan-zurueck-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-semajs",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Nachfolge von Guterres",
-   "titel": "Ecuadors Ex-Ministerin Espinosa zieht Kandidatur für UNO-Generalsekretärsamt zurück",
-   "text": "Die frühere Außenministerin Ecuadors, Espinosa, hat ihre Kandidatur für das Amt der UNO-Generalsekretärin zurückgezogen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/ecuadors-ex-ministerin-espinosa-zieht-kandidatur-fuer-uno-generalsekretaersamt-zurueck-102.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-vdjd59",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -264,28 +1070,6 @@
    "text": "Die Außenminister der NATO-Staaten beraten heute in Brüssel über Reaktionen auf die zunehmenden Verletzungen des EU-Luftraums durch Russland. Dabei geht es unter anderem um den Vorstoß Polens, russische Raketen oder Drohnen notfalls bereits über der Ukraine abzuschießen.",
    "datum": "2026-12-02T11:59:03.000Z",
    "link": "https://www.deutschlandfunk.de/nato-aussenminister-beraten-ueber-russische-luftraumverletzungen-wadephul-europas-freiheit-gegen-put-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-195w3p9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "USA",
-   "titel": "Unwetter in Südkalifornien: Rettung mit Hubschraubern und Booten",
-   "text": "Ein Sturm hat den Süden des US-Bundestaates Kalifornien mit massiven Regenfällen überzogen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/unwetter-in-suedkalifornien-rettung-mit-hubschraubern-und-booten-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-qfkn15",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Israel",
-   "titel": "Linken-Abgeordneter van Aken sieht internationale Stabilisierungstruppe für Gaza mit vorsichtigem Optimismus - und fordert mehr Druck aus Europa in dem Konflikt",
-   "text": "Der Bundestagsabgeordnete der Linken van Aken hat sich angesichts der geplanten Stationierung einer internationalen Stabilisierungstruppe im Gazastreifen vorsichtig optimistisch geäußert.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/linken-abgeordneter-van-aken-sieht-internationale-stabilisierungstruppe-fuer-gaza-mit-vorsichtigem-o-100.html",
    "stichworte": []
   },
   {
@@ -308,50 +1092,6 @@
    "text": "In Hamburg beginnt heute die dreitägige Innenministerkonferenz von Bund und Ländern. Thüringens Ressortchef Maier sprach sich vor der Sitzung erneut dafür aus, einen Antrag auf ein AfD-Verbotsverfahren auf den Weg zu bringen.",
    "datum": "2026-12-02T11:59:03.000Z",
    "link": "https://www.deutschlandfunk.de/verpflichtung-aus-der-verfassung-thueringens-innenminister-maier-wirbt-fuer-antrag-auf-afd-verbotsve-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-kwa2ui",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Koalition",
-   "titel": "Unionsfraktionschef Frei bestätigt: Gespräche über Rentenreform kurz vor der Einigung",
-   "text": "Unionsfraktionschef Frei hat Medienberichte bestätigt, wonach in der Koalition eine Einigung über die Rentenreform bevorsteht. Frei sagte am Abend im ZDF, zwar sei man noch in einer Phase intensiver Verhandlungen, doch befänden sich Union und SPD seiner Einschätzung nach \"auf der Zielgeraden.\"",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/unionsfraktionschef-frei-bestaetigt-gespraeche-ueber-rentenreform-kurz-vor-der-einigung-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1ya9ypt",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Primärversorgungssystem",
-   "titel": "Ärztepräsident Reinhardt hält Sanktionen für unnötige Zusatzarzttermine für denkbar",
-   "text": "Ärztepräsident Reinhardt hat sich dafür ausgesprochen, dass Patienten mittelfristig für eigens angestrebte Zusatzarzttermine einen Extrabetrag zahlen sollen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/aerztepraesident-reinhardt-haelt-sanktionen-fuer-unnoetige-zusatzarzttermine-fuer-denkbar-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-yy9lgu",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "USA",
-   "titel": "Nvidia-Chef Huang wird nach Anhörung im Kongress Naivität bezüglich Chinas vorgeworfen",
-   "text": "US-Kongressabgeordnete haben dem Chef des Chipherstellers Nvidia, Huang, Naivität bezüglich China vorgeworfen.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/nvidia-chef-huang-wird-nach-anhoerung-im-kongress-naivitaet-bezueglich-chinas-vorgeworfen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1tstb7d",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "\"Humboldt-Ranking\"",
-   "titel": "Auswertung: Ausländische Forscher zieht es vor allem nach Berlin und München",
-   "text": "Die großen Universitätsstädte Berlin und München sind auch weiterhin bevorzugte Orte von nach Deutschland kommenden Wissenschaftlern.",
-   "datum": "2026-12-02T11:59:03.000Z",
-   "link": "https://www.deutschlandfunk.de/auswertung-auslaendische-forscher-zieht-es-vor-allem-nach-berlin-und-muenchen-100.html",
    "stichworte": []
   },
   {
@@ -399,6 +1139,17 @@
    "stichworte": []
   },
   {
+   "id": "zdf-12bg558",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "phoenix vor ort",
+   "titel": "NATO-Treffen: Doorstep der EU-Außenbeauftragten Kaja Kallas",
+   "text": "Statement der EU-Außenbeauftragte Kaja Kallas im Vorfeld des Treffens der NATO-Außenminister, u. a. zur Verteidigungsfähigkeit der Ukraine und den Regierungsverhandlungen in Israel",
+   "datum": "2026-12-02T11:58:00.000Z",
+   "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-vor-ort/ua-phoenix-nachgefragt-mi-a-5248268.html",
+   "stichworte": []
+  },
+  {
    "id": "zdf-2w3vs6",
    "quelle": "ZDFheute",
    "thema": "Inland",
@@ -438,17 +1189,6 @@
    ]
   },
   {
-   "id": "zdf-1no9bij",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "USA unter Druck",
-   "titel": "Pentagon: China hat neue Waffe im Weltraum getestet",
-   "text": "China soll ein neues Waffensystem im All getestet haben. Die USA sehen darin eine Bedrohung ihrer Sicherheit und warnen vor einer zunehmenden Militarisierung des Weltraums.",
-   "datum": "2026-12-02T11:40:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-195fmmd",
    "quelle": "ZDFheute",
    "thema": "Panorama",
@@ -476,20 +1216,15 @@
    ]
   },
   {
-   "id": "ts-1604ir5",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Krieg gegen die Ukraine",
-   "titel": "Mehrere Tote bei russischem Angriff auf Busbahnhof",
-   "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei sechs Menschen getötet.",
-   "datum": "2026-12-02T11:23:20.815Z",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.json",
-   "stichworte": [
-    "Ukraine",
-    "Charkiw",
-    "Russland"
-   ]
+   "id": "zdf-dzokvd",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "USA",
+   "titel": "Arizona: Massencrash durch Staubsturm",
+   "text": "Ein heftiger Staubsturm hat auf einer Autobahn im US-Bundesstaat Arizona zu einem Massencrash geführt.",
+   "datum": "2026-12-02T11:02:00.000Z",
+   "link": "https://www.zdfheute.de/video/highway-crash-arizona-100.html",
+   "stichworte": []
   },
   {
    "id": "zdf-fpksix",
@@ -547,7 +1282,7 @@
    "quelle": "ZDFheute",
    "thema": "Sport",
    "kontext": "Keeper erleidet Schädelprellung",
-   "titel": "Jetzt auch Urbig: Bayerns Verletzten-Misere hält an",
+   "titel": "Diagnose bei Urbig bekannt: Bayerns Verletzten-Misere",
    "text": "Das Lazarett des FC Bayern wird nicht leerer. Im DFB-Pokal-Achtelfinale gegen Hertha BSC hat es Torwart Jonas Urbig erwischt. Sorgen macht auch Abwehrmann Dayot Upamecano.",
    "datum": "2026-12-02T10:31:00.000Z",
    "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal-fc-bayern-muenchen-verletzte-urbig-100.html",
@@ -598,17 +1333,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-11a8882",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Niedriger Höchstpreis",
-   "titel": "Regierung einigt sich auf Spritpreisdeckel",
-   "text": "Benzin und Diesel sollen ab Januar einen Preisdeckel bekommen. Nach langem Ringen hat die Koalition sich nun auf Details geeinigt. Der Höchstpreis soll niedriger ausfallen.",
-   "datum": "2026-12-02T10:08:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-243vrq",
    "quelle": "ZDFheute",
    "thema": "Panorama",
@@ -618,20 +1342,6 @@
    "datum": "2026-12-02T09:50:00.000Z",
    "link": "https://www.zdfheute.de/panorama/kalifornien-sturm-ueberschwemmungen-100.html",
    "stichworte": []
-  },
-  {
-   "id": "ts-xkii6c",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Gute Tech-Vorgaben",
-   "titel": "DAX setzt Erholung fort",
-   "text": "Dem DAX winkt ein positiver Start. Sowohl in den USA als auch in Asien erholten sich die Kurse weiter.",
-   "datum": "2026-12-02T09:48:26.199Z",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.json",
-   "stichworte": [
-    "Marktbericht"
-   ]
   },
   {
    "id": "zdf-abk5vc",
@@ -774,17 +1484,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-blz6m7",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Aktuelles zum Krieg in der Ukraine",
-   "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-   "datum": "2026-12-02T08:22:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-756id7",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -873,7 +1572,7 @@
    "thema": "Wirtschaft",
    "kontext": "US-Investor Warren Buffet ist tot",
    "titel": "Bodenständig, wohltätig - und sehr, sehr reich",
-   "text": "Ein bodenständiger Philanthrop, Multimilliardär und einer der reichsten Menschen der Welt, Warren Buffett ist tot.",
+   "text": "Er war ein Philanthrop und einer der reichsten Menschen der Welt - im Alter von 96 ist Warren Buffett gestorben.",
    "datum": "2026-12-02T06:46:37.327Z",
    "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
    "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/buffett-nachruf-100.json",
@@ -1017,281 +1716,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-1yj587x",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Senegal nach Spanien",
-   "titel": "Mindestens 100 Tote nach Bootsunglück vor Mauretanien",
-   "text": "Nach einem Bootsunglück vor der Küste Mauretaniens ist die Zahl der Todesopfer auf mindestens 100 gestiegen.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/mindestens-100-tote-nach-bootsunglueck-vor-mauretanien-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-100x69w",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Mobile Beratung",
-   "titel": "Verband: Rechtsextremismus so normalisiert wie seit 1945 nicht mehr",
-   "text": "Nach Einschätzung des Bundesverbands Mobile Beratung gibt es in Deutschland eine Normalisierung des Rechtsextremismus, wie seit 1945 nicht mehr.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/verband-rechtsextremismus-so-normalisiert-wie-seit-1945-nicht-mehr-108.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-vj6yx2",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Fußball",
-   "titel": "Darmstadt schlägt Mönchengladbach, Kiel wirft Köln raus",
-   "text": "Im Achtelfinale des DFB-Pokals hat Zweitligist Darmstadt 98 den Bundesligisten Borussia Mönchengladbach mit 2:1 besiegt.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/darmstadt-schlaegt-moenchengladbach-kiel-wirft-koeln-raus-108.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-3y0ojm",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Essen",
-   "titel": "Grimme-Online-Award für Livestreamer \"Marcant\" und für Projekt zu NSDAP-Mitgliederkartei der \"Zeit\"",
-   "text": "Das Grimme-Institut hat acht Internet-Projekte mit dem Grimme-Online-Award ausgezeichnet.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/grimme-online-award-fuer-livestreamer-marcant-und-fuer-projekt-zu-nsdap-mitgliederkartei-der-zeit-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-b2kxdv",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Youtube, Twitch, Kick",
-   "titel": "Videospielern stundenlang im Internet zuschauen: Experten warnen vor Risiken für Kinder",
-   "text": "Der Trend, anderen teils stundenlang beim Videospielen im Internet zuzusehen, birgt laut Experten vor allem für Kinder Risiken.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/videospielern-stundenlang-im-internet-zuschauen-experten-warnen-vor-risiken-fuer-kinder-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1i542cs",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Info-Monitor",
-   "titel": "Studie: Über die Hälfte der Menschen meidet zeitweise bewusst Nachrichten - Interesse am Zeitgeschehen aber weiter groß",
-   "text": "Mehr als die Hälfte der Menschen in Deutschland meidet inzwischen zumindest zeitweise Nachrichten. Das geht aus dem neuen Info-Monitor der Landesmedienanstalten hervor. Für das Zeitgeschehen interessieren sich die meisten trotzdem.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/studie-ueber-die-haelfte-der-menschen-meidet-zeitweise-bewusst-nachrichten-interesse-am-zeitgeschehe-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-uxelyi",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Abschiedsbesuch in Prag",
-   "titel": "Steinmeier warnt vor Schwächung des öffentlich-rechtlichen Rundfunks",
-   "text": "Bundespräsident Steinmeier hat bei seinem Besuch in Tschechien auf die tragende Rolle öffentlich-rechtlicher Medien für die Demokratie hingewiesen.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/steinmeier-warnt-vor-schwaechung-des-oeffentlich-rechtlichen-rundfunks-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-10m29mr",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Schulen",
-   "titel": "Erste Schadenersatzforderungen nach Zeugnisskandal in Niedersachsen",
-   "text": "Wegen des Zeugnisskandals an Schulen in Niedersachsen sind erste Schadenersatzforderungen beim Land eingegangen.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/erste-schadenersatzforderungen-nach-zeugnisskandal-in-niedersachsen-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-11z9l8w",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sprachforschung",
-   "titel": "Plattdeutsch auf dem Rückzug – aber bei Jüngeren steigt das Interesse",
-   "text": "Immer weniger Menschen sprechen und verstehen Plattdeutsch.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/plattdeutsch-auf-dem-rueckzug-aber-bei-juengeren-steigt-das-interesse-108.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-i0c28e",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Bundesland",
-   "titel": "Hessen feiert 80-jähriges Bestehen",
-   "text": "Mit einem Festakt ist heute an die Gründung des Bundeslandes Hessen vor 80 Jahren erinnert worden.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/hessen-feiert-80-jaehriges-bestehen-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-113etu9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Altersbezüge",
-   "titel": "Regierungskoalition bewegt sich auf Kompromiss zu",
-   "text": "In der Rentendebatte bewegt sich die schwarz-rote Bundesregierung auf einen Kompromiss zu.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/regierungskoalition-bewegt-sich-auf-kompromiss-zu-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1d9g6nt",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Westjordanland",
-   "titel": "Terror durch israelische Siedler: Vatikan verurteilt Angriffe auf Kirchen in den palästinensischen Gebieten",
-   "text": "Der Vatikan hat die Brandanschläge israelischer Siedler auf zwei Kirchen im Westjordanland verurteilt.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/terror-durch-israelische-siedler-vatikan-verurteilt-angriffe-auf-kirchen-in-den-palaestinensischen-g-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1divnxy",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wegfall von Grenzkontrollen",
-   "titel": "EU-Kommission: Zypern erfüllt Bedingungen für Schengen-Beitritt",
-   "text": "Nach Einschätzung der Europäischen Kommission erfüllt Zypern die Bedingungen für eine Aufnahme in den Schengen-Raum.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/eu-kommission-zypern-erfuellt-bedingungen-fuer-schengen-beitritt-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-v4cuwo",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Indien",
-   "titel": "Unterhaus billigt Vergrößerung des indischen Parlaments - Scharfe Kritik von der Opposition",
-   "text": "In Indien hat das Unterhaus für eine Vergrößerung des Parlaments und eine Neuaufteilung der Wahlkreise gestimmt.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/unterhaus-billigt-vergroesserung-des-indischen-parlaments-scharfe-kritik-von-der-opposition-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1szhuv0",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Südafrika",
-   "titel": "Auch Kapstadt beschränkt Verbrauch von Wasser wegen \"El Niño\"",
-   "text": "In Südafrika beschränkt mit Kapstadt eine weitere Metropole den Wasserverbrauch.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/auch-kapstadt-beschraenkt-verbrauch-von-wasser-wegen-el-ni-o-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-10sei2y",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Studie",
-   "titel": "Alle 300 statt alle 2.000 Jahre: Klimawandel erhöht Wahrscheinlichkeit für \"Super-El-Niño\" deutlich",
-   "text": "Wissenschaftler sehen einen Zusammenhang zwischen dem besonders starken Wetter-Phänomen \"Super-El-Niño\" und dem menschengemachten Klimawandel. Bei einem Klima wie vor der Industrialisierung wäre ein \"El Niño\" in dieser Ausprägung demnach extrem selten.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/alle-300-statt-alle-2-000-jahre-klimawandel-erhoeht-wahrscheinlichkeit-fuer-super-el-ni-o-deutlich-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-nrfzv9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Gedenkkonzert in Prag",
-   "titel": "Steinmeier erinnert an Verfolgung und Ermordung im NS-Ghetto Theresienstadt",
-   "text": "Bundespräsident Steinmeier hat dazu aufgerufen, die Erinnerung an die Verfolgung und Ermordung von Menschen im früheren NS-Ghetto Theresienstadt wachzuhalten.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/steinmeier-erinnert-an-verfolgung-und-ermordung-im-ns-ghetto-theresienstadt-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1om4dk2",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Bundeswehr-Brigade",
-   "titel": "Pistorius in Litauen: Russische Bedrohung nimmt weiter zu",
-   "text": "Verteidigungsminister Pistorius hat bei einem Besuch in Litauen vor einer wachsenden Bedrohung durch Russland gewarnt. Russland trete zunehmend aggressiv auf, insbesondere mit hybriden Angriffen, sagte Pistorius am künftigen Hauptstandort der Bundeswehr in Rudninkai nahe der Grenze zu Belarus.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/pistorius-in-litauen-russische-bedrohung-nimmt-weiter-zu-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-10x8irw",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "In eigener Sache",
-   "titel": "Änderungen beim Deutschlandfunk",
-   "text": "Im Deutschlandfunk-Programm gibt es einige Änderungen. Damit wollen wir noch mehr inhaltliche Vertiefung anbieten und mehr Austausch mit dem Publikum.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/aenderungen-beim-deutschlandfunk-134.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1nvezt0",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Weiterer Flug",
-   "titel": "Innenministerium: 21 straffällige Männer nach Afghanistan abgeschoben",
-   "text": "Deutschland hat nach Angaben des Bundesinnenministeriums 21 Menschen nach Afghanistan abgeschoben.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/innenministerium-21-straffaellige-maenner-nach-afghanistan-abgeschoben-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-lsskva",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Hessen",
-   "titel": "Sterben, Tod, Trauer: Museum für Sepulkralkultur wird für 20 Millionen Euro saniert und umgebaut",
-   "text": "Das Museum für Sepulkralkultur in Kassel kann für insgesamt rund 20 Millionen Euro saniert und neugestaltet werden.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/sterben-tod-trauer-museum-fuer-sepulkralkultur-wird-fuer-20-millionen-euro-saniert-und-umgebaut-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1q3wdkj",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Auszeichnung",
-   "titel": "Campino und Dragqueen Olivia Jones erhalten Bundesverdienstkreuz",
-   "text": "Bundespräsident Steinmeier zeichnet 24 Bürgerinnen und Bürger mit dem Bundesverdienstkreuz aus. Den Orden für Verdienste um das Gemeinwohl erhalten unter anderem der Sänger der Band \"Tote Hosen\", Campino, und die Dragqueen Olivia Jones.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/campino-und-dragqueen-olivia-jones-erhalten-bundesverdienstkreuz-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-3xtgne",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Feste und Handwerk",
-   "titel": "UNO-Kulturorganisation Unesco zeichnet 15 Bräuche weltweit als immaterielles Kulturerbe aus",
-   "text": "Die Kulturorganisation der Vereinten Nationen, UNESCO, hat 15 Traditionen und Bräuche als immaterielles Kulturerbe ausgezeichnet.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/uno-kulturorganisation-unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-c51tzs",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Ehrung",
-   "titel": "Selenskyj erhält höchste Auszeichnung des Landes Hessen",
-   "text": "Hessens Ministerpräsident Rhein hat den ukrainischen Präsidenten Selenskyj mit der höchsten Auszeichnung des Landes geehrt.",
-   "datum": "2026-12-02T05:40:53.000Z",
-   "link": "https://www.deutschlandfunk.de/selenskyj-erhaelt-hoechste-auszeichnung-des-landes-hessen-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-wgppw7",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-   "text": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
-   "datum": "2026-12-02T05:37:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-s2shad",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1328,9 +1752,20 @@
    "thema": "Nachrichten",
    "kontext": "Terra X",
    "titel": "Das Leben der Eisberge",
-   "text": "Gletscher und Eisberge speichern fast 70 Prozent der weltweiten Süßwasserreserven. Und doch ist über ihre Bedeutung für polares Leben wenig bekannt, ihre Ökosysteme immer stärker gefährdet.",
+   "text": "Gletscher und Eisberge speichern fast 70 Prozent der weltweiten Süßwasserreserven. Und doch ist über ihre Bedeutung für polares Leben wenig bekannt, sind ihre Ökosysteme immer stärker gefährdet.",
    "datum": "2026-12-02T05:00:00.000Z",
    "link": "https://www.zdf.de/video/dokus/terra-x-112/terra-x-das-leben-der-eisberege-doku-100",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1n68jgu",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Vor Pokal-Achtelfinale gegen Bayer",
+   "titel": "Leipzigs Überflieger Gruda auf der Suche nach Bodenhaftung",
+   "text": "Brajan Gruda ist vor dem DFB-Pokal-Achtelfinale in Leverkusen in aller Munde. Doch Leipzigs Dribbelkönig hat gerade damit zu tun, den Hype zu verarbeiten.",
+   "datum": "2026-12-02T04:24:00.000Z",
+   "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal-bayer-leverkusen-rb-leipzig-gruda-100.html",
    "stichworte": []
   },
   {
@@ -1411,17 +1846,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-1hfjvfw",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Newsticker",
-   "titel": "Schlagzeilen",
-   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-   "datum": "2026-12-01T21:48:00.000Z",
-   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-8mqzqh",
    "quelle": "ZDFheute",
    "thema": "Sport",
@@ -1455,127 +1879,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-1jrsub1",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Nordkoreas Machthaber Kim in China",
-   "titel": "Experte: \"Die Zeit der Isolierung Nordkoreas ist vorbei\"",
-   "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch nach China gereist. Bei ZDFheute live ordnet Korea-Experte Ballbach ein, was das für Putin, die USA und Europa bedeutet.",
-   "datum": "2026-12-01T20:06:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/kim-besuch-china-interview-experte-ballbach-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-6zpvia",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Einer von 13 Menschen weltweit",
-   "titel": "Thomas ist von HIV geheilt: Wie geht es ihm?",
-   "text": "Thomas Kahlert gilt nach einer Stammzelltransplantation als von HIV geheilt. An der Berliner Charité will er nun Studienteilnehmende begleiten.",
-   "datum": "2026-12-01T20:05:00.000Z",
-   "link": "https://www.zdfheute.de/video/hiv-becure-charite-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1knyg37",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Landau in der Pfalz",
-   "titel": "Warum eine Stadt das Anwohnerparken abschafft",
-   "text": "Landau hat das Anwohnerparken abgeschafft. Vor allem Pendler sollen davon profitieren, sagt Bürgermeister Lukas Hartmann.",
-   "datum": "2026-12-01T19:24:59.000Z",
-   "link": "https://www.zdfheute.de/video/landau-abschaffung-anwohnerparken-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-g0m607",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Favoritenschreck schlägt zu",
-   "titel": "Kiel kegelt Köln aus dem Pokal",
-   "text": "Endstation DFB-Pokal-Achtelfinale: Zweitligist Holstein Kiel hat den 1. FC Köln aus dem Pokal geworfen. Der Bundesligist unterlag den Störchen deutlich mit 2:5.",
-   "datum": "2026-12-01T19:24:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-holstein-kiel-fc-koeln-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-kx8gop",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "DFB-Pokal Saison 2026/27",
-   "titel": "Stuttgart bezwingt wackere Dresdener",
-   "text": "Der VfB Stuttgart setzt sich gegen einen tapfer kämpfenden Zweitligisten aus Dresden durch und steht im Viertelfinale. Der Sieg der Schwaben in ungewöhnlicher Atmosphäre ist knapp, aber verdient.",
-   "datum": "2026-12-01T19:07:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/vfb-stuttgart-dynamo-dresden-achtelfinale-zusammenfassung-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-nl9acr",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Nach Aus für Produktion in Köln",
-   "titel": "Expertin: \"Ford setzt auf andere Standorte\"",
-   "text": "Ford will die Fahrzeugproduktion in Köln im Juni 2028 beenden. Helena Beron Wisbert ist Professorin für Automobilwirtschaft und ordnet die Entscheidung des Automobilherstellers ein.",
-   "datum": "2026-12-01T19:04:00.000Z",
-   "link": "https://www.zdfheute.de/video/zdfheute-xpress/ford-koeln-wisbert-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-wpzgtd",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "DFB-Pokal Saison 2026/27",
-   "titel": "Torspektakel zwischen Kiel und Köln",
-   "text": "Kurioser Spielverlauf zwischen Kiel und dem 1. FC Köln: Holstein legt los wie die Feuerwehr, Köln kommt zurück und muss sich doch geschlagen geben. Kiels Matchwinner: Gyan de Regt.",
-   "datum": "2026-12-01T19:03:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/holstein-kiel-1-fc-koeln-achtelfinale-zusammenfassung-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-2rsve5",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Kreml streitet Zahl der Infektionen ab",
-   "titel": "Warum die Zahl der HIV-Infizierten in Russland steigt",
-   "text": "In Russland schießt die Zahl der HIV-Infizierten in die Höhe. 1,2 Millionen Menschen leben mit dem Virus. Doch die offiziellen Stellen streiten das ab.",
-   "datum": "2026-12-01T18:47:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/aids-hiv-infizierte-virus-russland-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-op961w",
-   "quelle": "ZDFheute",
-   "thema": "Wirtschaft",
-   "kontext": "KI-Tools, Rechenleistung, Chips",
-   "titel": "Alle reden über IT-Unabhängigkeit - Was genau heißt das?",
-   "text": "In der Diskussion um IT-Sicherheit hat sich der Begriff \"digitale Souveränität\" zum Buzzword entwickelt. Dabei ist er nicht unumstritten. Worüber diskutieren wir da eigentlich?",
-   "datum": "2026-12-01T18:40:00.000Z",
-   "link": "https://www.zdfheute.de/wirtschaft/digitale-souveraenitaet-unabhaengigkeit-ki-definition-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-e63ep6",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Lange Schlangen, Ärger und Enttäuschung",
-   "titel": "Harry-Potter-Weihnachtsmarkt in München erntet viel Kritik",
-   "text": "Bis zu 10.000 Menschen wollten zur Eröffnung des Harry-Potter-Weihnachtsmarkts in München auf das Gelände - erlaubt sind nur 500 Gäste. Viele Besucher zeigen sich enttäuscht.",
-   "datum": "2026-12-01T18:31:00.000Z",
-   "link": "https://www.zdfheute.de/video/harry-potter-weihnachtsmarkt-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-df1j13",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Estland schließt Grenze zu Russland",
-   "titel": "Premier Michal im ZDF: \"Ich habe keine Angst vor Eskalation\"",
-   "text": "Estland schließt seine Grenzübergänge nach Russland. Im heute journal begründet Premier Kristen Michal den Schritt mit der Sicherheit - und fürchtet keine Eskalation.",
-   "datum": "2026-12-01T18:18:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/interview-michal-kristen-estland-grenze-russland-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-w9lf7w",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1590,28 +1893,6 @@
     "Siedler",
     "Westjordanland"
    ]
-  },
-  {
-   "id": "zdf-1rljb73",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Erster Wettkampftag in Peking",
-   "titel": "Kurzbahn-WM: Schwarz holt Bronze über 1500 Meter Freistil",
-   "text": "Sven Schwarz hat sich in Peking seine erste WM-Medaille gesichert. Der Hannoveraner schwamm in 14:14,37 Minuten persönliche Bestzeit.",
-   "datum": "2026-12-01T17:29:00.000Z",
-   "link": "https://www.zdfheute.de/sport/schwimmen-kurzbahn-wm-erster-wettkampftag-schwarz-bronze-weltrekorde-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-13fhxx0",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Im Alter von 93 Jahren",
-   "titel": "Oscar-Preisträger Michael Caine gestorben",
-   "text": "Der britische Schauspieler Michael Caine ist tot. Der zweifache Oscar-Preisträger starb im Alter von 93 Jahren. Er stand bis ins hohe Alter vor der Kamera.",
-   "datum": "2026-12-01T17:27:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1m6a009",
@@ -1664,17 +1945,6 @@
    ]
   },
   {
-   "id": "zdf-1dv8n6s",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "SPD stellt Thesenpapier vor",
-   "titel": "Von Machtfragen und KI-Klassenkampf",
-   "text": "Die SPD arbeitet an einem neuen Grundsatzprogramm und hat heute 111 dazugehörige Thesen vorgestellt. Im Zentrum steht dabei die Verknüpfung von Demokratie- und Verteilungsfragen.",
-   "datum": "2026-12-01T16:37:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/vorstellung-thesenpapier-spd-grundsatzprogramm-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-1t93hg4",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1688,17 +1958,6 @@
     "Ukraine",
     "Kiew"
    ]
-  },
-  {
-   "id": "zdf-195xemx",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Vorwurf übler Nachrede",
-   "titel": "Stadt Leipzig stellt Strafanzeige gegen Bill Kaulitz",
-   "text": "Nach der Bloßstellung eines Mitarbeiters des Ordnungsamts auf einem Konzert der Band Tokio Hotel hat die Stadt Leipzig eine Anzeige gegen den Sänger Bill Kaulitz gestellt.",
-   "datum": "2026-12-01T16:33:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/prominente/bill-kaulitz-anzeige-stadt-leipzig-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-10scb7w",
@@ -1715,28 +1974,6 @@
     "Israel",
     "Libanon"
    ]
-  },
-  {
-   "id": "zdf-9ia7qs",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Verteidigungsminister in Litauen",
-   "titel": "Pistorius: \"Russland tritt zunehmend aggressiv auf\"",
-   "text": "Bei seinem Besuch in Litauen warnt Verteidigungsminister Pistorius vor zunehmender russischer Aggression. Zugleich mahnt er Kiew zur Zurückhaltung bei Angriffen in der Ostsee.",
-   "datum": "2026-12-01T16:13:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/ukraine-krieg-russland-pistorius-litauen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-m6u49c",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Mehrheitsführer Schumer wiedergewählt",
-   "titel": "Machtprobe im Senat: Wohin steuern die US-Demokraten?",
-   "text": "Nach ihrem historischen Sieg bei den Midterms ringen die US-Demokraten um ihren künftigen Kurs. Im Senat wurde eine Personalwahl zum ersten großen Machtkampf der Partei.",
-   "datum": "2026-12-01T16:12:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/demokraten-usa-senat-schumer-van-hollen-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-ybnfs0",
@@ -1767,232 +2004,6 @@
    "stichworte": [
     "Kenia",
     "HIV"
-   ]
-  },
-  {
-   "id": "ts-6zlqqu",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Große Unterschiede in den Staaten",
-   "titel": "Wie die EZB das Inflationschaos bekämpfen will",
-   "text": "Die Inflationsrate in der Eurozone sinkt auf 3,7 Prozent. Große Unterschiede machen der EZB aber zu schaffen.",
-   "datum": "2026-12-01T15:49:47.704Z",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/konjunktur/inflation-322.json",
-   "stichworte": [
-    "Inflationsrate",
-    "EZB",
-    "Zinsen",
-    "Konjunktur"
-   ]
-  },
-  {
-   "id": "zdf-94s6e2",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "\"Ideale Persönlichkeit für den Vorsitz\"",
-   "titel": "Berlinale 2027: Hollywoodstar Willem Dafoe wird Jurypräsident",
-   "text": "Hollywoodstar Willem Dafoe übernimmt 2027 den Vorsitz der Berlinale-Jury. Das Filmfestival habe seit Jahrzehnten einen besonderen Platz in seinem Herzen, erklärte der Schauspieler.",
-   "datum": "2026-12-01T15:39:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/berlinale-jury-praesident-dafoe-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "ts-1rorm6d",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Urteil des EGMR",
-   "titel": "Russland entzog ukrainischen Kindern Freiheit und Identität",
-   "text": "Mit dem Einmarsch auf der Krim 2014 begann die Verschleppung Tausender ukrainischer Kinder nach Russland.",
-   "datum": "2026-12-01T15:28:24.974Z",
-   "link": "https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.json",
-   "stichworte": [
-    "Russland",
-    "Ukraine",
-    "Krim"
-   ]
-  },
-  {
-   "id": "zdf-1pkqbzb",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Bericht des UN-Menschenrechtsbüros",
-   "titel": "UNO wirft Israel Kriegsverbrechen im Libanon vor",
-   "text": "Die UNO wirft Israel und der Hisbollah Kriegsverbrechen vor und fordert ein internationales Handeln. Israel weist den Bericht als \"parteiisch\" zurück.",
-   "datum": "2026-12-01T15:26:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/israel-libanon-un-kriegsverbrechen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "ts-dw6qtn",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Wahl des Ministerpräsidenten",
-   "titel": "Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
-   "text": "Die AfD will den Ministerpräsidenten von Sachsen-Anhalt stellen - andere Parteien wollen das verhindern.",
-   "datum": "2026-12-01T15:07:16.405Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.json",
-   "stichworte": [
-    "Landtagswahl Sachsen-Anhalt"
-   ]
-  },
-  {
-   "id": "ts-1yqd2mc",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Kampfabstimmung im US-Senat",
-   "titel": "Ein Demokraten-Duell, das richtungsweisend ist",
-   "text": "Wer führt künftig die Demokraten im US-Senat? Erstmals seit Jahrzehnten gibt es darüber eine Kampfabstimmung.",
-   "datum": "2026-12-01T15:00:26.588Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-demokraten-senat-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/usa-demokraten-senat-100.json",
-   "stichworte": [
-    "USA",
-    "Demokraten",
-    "Senate",
-    "Chuck Schumer"
-   ]
-  },
-  {
-   "id": "ts-120ha4a",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Welt-Aids-Tag",
-   "titel": "Tabu trotz guter Therapie-Möglichkeiten",
-   "text": "Etwa 100.000 Menschen leben in Deutschland mit einer HIV-Infektion, schätzt das Robert Koch-Institut.",
-   "datum": "2026-12-01T14:17:59.524Z",
-   "link": "https://www.tagesschau.de/inland/aids-deutschland-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/aids-deutschland-100.json",
-   "stichworte": [
-    "HIV",
-    "Welt-AIDS-Tag"
-   ]
-  },
-  {
-   "id": "ts-1a64xba",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Regierungskreise melden Einigung",
-   "titel": "Koalition einigt sich auf Kompromiss bei Frührente",
-   "text": "Die Koalition scheint sich bei der abschlagsfreien Frührente nach 45 Beitragsjahren einig zu sein.",
-   "datum": "2026-12-01T14:12:44.503Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.json",
-   "stichworte": [
-    "Bundesregierung",
-    "Rente mit 63"
-   ]
-  },
-  {
-   "id": "ts-6a0wqf",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Erster Staatsbesuch in China",
-   "titel": "Nordkoreas Machthaber Kim in Peking",
-   "text": "Kim Jong Un ist nicht das erste Mal in China - es ist aber sein erster Staatsbesuch im Nachbarland.",
-   "datum": "2026-12-01T13:33:50.608Z",
-   "link": "https://www.tagesschau.de/ausland/asien/kim-xi-china-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/asien/kim-xi-china-100.json",
-   "stichworte": [
-    "China",
-    "Nordkorea",
-    "Kim Jong Un",
-    "Xi Jinping"
-   ]
-  },
-  {
-   "id": "ts-1wv30iu",
-   "quelle": "tagesschau",
-   "thema": "Investigativ",
-   "kontext": "Streichung des Fernunterrichtsgesetzes",
-   "titel": "Kein Schutz mehr vor dubiosen Online-Lernangeboten?",
-   "text": "Das Fernunterrichtsschutzgesetz soll vor dubiosen Online-Lernangeboten schützen - und jetzt abgeschafft werden.",
-   "datum": "2026-12-01T13:16:39.072Z",
-   "link": "https://www.tagesschau.de/investigativ/swr/fernunterrichtsschutzgesetz-online-lernen-verbraucherschutz-100.html",
-   "details": "https://www.tagesschau.de/api2u/investigativ/swr/fernunterrichtsschutzgesetz-online-lernen-verbraucherschutz-100.json",
-   "stichworte": [
-    "Unterricht",
-    "Verbraucherschutz"
-   ]
-  },
-  {
-   "id": "ts-1bfxyx4",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Sorge vor Flächenbrand",
-   "titel": "Peking greift in Aktienmärkte ein",
-   "text": "In China fallen die Aktienkurse schon seit fünf Monaten. Die Führung hat nun in den Markt eingegriffen.",
-   "datum": "2026-12-01T12:52:04.323Z",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/finanzen/marktbericht-china-eingriffe-100.json",
-   "stichworte": [
-    "China",
-    "Börse"
-   ]
-  },
-  {
-   "id": "ts-r4ul4y",
-   "quelle": "tagesschau",
-   "thema": "Wissen",
-   "kontext": "Welt-Aids-Tag",
-   "titel": "Mehr HIV-Neuinfektionen in Deutschland",
-   "text": "Die Zahl der HIV-Neuansteckungen in Deutschland ist leicht gestiegen.",
-   "datum": "2026-12-01T12:39:43.886Z",
-   "link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
-   "details": "https://www.tagesschau.de/api2u/wissen/gesundheit/welt-aids-tag-128.json",
-   "stichworte": [
-    "HIV",
-    "Welt Aids Tag"
-   ]
-  },
-  {
-   "id": "ts-1ftmfpr",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Terrorverdacht in Trier",
-   "titel": "Vorbildlich reagiert, wenig gefunden",
-   "text": "Nachdem ein 22-jähriger Jordanier einen Anschlag in Trier angekündigt hatte, ist der Befund, dass offenbar keine Gefahr bestand.",
-   "datum": "2026-12-01T12:29:46.976Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/terrorwarnung-trier-100.json",
-   "stichworte": [
-    "Terrorwarnung",
-    "Terrorverdacht",
-    "Trier"
-   ]
-  },
-  {
-   "id": "ts-7m7ab",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Personaler stellen weniger ein",
-   "titel": "Schlechte Aussichten für Berufseinsteiger",
-   "text": "Knapp jeder dritte Personalverantwortliche in Deutschland stellt aktuell keine Berufseinsteiger ein.",
-   "datum": "2026-12-01T12:00:43.676Z",
-   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.json",
-   "stichworte": [
-    "Jobs",
-    "Neueinstellung"
-   ]
-  },
-  {
-   "id": "ts-1ed89ll",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Bundeswehr an der NATO-Ostflanke",
-   "titel": "Pistorius besucht Soldaten in Litauen",
-   "text": "Seit diesem Jahr sind deutsche Bundeswehrsoldaten zum Schutz der NATO-Ostflanke in Litauen stationiert.",
-   "datum": "2026-12-01T11:48:47.146Z",
-   "link": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/pistorius-litauen-128.json",
-   "stichworte": [
-    "Litauen",
-    "Pistorius",
-    "Verteidigung",
-    "Bundeswehr"
    ]
   }
  ]
