@@ -1,26 +1,945 @@
 {
- "stand": "2026-12-06T13:25:59.449Z",
+ "stand": "2026-12-06T22:46:48.814Z",
  "quellen": [
   {
    "name": "tagesschau",
    "seite": "https://www.tagesschau.de",
    "ok": true,
-   "anzahl": 13
+   "anzahl": 27
   },
   {
    "name": "ZDFheute",
    "seite": "https://www.zdfheute.de",
    "ok": true,
-   "anzahl": 181
+   "anzahl": 186
   },
   {
    "name": "Deutschlandfunk",
    "seite": "https://www.deutschlandfunk.de",
    "ok": true,
-   "anzahl": 34
+   "anzahl": 32
   }
  ],
  "meldungen": [
+  {
+   "id": "zdf-1hfjvfw",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Newsticker",
+   "titel": "Schlagzeilen",
+   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+   "datum": "2026-12-06T22:30:00.000Z",
+   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-wgppw7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+   "text": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
+   "datum": "2026-12-06T22:30:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-blz6m7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Aktuelles zum Krieg in der Ukraine",
+   "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+   "datum": "2026-12-06T22:30:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-zdg1as",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Vor Ministerpräsidentenwahl",
+   "titel": "CDU-Fraktion in Sachsen-Anhalt schlägt geschäftsführende Innenministerin Zieschang als Kandidatin vor",
+   "text": "Zwei Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU-Fraktion auf eine eigene Kandidatin geeinigt. Die geschäftsführende Innenministerin Zieschang soll gegen den AfD-Politiker Siegmund antreten, wie mehrere Medien übereinstimmend berichten.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/cdu-fraktion-in-sachsen-anhalt-schlaegt-geschaeftsfuehrende-innenministerin-zieschang-als-kandidatin-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1s92caz",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Magdeburg",
+   "titel": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+   "text": "Drei Monate nach der Landtagswahl in Sachsen-Anhalt soll es am Dienstag im Landtag in Magdeburg zur Ministerpräsidentenwahl kommen. Der AfD-Politiker Siegmund will der deutschlandweit erste Ministerpräsident seiner Partei werden.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-zp90m0",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nahost",
+   "titel": "Israel: Oppositionsführer Eisenkot gibt Einigung zur Bildung einer Minderheitsregierung bekannt",
+   "text": "Israels Oppositionsführer Eisenkot hat die Einigung zur Bildung einer Minderheitsregierung bekanntgegeben. Der Vorsitzende der Mitte-Partei Jaschar und ehemalige Militärchef teilte Staatspräsident Herzog nach eigenen Angaben kurz vor Ablauf einer Frist mit, er genug Stimmen im neuen Parlament für die Bestätigung …",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/israel-oppositionsfuehrer-eisenkot-gibt-einigung-zur-bildung-einer-minderheitsregierung-bekannt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-ijlft",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Naher Osten",
+   "titel": "Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung",
+   "text": "Bundespräsident Steinmeier hat bei einem Besuch in Israel eine Zwei-Staaten-Lösung in Palästina angemahnt. Auch Israel müsse ‌ein Interesse daran ⁠haben, dass ⁠eine politische Lösung für diese von Krieg und Gewalt gezeichnete Nachbarschaft möglich bleibe, sagte der Bundespräsident bei einem Abendessen mit dem …",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wirbt-in-israel-fuer-zwei-staaten-loesung-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1hkaipt",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Großbritannien",
+   "titel": "Präsident Selenskyj besucht ukrainische Piloten",
+   "text": "Präsident Selenskyj hat in Großbritannien ukrainische Kampfjet-Piloten in einem Ausbildungszentrum getroffen.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/praesident-selenskyj-besucht-ukrainische-piloten-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1y768x",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nach Absturz von US-Kampfjet",
+   "titel": "US-Militär räumt Abschuss durch eigene Streitkräfte ein",
+   "text": "Das vor zwei Tagen über der Straße von Hormus abgestürzte US-Kampfflugzeug ist nach Angaben des US-Militärs versehentlich von amerikanischen Streitkräften zum Absturz gebracht worden.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/us-militaer-raeumt-abschuss-durch-eigene-streitkraefte-ein-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1m7goxd",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Mittlerer Osten",
+   "titel": "Drohne trifft Al-Faisaliah-Turm im saudischen Riad",
+   "text": "In der saudi-arabischen Hauptstadt Riad ist eine Drohne in einem markanten Wolkenkratzer eingeschlagen.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/drohne-trifft-al-faisaliah-turm-im-saudischen-riad-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1cyj01d",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "USA",
+   "titel": "Mehrheitsführer der Demokraten im Senat will 2028 nicht mehr antreten",
+   "text": "Der ​designierte Mehrheitsführer der Demokraten im US-Senat, Schumer, will sich 2028 nicht um ‌eine Wiederwahl bemühen.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/mehrheitsfuehrer-der-demokraten-im-senat-will-2028-nicht-mehr-antreten-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-x6c1vb",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Parteitag in Berlin",
+   "titel": "Grüne fordern mehr Engagement für Entwicklung europäischer KI",
+   "text": "Die Grünen fordern mehr Engagement für die Entwicklung einer souveränen europäischen Künstlichen Intelligenz. Auf ihrem Parteitag in Berlin beschlossen die Delegierten einen Leitantrag, in dem verlangt wird, das System müsse innovativ, sicher, demokratisch und nachhaltig sein.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/gruene-fordern-mehr-engagement-fuer-entwicklung-europaeischer-ki-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-6nfb31",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Westafrika",
+   "titel": "Gambias Präsident wiedergewählt",
+   "text": "In Gambia ist Präsident Barrow wiedergewählt worden.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/gambias-praesident-wiedergewaehlt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1wxm427",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Saisonfinale",
+   "titel": "Verstappen gewinnt Formel-1-Rennen in Abu Dhabi",
+   "text": "Der Formel-1-Rennfahrer Max Verstappen hat das Saisonfinale in Abu Dhabi gewonnen.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/verstappen-gewinnt-formel-1-rennen-in-abu-dhabi-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-16dm451",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Afrika",
+   "titel": "Mehr als 70 Tote bei Angriffen in Nigeria",
+   "text": "Bei mehreren bewaffneten Angriffen auf Dörfer in Nigeria sind mehr als 70 Menschen getötet worden.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/mehr-als-70-tote-bei-angriffen-in-nigeria-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-gr6cr2",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Fußball-Bundesliga",
+   "titel": "Dortmund nach Sieg über Schalke wieder Tabellenführer",
+   "text": "In der Fußball-Bundesliga hat Schalke gegen Dortmund mit 0:1 verloren. Der BVB ging in der 19. Minute durch Stürmer Serhou Guirassy in Führung gegangen.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/dortmund-nach-sieg-ueber-schalke-wieder-tabellenfuehrer-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-3xaon4",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Zweitägiger Einsatz",
+   "titel": "Polizei im Norden kontrolliert Bahnreisende und stellt Waffen sicher",
+   "text": "Die Polizei im Norden Deutschlands hat bei Kontrollen von Bahnreisenden binnen zwei Tagen 46 Waffen und andere verbotene Gegenstände beschlagnahmt.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/polizei-im-norden-kontrolliert-bahnreisende-und-stellt-waffen-sicher-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1upu07r",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nahost",
+   "titel": "Israel tötet Militärchef der Hamas im Gazastreifen",
+   "text": "Die israelische Armee hat den Militärchef der Terrororganisation Hamas getötet. Das Büro von Ministerpräsident Netanjahu erklärte, der Chef der Al-Kassam-Brigaden, Sabih, sei verantwortlich für Terroranschläge auf Zivilisten und Soldaten.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/israel-toetet-militaerchef-der-hamas-im-gazastreifen-108.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-g5r7g7",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Australien",
+   "titel": "Tausende gedenken in Sydney der Opfer des Anschlags von Bondi Beach",
+   "text": "In Australien haben sich viele tausend Menschen am Bondi Beach in Sydney versammelt, um an die Opfer des Terroranschlags vor fast einem Jahr zu erinnern. Auch Premierminister Albanese nahm an dem Gedenkkonzert teil, das das jüdische Zentrum Chabad of Bondi organisiert hat.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/tausende-gedenken-in-sydney-der-opfer-des-anschlags-von-bondi-beach-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-5susv",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Transportfahrer getötet",
+   "titel": "Kämpfe beeinträchtigen Hilfe für Ebola-Patienten in Demokratischer Republik Kongo",
+   "text": "In der Demokratischen Republik Kongo beeinträchtigen Kämpfe zwischen Regierungstruppen und zahlreichen Milizen die Versorgung von Ebola-Patienten.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/kaempfe-beeintraechtigen-hilfe-fuer-ebola-patienten-in-demokratischer-republik-kongo-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-108qm43",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Weihnachtsgeschäft",
+   "titel": "Handel beklagt Kundenmangel in Innenstädten",
+   "text": "Der deutsche Handel zeigt sich unzufrieden mit dem bisherigen Weihnachtsgeschäft.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/handel-beklagt-kundenmangel-in-innenstaedten-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1bmm2p0",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wadephul in Pakistan",
+   "titel": "Chance für Diplomatie im Iran-Krieg",
+   "text": "Deutschland und Pakistan wollen sich für eine diplomatische Lösung des Iran-Kriegs einsetzen.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/chance-fuer-diplomatie-im-iran-krieg-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1fhnfwg",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Abstimmung",
+   "titel": "Referendum in Slowenien über Steuer- und Gesundheitspolitik",
+   "text": "In Slowenien haben die Menschen in einem Referendum über die Steuer- und Gesundheitspolitik der Regierung abgestimmt.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/referendum-in-slowenien-ueber-steuer-und-gesundheitspolitik-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-171zjbi",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Libanon",
+   "titel": "Gewaltsame Hisbollah-Proteste: Präsident Aoun warnt vor Eskalation",
+   "text": "Im Libanon hat nach Ausschreitungen bei Protesten von Unterstützern der pro-iranischen Hisbollah-Miliz Präsident Aoun vor einer Eskalation gewarnt.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/gewaltsame-hisbollah-proteste-praesident-aoun-warnt-vor-eskalation-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1i88ory",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Rechtsextremismus",
+   "titel": "Bundesjustizministerin Hubig: AfD-Verbotsverfahren \"endlich systematisch prüfen\"",
+   "text": "Bundesjustizministerin Hubig dringt auf Klarheit über ein AfD-Verbotsverfahren. Die SPD-Politikerin sagte, man müsse endlich systematisch prüfen, ob der Schritt vor dem Bundesverfassungsgericht beantragt werden müsse.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/bundesjustizministerin-hubig-afd-verbotsverfahren-endlich-systematisch-pruefen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1235rdm",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "\"Motor der Demokratie\"",
+   "titel": "Staatsminister Rauhe fordert bessere Rahmenbedingungen für das Ehrenamt",
+   "text": "Der Staatsminister für Sport und Ehrenamt, Rauhe, hält freiwilliges Engagement in Vereinen und Initiativen für eine wichtige Stütze der Demokratie. Zugleich mahnte er aber bessere Rahmenbedingungen an.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/staatsminister-rauhe-fordert-bessere-rahmenbedingungen-fuer-das-ehrenamt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-hgvqul",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Geteilte Insel",
+   "titel": "Parlamentswahl in Nordzypern: Opposition vor Wahlsieg - möglicher Rückenwind für Befürworter einer Wiedervereinigung",
+   "text": "In der Türkischen Republik Nordzypern wählen die Menschen heute ein neues Parlament.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/parlamentswahl-in-nordzypern-opposition-vor-wahlsieg-moeglicher-rueckenwind-fuer-befuerworter-einer--100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-17zmvt3",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Social Media-Verbot",
+   "titel": "Meta sperrt in Australien mehr als 1,5 Millionen Konten von Kinder und Jugendlichen unter 16 Jahren",
+   "text": "In Australien hat der Facebook- und Instagram-Konzern Meta nach eigenen Angaben mehr als eineinhalb Millionen Konten von Jugendlichen unter 16 Jahren gesperrt.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/meta-sperrt-in-australien-mehr-als-1-5-millionen-konten-von-kinder-und-jugendlichen-unter-16-jahren-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-145swks",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Kinder- und Jugendgipfel",
+   "titel": "500 junge Menschen übergeben Forderungen an die Bundesregierung - viel Austausch, aber Zweifel an politischen Folgen",
+   "text": "500 junge Menschen haben beim Kinder- und Jugendgipfel in Bonn Forderungen und Erwartungen an die Bundesregierung formuliert. Sie trugen sie drei Tage lang zusammen. Es geht unter anderem um Schule, Bildung, Wehrdienst, Wohlstand, Schutz im digitalen Raum, mentale Gesundheit und Lebensentwürfe.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/500-junge-menschen-uebergeben-forderungen-an-die-bundesregierung-viel-austausch-aber-zweifel-an-poli-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-ssrfk8",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Todesstrafe",
+   "titel": "Erste Militärhinrichtung in den USA seit 65 Jahren",
+   "text": "Das US-Militär hat erstmals seit 65 Jahren wieder eine Hinrichtung vollstreckt. Nach Angaben der Armee wurde ein 56-jähriger ehemaliger Major und Militärpsychiater auf dem Militärstützpunkt Fort Hood im Bundesstaat Texas von einem Erschießungskommando getötet.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/erste-militaerhinrichtung-in-den-usa-seit-65-jahren-108.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-qen9c9",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Bundesparteitag",
+   "titel": "Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
+   "text": "Bundeskanzler Merz hat den Vorsitzenden der Grünen, Brantner und Banaszak, zu ihrer Wiederwahl gratuliert. Er freue sich auf den weiteren konstruktiven Austausch und die demokratischen und manchmal auch kontroversen Debatten mit ihnen, teilte der CDU-Vorsitzende mit.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-gys0js",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Ex-Grünenchef",
+   "titel": "Habeck räumt ein: AKW-Weiterbetrieb hätte günstigeren Strom gebracht - Rückkehr in Politik vorerst ausgeschlossen",
+   "text": "Der ehemalige Vizekanzler und frühere Grünenchef Habeck hat eingeräumt, dass Deutschland mit weiterlaufenden Atomkraftwerken mehr günstigen Strom gehabt hätte.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/habeck-raeumt-ein-akw-weiterbetrieb-haette-guenstigeren-strom-gebracht-rueckkehr-in-politik-vorerst--100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-y1bgj",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Vor Wahl in Sachsen-Anhalt",
+   "titel": "Reporter ohne Grenzen sagt ARD, ZDF und Deutschlandradio Unterstützung zu",
+   "text": "Der Generalsekretär von Reporter ohne Grenzen, Thibaut Bruttin, hat der ARD, dem ZDF und dem Deutschlandradio vor der Ministerpräsidentenwahl in Sachsen-Anhalt in der kommenden Woche Unterstützung zugesagt.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/reporter-ohne-grenzen-sagt-ard-zdf-und-deutschlandradio-unterstuetzung-zu-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-7514fd",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Raumfahrt",
+   "titel": "Europa will selbst Astronauten in den Weltraum bringen",
+   "text": "Die europäische Raumfahrtbehörde ESA will innerhalb von zehn Jahren eigenständig Astronauten ins All bringen. Eine Startmöglichkeit gibt es in Französisch-Guyana. Nun möchte die ESA eine Rakete entwickeln, die auch Menschen ins All bringen kann.",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/europa-will-selbst-astronauten-in-den-weltraum-bringen-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-19jiglv",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wetter",
+   "titel": "In der Nacht meist bedeckt - örtlich Glatteis möglich",
+   "text": "Das Wetter:",
+   "datum": "2026-12-06T22:29:15.000Z",
+   "link": "https://www.deutschlandfunk.de/in-der-nacht-meist-bedeckt-oertlich-glatteis-moeglich-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1x2lzp3",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Ministerpräsidentenwahl",
+   "titel": "Berichte: CDU Sachsen-Anhalt schickt Zieschang ins Rennen",
+   "text": "Für das Ministerpräsidentenamt in Magdeburg gibt es offenbar eine vierte Kandidatur: Nach Berichten hat sich die CDU mit Tamara Zieschang auf eine eigene Kandidatin verständigt.",
+   "datum": "2026-12-06T21:50:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-cdu-zieschang-wahl-ministerpraesidentin-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-8htyzz",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Ministerpräsidentenwahl in Sachsen-Anhalt",
+   "titel": "CDU einigt sich auf Ministerin Zieschang als Kandidatin",
+   "text": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt.",
+   "datum": "2026-12-06T21:43:43.131Z",
+   "link": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/cdu-kandidatin-100.json",
+   "stichworte": [
+    "Sachsen-Anhalt",
+    "CDU"
+   ]
+  },
+  {
+   "id": "zdf-1hdygqh",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "AfD hofft auf Sieg in Sachsen-Anhalt",
+   "titel": "Siegmund will Ministerpräsident werden: Was man wissen muss",
+   "text": "Für den 8. Dezember ist die Wahl des Ministerpräsidenten in Sachsen-Anhalt terminiert. Wie läuft die Wahl ab und wann ist mit einem Ergebnis zu rechnen? Ein Überblick.",
+   "datum": "2026-12-06T21:41:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-189lmrk",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Drei Monate nach der Entbindung",
+   "titel": "Handball: Smits 3 Monate nach Geburt wieder auf dem Parkett",
+   "text": "Nur dreieinhalb Monate nach der Entbindung steht Xenia Smits schon wieder mit den DHB-Frauen auf dem Parkett.",
+   "datum": "2026-12-06T21:16:00.000Z",
+   "link": "https://www.zdfheute.de/sport/video/xenia-smits-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-2wcd2n",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Wintersport",
+   "titel": "Ski Alpin: Grammel mit nächstem Top-Resultat",
+   "text": "Anton Grammel hat im Riesenslalom von Beaver Creek seine starke Form bewiesen. Der DSV-Skirennläufer wurde starker Sechster. Auch Fabian Gratz überzeugte. Den Sieg holte Marco Odermatt.",
+   "datum": "2026-12-06T21:10:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/riesenslalom-beaver-creek-6-dezember-highlights-100",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1jk5uiy",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Einigung auf Koalition verkündet",
+   "titel": "Eisenkot meldet Regierungsbildung in Israel",
+   "text": "Israel steht vor einem Machtwechsel: Ex-Militärchef Eisenkot teilte mit, er habe eine Koalition geschmiedet.",
+   "datum": "2026-12-06T20:10:48.661Z",
+   "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/eisenkot-israel-regierungsbildung-100.json",
+   "stichworte": [
+    "Eilmeldung",
+    "Israel",
+    "Eisenkot"
+   ]
+  },
+  {
+   "id": "zdf-103oski",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Deutlicher Appell in Jerusalem",
+   "titel": "Steinmeier: Nicht jeder Kritiker ist ein \"Feind Israels\"",
+   "text": "Bei seinem Abschiedsbesuch hat Bundespräsident Steinmeier an Israel appelliert, auf Kritik nicht pauschal mit Schärfe zu reagieren. Zugleich bekundete er seine Verbundenheit.",
+   "datum": "2026-12-06T20:07:00.000Z",
+   "link": "https://www.zdfheute.de/politik/steinmeier-jerusalem-israel-kritik-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-194m2f9",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Treffen in Rom",
+   "titel": "Le Pen und Meloni suchen Schulterschluss",
+   "text": "Freundinnen waren Le Pen und Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden.",
+   "datum": "2026-12-06T19:40:24.212Z",
+   "link": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/treffen-rechte-italien-100.json",
+   "stichworte": [
+    "Italien",
+    "Rechtspopulisten",
+    "Frankreich"
+   ]
+  },
+  {
+   "id": "zdf-1iy0uw",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Regierungsbildung ohne Netanjahu",
+   "titel": "Eisenkot will Israel mit Minderheitsregierung führen",
+   "text": "Gadi Eisenkot will in Israel eine Minderheitsregierung bilden und so Benjamin Netanjahu ablösen. Eisenkot teilte Israels Präsident Herzog mit, er habe eine Koalition geschmiedet.",
+   "datum": "2026-12-06T19:28:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-fq3bau",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Drohnenangriff in Saudi-Arabien",
+   "titel": "Huthi-Miliz beschießt Wolkenkratzer in Riad",
+   "text": "Am Samstag hatte die Huthi-Miliz gedroht, den Turm anzugreifen - nun wurde er offenbar getroffen.",
+   "datum": "2026-12-06T19:08:47.163Z",
+   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/riad-wolkenkratzer-100.json",
+   "stichworte": [
+    "Riad",
+    "Huthi"
+   ]
+  },
+  {
+   "id": "zdf-18ib51h",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Absturz hinter Skirennfahrer",
+   "titel": "Kameradrohne kracht auf Riesenslalom-Piste",
+   "text": "Während der Fahrt von Skirennläufer Christian Borgnaes kracht eine Videodrohne hinter ihm auf die Piste. Die Szene im Relive. Erinnerungen an den Drohnen-Crash mit Marcel Hirscher werden wach.",
+   "datum": "2026-12-06T19:08:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-drohne-riesenslalom-beaver-creek-100",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-qa7i7m",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Handball-EM",
+   "titel": "DHB-Frauen erreichen EM-Hauptrunde vorzeitig",
+   "text": "Die DHB-Frauen haben sich vorzeitig für die EM-Hauptrunde qualifiziert. Das Team setzte sich mit 33:13 gegen Serbien durch und sicherte sich damit Platz eins der Vorrundengruppe F.",
+   "datum": "2026-12-06T19:02:00.000Z",
+   "link": "https://www.zdfheute.de/sport/handball-em-dhb-frauen-serbien-njinkeu-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-cjmh4i",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Handball-EM",
+   "titel": "Norwegen kanzelt Schweiz 38:30 ab",
+   "text": "Die Norwegerinnen haben die EM-Hauptrunde vorzeitig erreicht. Der Weltmeister ließ der Schweiz beim 38:20 keine Chance.",
+   "datum": "2026-12-06T19:00:00.000Z",
+   "link": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/em-2026-vorrunde-norwegen-schweiz-zusammenfassung-highlights-100",
+   "stichworte": []
+  },
+  {
+   "id": "ts-11ol24n",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Recherchetool zur NS-Vergangenheit",
+   "titel": "Mehr als eine \"weitere Nazi-Suchmaschine\"",
+   "text": "Waren die Großeltern Mitglieder der NSDAP? Ein neues Online-Tool soll kostenfrei bei der Recherche helfen.",
+   "datum": "2026-12-06T18:50:52.629Z",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/ns-spurensuche-tool-koeln-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/gesellschaft/ns-spurensuche-tool-koeln-100.json",
+   "stichworte": [
+    "Nationalsozialismus"
+   ]
+  },
+  {
+   "id": "ts-yppxzy",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Opfer überwiegend Christen",
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria",
+   "text": "Die Hintergründe sind noch nicht geklärt - allerdings verschärft der Klimawandel Streitigkeiten um Landflächen.",
+   "datum": "2026-12-06T18:46:04.771Z",
+   "link": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/afrika/nigeria-angriffe-100.json",
+   "stichworte": [
+    "Nigeria",
+    "Angriffe"
+   ]
+  },
+  {
+   "id": "zdf-1bb07i7",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Stammzellenspende oft einzige Chance",
+   "titel": "Pauline, 16, hat zum zweiten Mal Leukämie",
+   "text": "Für viele Menschen mit Leukämie ist eine Stammzellspende die einzige Chance auf Heilung, auch für Pauline. In ihrem Alltag schöpft sie Kraft.",
+   "datum": "2026-12-06T18:07:00.000Z",
+   "link": "https://www.zdfheute.de/video/leukaemie-stammzellenspende-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1sm6o8b",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Abschiedsbesuch in Jerusalem",
+   "titel": "Steinmeier wirbt in Israel für Zweistaatenlösung",
+   "text": "Der Bundespräsident nutzte ein Treffen mit Israels Präsident Herzog für einen Appell im Nahostkonflikt.",
+   "datum": "2026-12-06T17:45:29.626Z",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/israel-steinmeier-herzog-besuch-100.json",
+   "stichworte": [
+    "Steinmeier",
+    "Israel"
+   ]
+  },
+  {
+   "id": "zdf-16u095a",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Bundespräsident auf Abschiedstour",
+   "titel": "Steinmeier in Israel vor schwierigen Fragen",
+   "text": "Der scheidende Bundespräsident Frank-Walter Steinmeier ist im Nahen und Mittleren Osten auf Abschiedstour. In Israel erwarten ihn schwierige Fragen.",
+   "datum": "2026-12-06T17:45:00.000Z",
+   "link": "https://www.zdfheute.de/politik/bundespraesident-steinmeier-abschiedstour-israel-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1skocni",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Kairos \"Little Gaza\"",
+   "titel": "Wie Ägypten für geflohene Palästinenser zur Heimat wird",
+   "text": "Krieg, Hunger, Zerstörung - seit Jahren fliehen Menschen aus Gaza. Mehr als 100.000 sind seit Oktober 2023 nach Ägypten gekommen, in Kairo bauen sich viele ein neues Leben auf.",
+   "datum": "2026-12-06T17:40:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/aegypten-kairo-gaza-palestinenser-gefluechtete-heimat-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1n5t1gg",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Weltcup in Innsbruck-Igls",
+   "titel": "Viererbob: Showdown im Eiskanal von Innsbruck",
+   "text": "Zur Halbzeit Zweiter will Francesco Friedrich im Finale an seinem Landsmann Adam Ammour vorbei. Die Entscheidung im 2. Lauf in der Zusammenfassung von Felix Tusche.",
+   "datum": "2026-12-06T17:20:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/viererbob-highlights-innsbruck-francesco-friedrich-100",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-4mqf30",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Luftangriff in Gaza-Stadt",
+   "titel": "Israel: Militärchef der Hamas in Gaza getötet",
+   "text": "Israel meldet den Tod des Militärchefs der Hamas im Gazastreifen. Die israelische Armee habe Nafez Sabih bei einem Luftangriff in der Stadt Gaza getötet.",
+   "datum": "2026-12-06T17:19:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-augps6",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Wintersport",
+   "titel": "Wintersport kompakt vom 6. Dezember",
+   "text": "Die Höhepunkte des Wintersports kompakt zusammengefasst. Mit Bob, Biathlon, Noko, Skispringen, Snowboard, Langlauf.",
+   "datum": "2026-12-06T17:17:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/wintersport-kompakt-6-dezember-2026-100",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1c6tstj",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Vor Ministerpräsidentenwahl",
+   "titel": "Sachsen-Anhalt: Voigt mahnt, \"nicht hysterisch zu sein\"",
+   "text": "Mit Blick auf die Ministerpräsidentenwahl in Sachsen-Anhalt rät Mario Voigt (CDU) zu Gelassenheit. Es blieben noch 48 Stunden, um einen gemeinsamen Kandidaten zu finden.",
+   "datum": "2026-12-06T16:57:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/voigt-cdu-sachsen-anhalt-ministerpraesident-wahl-afd-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-scewtd",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Weltcup in Innsbruck",
+   "titel": "Skeleton: Heraskewytsch setzt mit seinem Anzug ein Zeichen",
+   "text": "Nach dem Olympia-Ausschluss zeigt Skeletoni Wladyslaw Heraskewytsch mit einem Spezialanzug auch in dieser Saison seinen Protest gegen den russischen Angriffskrieg auf die Ukraine.",
+   "datum": "2026-12-06T16:43:49.000Z",
+   "link": "https://www.zdfheute.de/sport/video/wintersport-skeleton-weltcup-innsbruck-wladyslaw-heraskewytsch-anzug-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-zbbhn1",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Grünen-Parteichef zu Sachsen-Anhalt",
+   "titel": "Banaszak nennt Bedingung für möglichen CDU-Kandidaten",
+   "text": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt würden die Grünen auch einen CDU-Kandidaten wählen, sagt ihr Parteichef Banaszak im ZDF-Interview. Aber unter einer Bedingung.",
+   "datum": "2026-12-06T16:37:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/gruene-banaszak-interview-sachsen-anhalt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1vn4e5p",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Kindergarten in der Ukraine",
+   "titel": "Ein Leben ohne Krieg kennen die Kinder nicht",
+   "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt: fast dauernd Luftalarm, Kita im Keller, gespielt wird Krieg.",
+   "datum": "2026-12-06T16:29:43.446Z",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/ukraine-kindergaerten-100.json",
+   "stichworte": [
+    "Ukraine",
+    "Kindergarten"
+   ]
+  },
+  {
+   "id": "zdf-l895go",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Schlägereien überschatten Revierderby",
+   "titel": "Blasse Dortmunder gewinnen auf Schalke",
+   "text": "Mit einem glanzlosen Sieg auf Schalke hat Borussia Dortmund die Bundesliga-Tabellenführung verteidigt. Nach zuletzt zwei Pleiten setzte sich der BVB im 101. Derby mit 1:0 durch.",
+   "datum": "2026-12-06T16:23:00.000Z",
+   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-mmwc0i",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Merle Abel berichtet aus Hamburg",
+   "titel": "Sie beobachtet Abschiebungen: \"Die Kinder haben geschrien\"",
+   "text": "Merle Abel hat jahrelang Abschiebungen beobachtet, nun beendet sie die Tätigkeit. Im Interview spricht sie über die Arbeit, schwierige Situationen und die Lage von Kindern.",
+   "datum": "2026-12-06T16:15:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/merle-abel-abschiebungen-beobachterin-hamburg-flughafen-kinder-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-5obfla",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Kurz vor Ministerpräsidentenwahl",
+   "titel": "CDU öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
+   "text": "Die CDU könnte nun doch mit einem eigenen Kandidaten versuchen, einen AfD-Ministerpräsidenten zu verhindern.",
+   "datum": "2026-12-06T15:57:47.581Z",
+   "link": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/sachsen-anhalt-cdu-100.json",
+   "stichworte": [
+    "Sachsen-Anhalt",
+    "CDU"
+   ]
+  },
+  {
+   "id": "ts-i4nuxc",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "DAK-Gesundheit",
+   "titel": "Wieder mehr Rauschtrinken unter jungen Menschen",
+   "text": "Laut der DAK-Gesundheit gab es 2025 einen Anstieg stationärer Behandlungen. Besonders bei einer Altersgruppe.",
+   "datum": "2026-12-06T15:38:20.293Z",
+   "link": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
+   "details": "https://www.tagesschau.de/api2u/inland/alkohol-jugendliche-106.json",
+   "stichworte": [
+    "Alkohol",
+    "Komasaufen",
+    "Jugendliche"
+   ]
+  },
+  {
+   "id": "zdf-qi1nxk",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Skisprung-Weltcup",
+   "titel": "Wegen Helm: Gelb-Rot für Domen Prevc",
+   "text": "Skisprung-Star Domen Prevc wird beim Weltcup in Wisla wegen eines nicht regelkonformen Helms disqualifiziert. Es ist die zweite Gelbe Karte in dieser Saison, das bedeutet Rot und eine Sperre.",
+   "datum": "2026-12-06T15:25:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringen-maenner-wisla-domen-prevc-disqualifikation-100",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-805woq",
+   "quelle": "ZDFheute",
+   "thema": "Inland",
+   "kontext": "Anstehende Ministerpräsidentenwahl",
+   "titel": "Sachsen-Anhalt: CDU erwägt, eigenen Kandidaten aufzustellen",
+   "text": "Die CDU in Sachsen-Anhalt behält sich kurz vor der Ministerpräsidentenwahl am Dienstag vor, einen eigenen Kandidaten aufzustellen. Das zeigt ein Schreiben des Landesvorstands.",
+   "datum": "2026-12-06T15:10:00.000Z",
+   "link": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-uzz7fg",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Parteitag der Grünen",
+   "titel": "Mit hochgesteckten Zielen ins nächste Jahr",
+   "text": "Die Grünen haben sich für 2027 selbstbewusste Ziele gesetzt: Sie wollen die demokratische Mitte erobern.",
+   "datum": "2026-12-06T14:51:45.450Z",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
+   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/gruene-parteitag-290.json",
+   "stichworte": [
+    "Grüne",
+    "Parteitag"
+   ]
+  },
+  {
+   "id": "ts-9c54xk",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Streit über Umgang mit der AfD",
+   "titel": "BSW-Vize kehren der Partei den Rücken",
+   "text": "Sie sehen unter der Parteigründerin Wagenknecht eine politische Verschiebung nach rechts.",
+   "datum": "2026-12-06T14:50:07.728Z",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
+   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/bsw-austritte-104.json",
+   "stichworte": [
+    "BSW",
+    "Austritte"
+   ]
+  },
+  {
+   "id": "zdf-1g9nxsk",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "+++ Wintersport-Blog +++",
+   "titel": "Nächster herber Rückschlag für deutsche Skispringer",
+   "text": "Die kriselnden deutschen Skispringer haben auch in Wisla ein Wochenende zum Vergessen erlebt. Die Wintersport-News im Überblick.",
+   "datum": "2026-12-06T14:50:00.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1osl080",
+   "quelle": "ZDFheute",
+   "thema": "Panorama",
+   "kontext": "Portugal",
+   "titel": "Sintflutartige Regenfälle auf den Azoren",
+   "text": "Auf São Miguel, der größten der portugiesischen Inseln im Nordatlantik, wurden Häuser von Schlamm-Massen überflutet und Autos mitgerissen.",
+   "datum": "2026-12-06T14:46:00.000Z",
+   "link": "https://www.zdfheute.de/video/panorama-regenfaelle-azoren-portugal-video-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-zhj49k",
+   "quelle": "ZDFheute",
+   "thema": "Panorama",
+   "kontext": "Jürgen Spittler auf Sylt",
+   "titel": "Fast blind, aber weiter im Cockpit",
+   "text": "Über 5.000 Flugstunden, eine eigene Flugschule und eine Leidenschaft, die ihn seit Jahrzehnten begleitet: Die Welt von oben sehen. Bis sich 2021 für Jürgen Spittler alles ändert.",
+   "datum": "2026-12-06T14:34:00.000Z",
+   "link": "https://www.zdfheute.de/panorama/pilot-blind-augeninfarkt-juergen-spittler-sylt-fluglehrer-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1babuyk",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Unter strengen Sicherheitsvorkehrungen",
+   "titel": "Gedenken an Terroranschlag vom Bondi Beach",
+   "text": "Tausende Menschen haben sich am Bondi Beach in Sydney versammelt - in Erinnerung an die Opfer des Terroranschlags vor fast einem Jahr.",
+   "datum": "2026-12-06T14:33:41.000Z",
+   "link": "https://www.zdfheute.de/video/politik-terroranschlag-bondi-beach-video-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1cj5wiu",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Formel 1 in Bildern",
+   "titel": "Abu Dhabi: Verstappen gewinnt Saisonfinale",
+   "text": "Die Formel 1: Das Wichtigste der Rennserie in Bildern.",
+   "datum": "2026-12-06T14:33:00.000Z",
+   "link": "https://www.zdfheute.de/sport/formel-1-saison-2026-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-16yvl38",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "2. Fußball-Bundesliga",
+   "titel": "Magdeburg fertigt Wolfsburg ab",
+   "text": "So läuft der Spieltag in der 2. Fußball-Bundesliga: Spielplan, Konferenz-Liveticker, Ergebnisse, Tabelle.",
+   "datum": "2026-12-06T14:23:00.000Z",
+   "link": "https://www.zdfheute.de/sport/2-bundesliga-fussball-tabelle-spiele-statistiken-ergebnisse-liveticker-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-ek3ipp",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Machtkampf im Libanon",
+   "titel": "Warum sich die Lage mit der Hisbollah jetzt zuspitzt",
+   "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der Hisbollah-Miliz. Im Land kommt es zu Ausschreitungen.",
+   "datum": "2026-12-06T13:56:06.471Z",
+   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/libanon-hisbollah-ausschreitungen-100.json",
+   "stichworte": [
+    "Libanon",
+    "Ausschreitungen",
+    "Hisbollah"
+   ]
+  },
+  {
+   "id": "ts-12n1f40",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "Speicher für Erneuerbare",
+   "titel": "Wo die Energiewende gerade in Fahrt kommt",
+   "text": "Ist Deutschland ist auf dem Weg in ein neues Energiezeitalter?",
+   "datum": "2026-12-06T13:51:20.695Z",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/energie/energiewende-strom-speicher-100.json",
+   "stichworte": [
+    "Energiewende",
+    "Erneuerbare Energien",
+    "Strom",
+    "Speicher"
+   ]
+  },
+  {
+   "id": "zdf-jgdeha",
+   "quelle": "ZDFheute",
+   "thema": "Panorama",
+   "kontext": "Promi-News in Bildern",
+   "titel": "Ein lächelndes Königspaar auf der Weihnachtskarte",
+   "text": "Die Weihnachtskarte von Charles und Camilla, Gemälde von Bob Ross versteigert und Jennifer Hudson singt beim Papst. Die Promi-News in Bildern.",
+   "datum": "2026-12-06T13:21:00.000Z",
+   "link": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
+   "stichworte": []
+  },
   {
    "id": "dlf-qyy94d",
    "quelle": "Deutschlandfunk",
@@ -33,50 +952,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-1upu07r",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Nahost",
-   "titel": "Israel tötet Militärchef der Hamas im Gazastreifen",
-   "text": "Die israelische Armee hat den Militärchef der Terrororganisation Hamas getötet. Das Büro von Ministerpräsident Netanjahu erklärte, der Chef der Al-Kassam-Brigaden, Sabih, sei verantwortlich für Terroranschläge auf Zivilisten und Soldaten.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/israel-toetet-militaerchef-der-hamas-im-gazastreifen-108.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-g5r7g7",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Australien",
-   "titel": "Tausende gedenken in Sydney der Opfer des Anschlags von Bondi Beach",
-   "text": "In Australien haben sich viele tausend Menschen am Bondi Beach in Sydney versammelt, um an die Opfer des Terroranschlags vor fast einem Jahr zu erinnern.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/tausende-gedenken-in-sydney-der-opfer-des-anschlags-von-bondi-beach-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-5susv",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Transportfahrer getötet",
-   "titel": "Kämpfe beeinträchtigen Hilfe für Ebola-Patienten in Demokratischer Republik Kongo",
-   "text": "In der Demokratischen Republik Kongo beeinträchtigen Kämpfe zwischen Regierungstruppen und zahlreichen Milizen die Versorgung von Ebola-Patienten.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/kaempfe-beeintraechtigen-hilfe-fuer-ebola-patienten-in-demokratischer-republik-kongo-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-108qm43",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Weihnachtsgeschäft",
-   "titel": "Handel beklagt Kundenmangel in Innenstädten",
-   "text": "Der deutsche Handel zeigt sich unzufrieden mit dem bisherigen Weihnachtsgeschäft.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/handel-beklagt-kundenmangel-in-innenstaedten-102.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-1gy1dl2",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -85,39 +960,6 @@
    "text": "Bundespräsident Steinmeier hat zum Auftakt seiner Reise in die Golfregion den von den USA und Israel geführten Krieg gegen den Iran kritisiert.",
    "datum": "2026-12-06T13:19:43.000Z",
    "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-krieg-gegen-den-iran-war-unklug-und-vermeidbar-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1bmm2p0",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wadephul in Pakistan",
-   "titel": "Chance für Diplomatie im Iran-Krieg",
-   "text": "Deutschland und Pakistan wollen sich für eine diplomatische Lösung des Iran-Kriegs einsetzen.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/chance-fuer-diplomatie-im-iran-krieg-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1fhnfwg",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Abstimmung",
-   "titel": "Referendum in Slowenien über Steuer- und Gesundheitspolitik",
-   "text": "In Slowenien stimmen die Menschen in einem Referendum über die Steuer- und Gesundheitspolitik der Regierung ab.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/referendum-in-slowenien-ueber-steuer-und-gesundheitspolitik-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-171zjbi",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Libanon",
-   "titel": "Gewaltsame Hisbollah-Proteste: Präsident Aoun warnt vor Eskalation",
-   "text": "Im Libanon hat nach Ausschreitungen bei Protesten von Unterstützern der pro-iranischen Hisbollah-Miliz Präsident Aoun vor einer Eskalation gewarnt.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/gewaltsame-hisbollah-proteste-praesident-aoun-warnt-vor-eskalation-100.html",
    "stichworte": []
   },
   {
@@ -143,72 +985,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-1i88ory",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Rechtsextremismus",
-   "titel": "Bundesjustizministerin Hubig: AfD-Verbotsverfahren \"endlich systematisch prüfen\"",
-   "text": "Bundesjustizministerin Hubig dringt auf Klarheit über ein AfD-Verbotsverfahren. Die SPD-Politikerin sagte, man müsse endlich systematisch prüfen, ob der Schritt vor dem Bundesverfassungsgericht beantragt werden müsse.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/bundesjustizministerin-hubig-afd-verbotsverfahren-endlich-systematisch-pruefen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1235rdm",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "\"Motor der Demokratie\"",
-   "titel": "Staatsminister Rauhe fordert bessere Rahmenbedingungen für das Ehrenamt",
-   "text": "Der Staatsminister für Sport und Ehrenamt, Rauhe, hält freiwilliges Engagement in Vereinen und Initiativen für eine wichtige Stütze der Demokratie. Zugleich mahnte er aber bessere Rahmenbedingungen an.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/staatsminister-rauhe-fordert-bessere-rahmenbedingungen-fuer-das-ehrenamt-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-hgvqul",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Geteilte Insel",
-   "titel": "Parlamentswahl in Nordzypern: Opposition vor Wahlsieg - möglicher Rückenwind für Befürworter einer Wiedervereinigung",
-   "text": "In der Türkischen Republik Nordzypern wählen die Menschen heute ein neues Parlament.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/parlamentswahl-in-nordzypern-opposition-vor-wahlsieg-moeglicher-rueckenwind-fuer-befuerworter-einer--100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-17zmvt3",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Social Media-Verbot",
-   "titel": "Meta sperrt in Australien mehr als 1,5 Millionen Konten von Kinder und Jugendlichen unter 16 Jahren",
-   "text": "In Australien hat der Facebook- und Instagram-Konzern Meta nach eigenen Angaben mehr als eineinhalb Millionen Konten von Jugendlichen unter 16 Jahren gesperrt.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/meta-sperrt-in-australien-mehr-als-1-5-millionen-konten-von-kinder-und-jugendlichen-unter-16-jahren-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-145swks",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Kinder- und Jugendgipfel",
-   "titel": "500 junge Menschen übergeben Forderungen an die Bundesregierung - viel Austausch, aber Zweifel an politischen Folgen",
-   "text": "500 junge Menschen haben beim Kinder- und Jugendgipfel in Bonn Forderungen und Erwartungen an die Bundesregierung formuliert. Sie trugen sie drei Tage lang zusammen. Es geht unter anderem um Schule, Bildung, Wehrdienst, Wohlstand, Schutz im digitalen Raum, mentale Gesundheit und Lebensentwürfe.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/500-junge-menschen-uebergeben-forderungen-an-die-bundesregierung-viel-austausch-aber-zweifel-an-poli-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-ssrfk8",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Todesstrafe",
-   "titel": "Erste Militärhinrichtung in den USA seit 65 Jahren",
-   "text": "Das US-Militär hat erstmals seit 65 Jahren wieder eine Hinrichtung vollstreckt. Nach Angaben der Armee wurde ein 56-jähriger ehemaliger Major und Militärpsychiater auf dem Militärstützpunkt Fort Hood im Bundesstaat Texas von einem Erschießungskommando getötet.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/erste-militaerhinrichtung-in-den-usa-seit-65-jahren-108.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-19h6cil",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -217,28 +993,6 @@
    "text": "Bundespräsident Steinmeier hat Traditionsbewusstsein, Innovationskraft, Unternehmergeist und soziale Verantwortung im deutschen Handwerk hervorgehoben.",
    "datum": "2026-12-06T13:19:43.000Z",
    "link": "https://www.deutschlandfunk.de/tradition-innovation-unternehmergeist-und-soziale-verantwortung-deutsches-handwerk-fuer-steinmeier-u-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-qen9c9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Bundesparteitag",
-   "titel": "Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
-   "text": "Bundeskanzler Merz hat den Vorsitzenden der Grünen, Brantner und Banaszak, zu ihrer Wiederwahl gratuliert. Er freue sich auf den weiteren konstruktiven Austausch und die demokratischen und manchmal auch kontroversen Debatten mit ihnen, teilte der CDU-Vorsitzende mit.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-gys0js",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Ex-Grünenchef",
-   "titel": "Habeck räumt ein: AKW-Weiterbetrieb hätte günstigeren Strom gebracht - Rückkehr in Politik vorerst ausgeschlossen",
-   "text": "Der ehemalige Vizekanzler und frühere Grünenchef Habeck hat eingeräumt, dass Deutschland mit weiterlaufenden Atomkraftwerken mehr günstigen Strom gehabt hätte.",
-   "datum": "2026-12-06T13:19:43.000Z",
-   "link": "https://www.deutschlandfunk.de/habeck-raeumt-ein-akw-weiterbetrieb-haette-guenstigeren-strom-gebracht-rueckkehr-in-politik-vorerst--100.html",
    "stichworte": []
   },
   {
@@ -396,17 +1150,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-16yvl38",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "2. Fußball-Bundesliga",
-   "titel": "14. Spieltag: Alle Spiele, alle Tore",
-   "text": "So läuft der Spieltag in der 2. Fußball-Bundesliga: Spielplan, Konferenz-Liveticker, Ergebnisse, Tabelle.",
-   "datum": "2026-12-06T13:13:00.000Z",
-   "link": "https://www.zdfheute.de/sport/2-bundesliga-fussball-tabelle-spiele-statistiken-ergebnisse-liveticker-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-2j5277",
    "quelle": "ZDFheute",
    "thema": "Panorama",
@@ -418,36 +1161,14 @@
    "stichworte": []
   },
   {
-   "id": "zdf-wgppw7",
+   "id": "zdf-1u7pfkb",
    "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-   "text": "Die Lage in Nahost ist weiter angespannt - es kommt immer wieder zu Angriffen. Im Westjordanland spitzt sich die Situation zu. Alle Entwicklungen im Liveblog.",
-   "datum": "2026-12-06T12:36:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1g9nxsk",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "+++ Wintersport-Blog +++",
-   "titel": "Deutsche Biathletinnen im Staffelrennen Vierte",
-   "text": "Die deutschen Biathletinnen sind im ersten Staffelrennen der Saison auf Rang vier gelaufen. Die Wintersport-News im Überblick.",
-   "datum": "2026-12-06T12:20:00.000Z",
-   "link": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-augps6",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Wintersport",
-   "titel": "Wintersport kompakt vom 6. Dezember",
-   "text": "Die Höhepunkte des Wintersports kompakt zusammengefasst.",
-   "datum": "2026-12-06T12:18:00.000Z",
-   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/wintersport-kompakt-6-dezember-2026-100",
+   "thema": "Panorama",
+   "kontext": "Wetten, dass..?",
+   "titel": "Bill Kaulitz verliert beide Augenbrauen",
+   "text": "Als Einsatz bei der verlorenen \"Saalwette\" in der von Bill und Tom Kaulitz moderierten Sendung \"Wetten dass..?\" muss Bill seine beiden Augenbrauen opfern.",
+   "datum": "2026-12-06T12:12:00.000Z",
+   "link": "https://www.zdfheute.de/video/panorama-wetteinsatz-verloren-augebraue-bill-wetten-dass-video-100.html",
    "stichworte": []
   },
   {
@@ -507,28 +1228,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-1hfjvfw",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Newsticker",
-   "titel": "Schlagzeilen",
-   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-   "datum": "2026-12-06T11:51:00.000Z",
-   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-blz6m7",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Aktuelles zum Krieg in der Ukraine",
-   "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-   "datum": "2026-12-06T11:51:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-166mvlx",
    "quelle": "ZDFheute",
    "thema": "Nachrichten",
@@ -537,17 +1236,6 @@
    "text": "Der gesamte dritte Tag der Bundesdelegiertenkonferenz von Bündnis 90/Grüne in Berlin am 06.12.2026",
    "datum": "2026-12-06T11:24:00.000Z",
    "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-vor-ort/live---52-bundesdelegiert-a-801374.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1u7pfkb",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Wetten, dass..?",
-   "titel": "Bill Kaulitz verliert beide Augenbrauen",
-   "text": "Als Einsatz bei der verlorenen \"Saalwette\" in der von Bill und Tom Kaulitz moderierten Sendung \"Wetten dass..?\" muss Bill seine beiden Augenbrauen opfern.",
-   "datum": "2026-12-06T10:47:01.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-wetteinsatz-verloren-augebraue-bill-wetten-dass-video-100.html",
    "stichworte": []
   },
   {
@@ -969,32 +1657,10 @@
    "quelle": "ZDFheute",
    "thema": "Nachrichten",
    "kontext": "Marcel Hirter wird Wettkönig",
-   "titel": "Kann man mit dem Bagger Billiarden spielen?",
+   "titel": "Kann man mit dem Bagger Billiard spielen?",
    "text": "Marcel Hirter wettet, dass er mit seinem Bagger Billard spielen kann. Er muss fünf Kugeln einlochen. Wette gewonnen!",
    "datum": "2026-12-05T19:15:00.000Z",
    "link": "https://www.zdf.de/show/wetten-dass/wette-bagger-billard-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1w7jsdk",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "phoenix vor ort",
-   "titel": "Der gesamte Tag 2 der BDK von Bündnis 90/Grüne",
-   "text": "Der gesamte zweite Tag der Bundesdelegiertenkonferenz von Bündnis 90/Grüne in Berlin am 05.12.2026",
-   "datum": "2026-12-05T19:15:00.000Z",
-   "link": "https://www.phoenix.de/gruenen-parteitag-a-5251751.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1dgu4yp",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Parteitag in Berlin",
-   "titel": "Grüne bestätigen Brantner und Banaszak als Vorsitzende",
-   "text": "Franziska Brantner und Felix Banaszak bleiben Vorsitzende der Grünen: Der Parteitag in Berlin bestätigte die Doppelspitze.",
-   "datum": "2026-12-05T18:59:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html",
    "stichworte": []
   },
   {
@@ -1097,204 +1763,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-11nfwf4",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Diplomatie",
-   "titel": "Wadephul reist nach Pakistan und China",
-   "text": "Der deutsche Außenminister Wadephul ruft Pakistan und China dazu auf, ihre guten Beziehungen zu Russland für eine Beendigung des Ukraine-Kriegs zu nutzen.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/wadephul-reist-nach-pakistan-und-china-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-5k65td",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Tag des Ehrenamts",
-   "titel": "Brandenburgs Ministerpräsident Woidke ehrt Engagierte aus dem ganzen Bundesland",
-   "text": "Am heutigen Internationalen Tag des Ehrenamts ist bundesweit freiwilligen Helferinnen und Helfern gedankt worden.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/brandenburgs-ministerpraesident-woidke-ehrt-engagierte-aus-dem-ganzen-bundesland-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-4x370x",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Nach Wertverlust",
-   "titel": "Handelsplattform Binance betont Sicherheit von Kryptowährungen wie Bitcoin",
-   "text": "Nach dem Kurseinbruch von Kryptowährungen wie Bitcoin hat sich die Handelsplattform Binance gegen Sicherheitsbedenken gewandt. Es gebe keine Belege dafür, dass Quantencomputer derzeit die verwendeten Verschlüsselungen aushebeln könnten, hieß es in einer Stellungnahme.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/handelsplattform-binance-betont-sicherheit-von-kryptowaehrungen-wie-bitcoin-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-ft8zex",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Afrika",
-   "titel": "Präsidentschaftswahl in Gambia hat begonnen",
-   "text": "Im westafrikanischen Gambia hat die Präsidentschaftswahl begonnen.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/praesidentschaftswahl-in-gambia-hat-begonnen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-13lreli",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "USA",
-   "titel": "Attentäter von Fort Hood soll heute von Erschießungskommando hingerichtet werden - Oberstes Gericht lehnt Aufschub ab",
-   "text": "Auf dem Militärstützpunkt Fort Hood im US-Bundesstaat Texas soll heute der frühere Armeemajor Hasan durch Erschießen hingerichtet werden.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/attentaeter-von-fort-hood-soll-heute-von-erschiessungskommando-hingerichtet-werden-oberstes-gericht--100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-b8m26f",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Mittlerer Osten",
-   "titel": "Nach Absturz von US-Kampfjet: Teheran geht von Abschuss durch anderes amerikanisches Flugzeug aus",
-   "text": "Ein über der Straße von Hormus abgestürztes US-Kampfflugzeug ist nach Angaben aus Teheran vom amerikanischen Militär selbst abgeschossen worden.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/nach-absturz-von-us-kampfjet-teheran-geht-von-abschuss-durch-anderes-amerikanisches-flugzeug-aus-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1n3g1oc",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Krise in der Autobranche",
-   "titel": "Kölner Oberbürgermeister Burmester sagt Perspektive für bisherigen Ford-Standort zu",
-   "text": "Angesichts des geplanten Endes der Fahrzeugproduktion von Ford in Köln hat dessen Oberbürgermeister Burmester eine Perspektive für den Standort zugesagt.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/koelner-oberbuergermeister-burmester-sagt-perspektive-fuer-bisherigen-ford-standort-zu-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-6dnpuf",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Koalition",
-   "titel": "Klingbeil dringt auf Verabschiedung der Einkommensteuerreform",
-   "text": "Bundesfinanzminister Klingbeil drängt den Koalitionspartner Union zu einer raschen Verabschiedung der vereinbarten Einkommensteuerreform.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/klingbeil-dringt-auf-verabschiedung-der-einkommensteuerreform-112.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-192hc95",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Mittelmeer",
-   "titel": "Mindestens 23 Tote nach Kentern von Migrantenboot vor Tunesien",
-   "text": "Im Mittelmeer sind beim Untergang eines Migrantenboots vor der Küste Tunesiens zahlreiche Menschen ums Leben gekommen.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/mindestens-23-tote-nach-kentern-von-migrantenboot-vor-tunesien-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-ckmufd",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Provinz Fujian",
-   "titel": "26 Tote bei Brand in Autobahntunnel im Südosten Chinas",
-   "text": "Bei einem Brand in einem Autobahntunnel in China hat es 26 Todesopfer gegeben.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/26-tote-bei-brand-in-autobahntunnel-im-suedosten-chinas-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-qnusb0",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Weißes Haus",
-   "titel": "UNO-Botschafter Waltz wird neuer Pressesprecher von US-Präsident Trump",
-   "text": "Der bisherige US-Botschafter bei der UNO, Waltz, wird neuer Pressesprecher des Weißen Hauses. Präsident Trump kündigte die Personalie auf seiner Plattform Truth Social an. Waltz soll das Amt zum Jahresbeginn übernehmen.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/uno-botschafter-waltz-wird-neuer-pressesprecher-von-us-praesident-trump-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-112eom7",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Sicherheitspolitik",
-   "titel": "Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
-   "text": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein \"brisantes Angriffsverhalten von russischer Seite\".",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-nmnclt",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Entwaffnung der Miliz",
-   "titel": "Ausschreitungen zwischen Hisbollah und Sicherheitskräften im Libanon",
-   "text": "Angesichts der geplanten Entwaffnung der Hisbollah im Libanon ist es zu Ausschreitungen zwischen Milizanhängern und Sicherheitskräften gekommen.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/ausschreitungen-zwischen-hisbollah-und-sicherheitskraeften-im-libanon-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-115kr7l",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Huang-Affäre",
-   "titel": "Nvidia verschiebt Quartalsbericht",
-   "text": "Der in Turbulenzen geratene KI-Chiphersteller Nvidia hat die Einreichung seines Quartalsberichts bei der US-Börsenaufsicht SEC verschoben.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/nvidia-verschiebt-quartalsbericht-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-6ouf8c",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "USA",
-   "titel": "US-Präsident Trump begnadigt Billie Holiday posthum",
-   "text": "Fast 80 Jahre nach einer Verurteilung wegen Drogenbesitzes hat US-Präsident Trump die Jazz-Sängerin Billie Holiday posthum begnadigt.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/us-praesident-trump-begnadigt-billie-holiday-posthum-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-rs70j",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "ESC-Legende",
-   "titel": "Komponist und Musikproduzent Ralph Siegel gestorben",
-   "text": "Der Komponist und Musikproduzent Ralph Siegel ist tot. Er starb im Alter von 81 Jahren, wie seine Familie mitteilte. Siegel gehörte über Jahrzehnte zu den prägenden Figuren der deutschsprachigen Unterhaltungsmusik.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/komponist-und-musikproduzent-ralph-siegel-gestorben-112.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1ijp8cp",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Raumfahrt",
-   "titel": "China sammelt erstmals erfolgreich Proben von Asteroiden",
-   "text": "China hat mit seiner Raumsonde \"Tianwen 2\" erstmals erfolgreich Material von einem Asteroiden eingesammelt. Die Sonde habe auf dem erdnahen Asteroiden \"Kamo'oalewa\" Proben entnommen, berichteten chinesische Staatsmedien unter Berufung auf die nationale Raumfahrtbehörde CNSA.",
-   "datum": "2026-12-05T18:39:53.000Z",
-   "link": "https://www.deutschlandfunk.de/china-sammelt-erstmals-erfolgreich-proben-von-asteroiden-102.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1r4ojjc",
-   "quelle": "ZDFheute",
-   "thema": "Wirtschaft",
-   "kontext": "Einigung im Streit um Arbeitskosten",
-   "titel": "Mercedes will alle Werke in Deutschland erhalten",
-   "text": "Zweieinhalb Stunden mehr unbezahlte Wochenarbeitszeit - dafür keine Standortschließungen. Im Streit um die Arbeitskosten haben sich Konzern, Betriebsrat und IG Metall geeinigt.",
-   "datum": "2026-12-05T18:39:00.000Z",
-   "link": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-13t66nx",
    "quelle": "tagesschau",
    "thema": "Inland",
@@ -1310,39 +1778,6 @@
    ]
   },
   {
-   "id": "zdf-ot8og5",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Wintersport",
-   "titel": "Wintersport kompakt vom 5. Dezember",
-   "text": "Die Höhepunkte des Wintersports kompakt zusammengefasst mit Bob, Biathlon, Snowboard, Langlauf, Nordische Kombination und Skispringen.",
-   "datum": "2026-12-05T17:45:00.000Z",
-   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/wintersport-kompakt-5-dezember-2026-100",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-681zxo",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "phoenix vor ort",
-   "titel": "Bewerbungsrede Franziska Brantner: \"Wir gehen an die Wurzel!\"",
-   "text": "Die Bewerbungsrede von Franziska Brantner auf den weiblichen Posten der Partei-Doppelspitze auf der Bundesdelegiertenkonferenz der Bündnisgrünen in phoenix vor ort am 05.12.2026",
-   "datum": "2026-12-05T17:45:00.000Z",
-   "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5252783",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-17xkvpj",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Ski-Weltcup im Livestream",
-   "titel": "Super-G der Männer in Beaver Creek",
-   "text": "Der Super-G der Männer beim alpinen Weltcup in Beaver Creek/USA live im Stream. Kommentator: Fabian Meseberg.",
-   "datum": "2026-12-05T17:30:00.000Z",
-   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-ski-alpin-super-g-maenner-5-dezember-2026-100",
-   "stichworte": []
-  },
-  {
    "id": "ts-10phsgj",
    "quelle": "tagesschau",
    "thema": "Wirtschaft",
@@ -1355,61 +1790,6 @@
    "stichworte": [
     "Mercedes Benz"
    ]
-  },
-  {
-   "id": "zdf-yq5ka9",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Königsblau in der Krise",
-   "titel": "Schalke 04: Das Derby als Chance nach dem Debakel",
-   "text": "Schalke ist Tabellenletzter und steckt tief in der Krise. Jetzt empfängt Königsblau Dortmund zum Revierderby – und hofft auf einen Neuanfang.",
-   "datum": "2026-12-05T17:17:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-derby-schalke-04-borussia-dortmund-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-a1601f",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "RB-Angstgegner schlägt wieder zu",
-   "titel": "Mainz beendet Leipziger Heimserie",
-   "text": "Die stolze Heimserie von RB Leipzig in der Fußball-Bundesliga ist gerissen. Gegen Mainz 05 hatten die Sachsen das Nachsehen.",
-   "datum": "2026-12-05T17:02:00.000Z",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-rb-leipzig-mainz-05-12-spieltag-26-27-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-su9w38",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Kriminalität in Deutschland",
-   "titel": "Die Angst wächst, die Zahl der Straftaten sinkt",
-   "text": "Weniger Straftaten, aber mehr Gewaltbilder im Netz: Woher die gefühlte Unsicherheit in Deutschland kommt und was Polizeipräsenz an Brennpunkten bewirken kann.",
-   "datum": "2026-12-05T16:51:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/kriminalitaet-deutschland-sicherheitsgefuehl-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-kjvhtw",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Nach historischem IGH-Urteil",
-   "titel": "Sind Völkermord-Verurteilungen jetzt wahrscheinlicher?",
-   "text": "Mit Myanmar ist erstmals ein Staat wegen Völkermords verurteilt worden. Das Urteil könnte Folgen auch für Verfahren gegen Israel und Deutschland haben. Eine Analyse.",
-   "datum": "2026-12-05T16:39:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/voelkermord-internationaler-gerichtshof-verurteilungen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1hvfbw4",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Zurückdrängung in Ausnahmelagen zulässig",
-   "titel": "Pushbacks: Was sich durch die EGMR-Urteile ändert",
-   "text": "Der Europäische Gerichtshof für Menschenrechte setzt neue Maßstäbe: Wenn Migranten an Grenzen von Staaten feindselig instrumentalisiert werden, könnten Pushbacks zulässig sein.",
-   "datum": "2026-12-05T16:19:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/pushbacks-eu-aussengrenze-in-ausnahmen-zulaessig-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-9vnkf2",
@@ -1444,28 +1824,6 @@
    ]
   },
   {
-   "id": "zdf-tvqipc",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "DOSB-Boss",
-   "titel": "Michael Mronz: Neuer Sport-Außenminister mit Kernmission",
-   "text": "Wenngleich der Neue den Breitensport stärken soll, wiegt ein anderer Auftrag schwerer. Mit Michael Mronz verbindet der DOSB die Hoffnung auf den Olympia-Zuschlag für Deutschland.",
-   "datum": "2026-12-05T15:47:00.000Z",
-   "link": "https://www.zdfheute.de/sport/dosb-wahlen-2026-praesident-mronz-analyse-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-my4d4b",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Langlauf-Weltcup in Trondheim",
-   "titel": "Langlauf: Sprints mit deutscher Überraschung",
-   "text": "Wie weit kommt Victoria Carl im Sprint von Trondheim einen Tag nach ihrem Comeback? Und wer sorgt bei den Männern für Furore aus deutscher Sicht? Die Entscheidungen kommentiert von Heiko Klasen.",
-   "datum": "2026-12-05T15:39:00.000Z",
-   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/langlauf-sprints-frauen-maenner-carl-stoelben-highlights-100",
-   "stichworte": []
-  },
-  {
    "id": "ts-13ifwkl",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1482,17 +1840,6 @@
    ]
   },
   {
-   "id": "zdf-1g9mnv1",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Wintersport",
-   "titel": "Julian Schmid kombiniert sich auf Rang fünf",
-   "text": "Der Massenstart und das Skispringen der Nordischen Kombinierer beim Weltcup in Trondheim/Norwegen in der Zusammenfassung. Kommentiert von Meili Scheidemann.",
-   "datum": "2026-12-05T15:24:00.000Z",
-   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/nordische-kombination-maenner-highlights-trondheim-100",
-   "stichworte": []
-  },
-  {
    "id": "ts-b662pp",
    "quelle": "tagesschau",
    "thema": "Wirtschaft",
@@ -1506,50 +1853,6 @@
     "Energie",
     "Stromverbrauch"
    ]
-  },
-  {
-   "id": "zdf-zhsk5e",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Russland",
-   "titel": "Mindestens fünf Tote bei Brand in Atomzentrum",
-   "text": "Bei einem Brand in Sarow sterben mindestens fünf Menschen. Laut Atomforschungsinstitut brach das Feuer außerhalb des nuklearen Anlagenteils aus.",
-   "datum": "2026-12-05T15:02:00.000Z",
-   "link": "https://www.zdfheute.de/video/russland-atomforschungsinstitut-sarow-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1gsogg7",
-   "quelle": "ZDFheute",
-   "thema": "Wirtschaft",
-   "kontext": "Tausende Code-Sperrungen",
-   "titel": "Fans prompten GTA 6 für den PC",
-   "text": "Hoffnung für Millionen PC-Gamer: Beim Vorgehen gegen illegale GTA-6-Code-Projekte verwendet Publisher Take-Two eine Formulierung, die Fans als Zusage für einen PC-Release deuten.",
-   "datum": "2026-12-05T14:58:04.000Z",
-   "link": "https://www.zdfheute.de/video/wirtschaft-gta-6-pc-version-leak-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1tmzruw",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Biathlon in Hochfilzen",
-   "titel": "Verfolgung: Nur Horn schafft es in Top Ten",
-   "text": "Beim Sieg des Franzosen Eric Perrot wird Philipp Horn in der Verfolgung von Hochfilzen als Neunter bester deutscher Biathlet. Philipp Nawrath fällt weit zurück.",
-   "datum": "2026-12-05T14:56:00.000Z",
-   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/biathlon-verfolgung-maenner-highlights-hochfilzen-05-12-2026-100",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-7xgc9y",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Viele Details zu Explosion noch unklar",
-   "titel": "Russisches Atomzentrum: Keine Anzeichen für weitere Gefahr",
-   "text": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind laut Behörden fünf Menschen umgekommen. Viele Details sind unklar, für weitere Gefahren gibt es keine Anzeichen.",
-   "datum": "2026-12-05T14:54:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1rk546k",
@@ -1568,17 +1871,6 @@
    ]
   },
   {
-   "id": "zdf-pnag9x",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Folgen für Ärzte und Patienten",
-   "titel": "Termin-Garantie beim Facharzt: Meinungsbild aus einer Praxis",
-   "text": "Facharzt-Termine innerhalb von sieben Werktagen? Diese Garantie plant das Gesundheitsministerium. Was auf Ärzte und Patienten zukommen könnte - Stimmen aus einer Münchner Praxis.",
-   "datum": "2026-12-05T14:36:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/facharzt-termine-garantie-plaene-gesundheit-ministerium-linnemann-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-u8dq7r",
    "quelle": "tagesschau",
    "thema": "Inland",
@@ -1592,17 +1884,6 @@
     "Energiepolitik",
     "Reform"
    ]
-  },
-  {
-   "id": "zdf-1ccu019",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Würdigung für Zusammenarbeit mit Europa",
-   "titel": "Kanadas Premier Carney bekommt den Karlspreis",
-   "text": "Der kanadische Premierminister Mark Carney wird im kommenden Jahr den Internationalen Karlspreis zu Aachen erhalten. Das hat das Direktorium der Karlspreisgesellschaft entschieden.",
-   "datum": "2026-12-05T14:17:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/karlspreis-2027-mark-carney-premierminister-kanada-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-3ao1n0",
@@ -1620,39 +1901,6 @@
    ]
   },
   {
-   "id": "zdf-3t8l2n",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Nach Niederlage bei der Landtagswahl",
-   "titel": "Sepp Müller ist neuer CDU-Chef in Sachsen-Anhalt",
-   "text": "Sepp Müller ist neuer Vorsitzender der CDU in Sachsen-Anhalt. Er erhielt 53,1 Prozent der Stimmen. Sein Landesverband hatte bei der Landtagswahl herbe Verluste erlitten.",
-   "datum": "2026-12-05T13:21:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/sepp-mueller-cdu-vorsitz-sachsen-anhalt-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1yzfs1r",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "\"Wetten, dass..?\"",
-   "titel": "Der Countdown zur Show mit Bill und Tom Kaulitz",
-   "text": "Was passiert vor der Sendung? Unsere Reporter berichten aus Halle an der Saale von den Vorbereitungen | ZDFheute live.",
-   "datum": "2026-12-05T13:15:00.000Z",
-   "link": "https://www.zdfheute.de/video/zdfheute-live/wetten-dass-vorbereitungen-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-182zqa1",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Nach Bayern-Spiel gegen Paderborn",
-   "titel": "Bei Sven Ulreich wird Vincent Kompany emotional",
-   "text": "Kompany spricht über Ulreichs emotionale Geschichte und seine beeindruckende Rückkehr: Nach dem Schicksalsschlag zeigt der Bayern-Keeper außergewöhnliche Stärke.",
-   "datum": "2026-12-05T12:51:28.000Z",
-   "link": "https://www.zdfheute.de/sport/video/vincent-kompany-ueber-sven-ulreich-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-1noybac",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1666,39 +1914,6 @@
     "Pakistan",
     "Geiselnahme"
    ]
-  },
-  {
-   "id": "zdf-jgdeha",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Promi-News in Bildern",
-   "titel": "\"Dune\"-Star guckt Fußball: Chalamet bei Spiel in Berlin",
-   "text": "Timothée Chalamet guckt Amateurfußball, Schock für \"Thor\"-Darsteller Chris Hemsworth und Golden-Globe-Ehrenpreis für Sylvester Stallone. Die Promi-News in Bildern.",
-   "datum": "2026-12-05T12:46:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-14yy0du",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Top, die Skisprung-Wette gilt!",
-   "titel": "Erkennt Severin Freund die Skisprung-Schanzen am Klang?",
-   "text": "Unser Experte stellt sich der inoffiziellen \"Wetten, dass...?\"-Außenwette: Kann Severin Freund nur an den Geräuschen Skisprung-Schanzen erkennen? Top, die Wette gilt!",
-   "datum": "2026-12-05T12:43:00.000Z",
-   "link": "https://www.zdfheute.de/sport/video/wintersport-skispringen-severin-freund-aussenwette-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-125v8fj",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Leuchtendes Schauspiel",
-   "titel": "Lichterfest in Lyon",
-   "text": "Zur jährlichen Fête des Lumières in Lyon erleuchtet die Stadt in bunten Farben. Außerdem gibt es Tanzaufführungen und Straßenkonzerte.",
-   "datum": "2026-12-05T12:23:58.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-lichterfest-frankreich-lyon-video-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1o5d9vz",
@@ -1747,222 +1962,6 @@
    "stichworte": [
     "Klingbeil",
     "Einkommenssteuer"
-   ]
-  },
-  {
-   "id": "ts-yjtg4n",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Nach Annäherung an AfD",
-   "titel": "Großspender treten aus dem BSW aus",
-   "text": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei.",
-   "datum": "2026-12-05T09:44:55.542Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/bsw-grossspender-treten-aus-100.json",
-   "stichworte": [
-    "Interview",
-    "BSW",
-    "AfD"
-   ]
-  },
-  {
-   "id": "ts-yrhwvl",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Internationaler Tag des Ehrenamtes",
-   "titel": "Wenn Freiwillige immer mehr Aufgaben schultern",
-   "text": "Immer mehr Anfragen kommen nicht von Privatleuten, sondern von Behörden. Bei den Ehrenamtlern sorgt das für Frust.",
-   "datum": "2026-12-05T08:47:55.502Z",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.json",
-   "stichworte": [
-    "Tag des Ehrenamtes",
-    "Rheinland-Pfalz"
-   ]
-  },
-  {
-   "id": "ts-yq6670",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Strategie der Partei",
-   "titel": "Wie die AfD gegen NGOs vorgeht",
-   "text": "Die AfD setzt in ihrer Strategie auf KI, bundesweite Rechercheteams und Hinweise an Finanzämter.",
-   "datum": "2026-12-05T08:18:44.998Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/afd-ngos-strategie-100.json",
-   "stichworte": [
-    "AfD",
-    "NGOs"
-   ]
-  },
-  {
-   "id": "ts-ukawbi",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Jemen",
-   "titel": "Huthi belagern Großstadt Taiz - und verschlimmern Krise",
-   "text": "Im Jemen hat die Huthi-Miliz mehrere Städte von Hilfe abgeschnitten. Die Krise droht sich zuzuspitzen.",
-   "datum": "2026-12-05T07:40:00.122Z",
-   "link": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/asien/jemen-taiz-102.json",
-   "stichworte": [
-    "Jemen",
-    "Huthi-Miliz",
-    "Saudi-Arabien",
-    "Iran",
-    "Huthi"
-   ]
-  },
-  {
-   "id": "ts-1hvknu0",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Huang-Befragung im Kongress",
-   "titel": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-   "text": "Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
-   "datum": "2026-12-05T07:28:20.999Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/huang-protokoll-100.json",
-   "stichworte": [
-    "Nvidia"
-   ]
-  },
-  {
-   "id": "ts-dbj57h",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Bisheriger UN-Botschafter",
-   "titel": "Mike Waltz wird Trumps neuer Pressesprecher",
-   "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt.",
-   "datum": "2026-12-05T07:12:53.733Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/trump-neuer-pressesprecher-100.json",
-   "stichworte": [
-    "Trump",
-    "USA"
-   ]
-  },
-  {
-   "id": "ts-1vdgity",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Bundesparteitag",
-   "titel": "Grüne wählen Parteivorsitz neu",
-   "text": "Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
-   "datum": "2026-12-05T05:31:23.850Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/gruene-parteivorsitz-wahl-100.json",
-   "stichworte": [
-    "Grüne"
-   ]
-  },
-  {
-   "id": "ts-xbrtgd",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Kuba",
-   "titel": "Flugzeug wirft kritische Flugblätter über Havanna ab",
-   "text": "Medienberichten zufolge steckt ein Kanadier hinter der Aktion, der später in den USA gelandet sein soll.",
-   "datum": "2026-12-05T02:03:03.212Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/kuba-flugblaetter-100.json",
-   "stichworte": [
-    "Kuba",
-    "USA"
-   ]
-  },
-  {
-   "id": "ts-k1l9fu",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Nach Vorfall in Atomforschungsanlage",
-   "titel": "Gibt Russland wirklich alle Informationen weiter?",
-   "text": "Russland versichert, der Vorfall im Atom-Institut stelle keine Gefahr dar - Forscher sind aber misstrauisch.",
-   "datum": "2026-12-04T23:04:32.366Z",
-   "link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/asien/russland-sarow-zwischenfall-100.json",
-   "stichworte": [
-    "Russland",
-    "Atom"
-   ]
-  },
-  {
-   "id": "ts-1deja1s",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Supreme Court gegen Aufschub",
-   "titel": "Hasan darf durch US-Militär hingerichtet werden",
-   "text": "Die Exekution des Attentäters wäre die erste Exekution durch die US-Armee seit mehr als 60 Jahren.",
-   "datum": "2026-12-04T20:51:52.178Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.json",
-   "stichworte": [
-    "USA",
-    "Militär",
-    "Hinrichtung"
-   ]
-  },
-  {
-   "id": "ts-3dfof2",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Komponist und Musikproduzent",
-   "titel": "Ralph Siegel ist tot",
-   "text": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel.",
-   "datum": "2026-12-04T20:31:11.676Z",
-   "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
-   "details": "https://www.tagesschau.de/api2u/inland/ralph-siegel-tot-106.json",
-   "stichworte": [
-    "Komponist",
-    "ESC",
-    "Siegel"
-   ]
-  },
-  {
-   "id": "ts-uam7cq",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "John Bolton",
-   "titel": "Trumps Ex-Sicherheitsberater muss sechs Monate in Haft",
-   "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten.",
-   "datum": "2026-12-04T19:52:44.966Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.json",
-   "stichworte": [
-    "USA",
-    "Trump",
-    "John Bolton"
-   ]
-  },
-  {
-   "id": "ts-9zko37",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Nordmazedonien",
-   "titel": "Eine Stadt wird von den Kühen befreit",
-   "text": "Hunderte herrenlose Kühe streiften jahrelang durch die nordmazedonische Stadt - bis jetzt.",
-   "datum": "2026-12-04T18:51:08.421Z",
-   "link": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/nordmazedonien-kuehe-100.json",
-   "stichworte": [
-    "Nordmazedonien",
-    "Kühe"
-   ]
-  },
-  {
-   "id": "ts-1dmt8jo",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Von Frankfurt nach Davos",
-   "titel": "EZB-Präsidentin Lagarde geht zum Weltwirtschaftsforum",
-   "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet.",
-   "datum": "2026-12-04T18:15:13.192Z",
-   "link": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.json",
-   "stichworte": [
-    "Weltwirtschaftsforum",
-    "Christine Lagarde",
-    "EZB"
    ]
   }
  ]
