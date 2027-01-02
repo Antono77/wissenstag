@@ -1,23 +1,23 @@
 {
- "stand": "2027-01-01T22:14:32.587Z",
+ "stand": "2027-01-02T11:26:14.065Z",
  "quellen": [
   {
    "name": "tagesschau",
    "seite": "https://www.tagesschau.de",
    "ok": true,
-   "anzahl": 20
+   "anzahl": 10
   },
   {
    "name": "ZDFheute",
    "seite": "https://www.zdfheute.de",
    "ok": true,
-   "anzahl": 155
+   "anzahl": 154
   },
   {
    "name": "Deutschlandfunk",
    "seite": "https://www.deutschlandfunk.de",
    "ok": true,
-   "anzahl": 45
+   "anzahl": 23
   }
  ],
  "meldungen": [
@@ -28,8 +28,544 @@
    "kontext": "Nachrichten | Ratgeber",
    "titel": "Was Alkoholverzicht dem Körper bringt",
    "text": "Was Alkoholverzicht dem Körper bringt",
-   "datum": "2027-01-01T22:14:23.000Z",
+   "datum": "2027-01-02T11:25:30.000Z",
    "link": "https://zdfheute-stories-scroll.zdf.de/gesundheit-alkohol-verzicht-vorteile/index.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1ak58b9",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nahost",
+   "titel": "US-israelische Großoffensive gegen den Iran - Iran fliegt Gegenangriffe auf Israel und Golfstaaten",
+   "text": "Die USA und Israel haben eine erneute Großoffensive auf den Iran gestartet. Begründet werden die Angriffe mit einer anhaltenden atomaren Bedrohung durch den Iran. Nach Angaben iranischer Staatsmedien wurden mindestens 25 Menschen getötet.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-iran-fliegt-gegenangriffe-auf-israel-und-golfstaaten-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1richh4",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Großoffensive gegen Iran",
+   "titel": "Internationale Besorgnis nach Eskalation im Nahen Osten - EU fordert Rückkehr zur Diplomatie",
+   "text": "Die Eskalation im Nahen Osten hat international Besorgnis ausgelöst.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/internationale-besorgnis-nach-eskalation-im-nahen-osten-eu-fordert-rueckkehr-zur-diplomatie-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-tpyzz6",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Newsblog zur Lage im Nahen Osten",
+   "titel": "Bundesregierung ruft zu Zurückhaltung auf",
+   "text": "+++ Die Bundesregierung beruft nach den erneuten Angriffen der USA und Israels auf den Iran das Sicherheitskabinett ein. +++ Die EU hat zu einer Rückkehr zu diplomatischen Gesprächen aufgerufen. +++ Der iranische Präsident Peseschkian hat den USA und Israel mit einer \"vernichtenden Antwort\" auf die Angriffe gedroht.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/bundesregierung-ruft-zu-zurueckhaltung-auf-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-3neks0",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Parteien",
+   "titel": "CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen",
+   "text": "Die CSU-Landesgruppe im Bundestag fordert ein Kopftuchverbot in deutschen Schulen für Mädchen unter 14 Jahren. Das geht aus einem Beschlusspapier für die CSU-Klausur im bayerischen Kloster Seeon hervor, das dem Deutschlandfunk vorliegt.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/csu-landesgruppe-fordert-kopftuchverbot-an-deutschen-schulen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1b18e4f",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Bundespolitik",
+   "titel": "Dröge (Grüne) wirft Merz \"Gestümper\" im Kanzleramt vor",
+   "text": "Die Fraktionsvorsitzende der Grünen, Dröge, hat Bundeskanzler Merz vorgeworfen, er agiere als Regierungschef dilettantisch.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/droege-gruene-wirft-merz-gestuemper-im-kanzleramt-vor-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-wvwuns",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Anfrage",
+   "titel": "Mehr als 10.000 Bundesbedienstete haben Nebentätigkeit",
+   "text": "Mehr als 10.000 Bundesbedienstete bei Ministerien und Polizeibehörden gehen neben ihrer eigentlichen Arbeit noch einer Nebentätigkeit nach.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/mehr-als-10-000-bundesbedienstete-haben-nebentaetigkeit-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-hzcs67",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Gleichstellung",
+   "titel": "Frauenanteil in Dax-Vorständen steigt auf Höchststand - bleibt jedoch unter 30 Prozent",
+   "text": "Der Frauenanteil in den Vorständen der Dax-Konzerne ist auf einen Höchststand gestiegen.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/frauenanteil-in-dax-vorstaenden-steigt-auf-hoechststand-bleibt-jedoch-unter-30-prozent-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1i9oa4b",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wintersturm",
+   "titel": "Überschwemmungen und Schlammlawinen im US-Bundesstaat Kalifornien",
+   "text": "Ein seit mehreren Tagen andauernder Wintersturm hat im US-Bundesstaat Kalifornien zu Überschwemmungen und Schlammlawinen geführt.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/ueberschwemmungen-und-schlammlawinen-im-us-bundesstaat-kalifornien-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1bydd3s",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Russlands Krieg",
+   "titel": "Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+   "text": "Nach dem Ende der Neujahrs-Waffenruhe zwischen dem ukrainischen und russischen Militär ist in der Ukraine umgehend Luftalarm ausgelöst worden.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-9qfr1s",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wirtschaft",
+   "titel": "VDA erwartet 2027 deutlich mehr neue Elektroautos",
+   "text": "Der Verband der Automobilindustrie rechnet damit, dass in diesem Jahr die Zahl der Zulassungen von Elektroautos deutlich steigen wird.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/vda-erwartet-2027-deutlich-mehr-neue-elektroautos-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-tst1bs",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Digitales",
+   "titel": "Verfassungsschutz warnt vor Cyberangriffen \"in ungekanntem Ausmaß\"",
+   "text": "Das Bundesamt für Verfassungsschutz warnt einem Bericht zufolge vor größeren Cyberangriffen, die durch den Einsatz Künstlicher Intelligenz möglich werden.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1xz1rp3",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Mit Ausweisfunktion",
+   "titel": "Digitale Brieftasche \"d-you\" startet - Funktionen noch eingeschränkt",
+   "text": "Ab heute ist die digitale Brieftasche - eine Smartphone-App namens \"d-you\" - verfügbar. Verbraucher können darin ihren Personalausweis und ihren Führerschein hinterlegen. Noch sind die Funktionen eingeschränkt, im Laufe der Zeit sollen aber weitere Möglichkeiten hinzukommen.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/digitale-brieftasche-d-you-startet-funktionen-noch-eingeschraenkt-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-18hn4f4",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Nach US-Angriff",
+   "titel": "Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
+   "text": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-t5s1gt",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Unwetter",
+   "titel": "Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
+   "text": "In Baden-Württemberg sorgen Auswirkungen eines Sturmtiefs für Probleme.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-11un7ji",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Silvesternacht",
+   "titel": "Angriffe auf Einsatzkräfte: NRW-Innenminister Reul spricht von \"Silvester-Heckenschützen\"",
+   "text": "Nach der Silvesternacht gibt es erneut eine Diskussion über den Umgang mit Pyrotechnik. Nordrhein-Westfalens Innenminister Reul kritisierte Angriffe auf Einsatzkräfte. Der CDU-Politiker sprach wörtlich von Silvester-Heckenschützen.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/angriffe-auf-einsatzkraefte-nrw-innenminister-reul-spricht-von-silvester-heckenschuetzen-108.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-k5a3xd",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Auch einzelne Tage möglich",
+   "titel": "Niedersachsen: Aus Bildungsurlaub wird Bildungszeit",
+   "text": "Beschäftigte in Niedersachsen sollen ab dem neuen Jahr leichter und flexibler sogenannte Bildungszeit bei voller Lohnfortzahlung nutzen können.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/niedersachsen-aus-bildungsurlaub-wird-bildungszeit-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-10r3361",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Neujahrsansprachen",
+   "titel": "Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
+   "text": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er sich für 2027 Kooperation statt Konfrontation.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1atyihq",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Automarkt",
+   "titel": "Norweger kaufen immer mehr chinesische E-Autos - Marktanteil bei Neuwagen mehr als 20 Prozent",
+   "text": "In Norwegen ist im vergangenen Jahr rund jeder fünfte verkaufte Neuwagen von chinesischen Herstellern produziert worden.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/norweger-kaufen-immer-mehr-chinesische-e-autos-marktanteil-bei-neuwagen-mehr-als-20-prozent-104.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-95kz8t",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Afrika",
+   "titel": "UNO begrüßt Vereinbarung zur humanitären Feuerpause im Kongo",
+   "text": "Die Vereinten Nationen haben die Vereinbarung für eine humanitäre Feuerpause in der Demokratischen Republik Kongo begrüßt.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/uno-begruesst-vereinbarung-zur-humanitaeren-feuerpause-im-kongo-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1r2o73o",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Schweiz",
+   "titel": "Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
+   "text": "In der Schweiz ist der Opfer der Brandkatastrophe in Crans-Montana vor einem Jahr gedacht worden. Bundespräsident Cassis sicherte in seiner Ansprache weitere Aufklärung zu. An die Hinterbliebenen und Überlebenden gewandt, sagte er wörtlich: \"Sie haben ein Recht auf Wahrheit.\"",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-108.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-1bl5k3b",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Sachsen-Anhalt",
+   "titel": "Gartenreich Dessau-Wörlitz hat einen neuen Direktor",
+   "text": "Die Kulturstiftung Dessau-Wörlitz hat mit Jahresbeginn einen neuen Direktor. Der Kunsthistoriker Stefan Körner übernimmt das Amt vom Landes-Archäologen Harald Meller. Auf die neue Leitung des Gartenreichs warten große Herausforderungen.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/gartenreich-dessau-woerlitz-hat-einen-neuen-direktor-102.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-gjdbjx",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "US-Band",
+   "titel": "\"La Bamba\" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben",
+   "text": "Der durch den Hit \"La Bamba\" bekannte Musiker Louie Pérez ist im Alter von 73 Jahren gestorben.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/la-bamba-machte-sie-beruehmt-los-lobos-mitgruender-louie-p-rez-gestorben-112.html",
+   "stichworte": []
+  },
+  {
+   "id": "dlf-zar85b",
+   "quelle": "Deutschlandfunk",
+   "thema": "Nachrichten",
+   "kontext": "Wetter",
+   "titel": "Bewölkt und einzelne Schnee- und Regenschauer, 1 bis 7 Grad",
+   "text": "Das Wetter: Wechselnd bis stark bewölkt und einzelne Schnee-, Graupel- oder Regenschauer.Tagsüber nachlassender Wind. Höchstwerte 1 bis 7 Grad. Am morgigen Sonntag weiterhin wechselhaft mit Regen- und Schneeschauern, an den Alpen häufiger Schneefall. 0 bis 6 Grad.",
+   "datum": "2027-01-02T11:18:12.000Z",
+   "link": "https://www.deutschlandfunk.de/bewoelkt-und-einzelne-schnee-und-regenschauer-1-bis-7-grad-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1nkjivw",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Krieg in Nahost",
+   "titel": "Iran reagiert mit Gegenschlägen auf Bombardement",
+   "text": "In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagiert mit Gegenschlägen.",
+   "datum": "2027-01-02T11:14:38.575Z",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/usa-iran-angriffe-130.json",
+   "stichworte": [
+    "USA",
+    "Iran",
+    "Israel",
+    "Nahost"
+   ]
+  },
+  {
+   "id": "ts-1dbs3ws",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Nahost-Expertin Scheller",
+   "titel": "\"Keine klaren Ziele formuliert\"",
+   "text": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller.",
+   "datum": "2027-01-02T10:57:38.437Z",
+   "link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/angriffe-iran-interview-scheller-100.json",
+   "stichworte": [
+    "Iran",
+    "USA",
+    "Israel"
+   ]
+  },
+  {
+   "id": "zdf-wgppw7",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Politik",
+   "titel": "Angriff auf Iran: Offenbar US-Botschaft in Riad getroffen",
+   "text": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+   "datum": "2027-01-02T10:56:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1gqrb3i",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "20 Kilometer klassisch",
+   "titel": "Tour de Ski: Carl stürmt im Massenstart aufs Podest",
+   "text": "Victoria Carl hat den nächsten Erfolg im Langlauf eingefahren. Beim Massenstart über 20 Kilometer klassisch in Les Rousses wurde die 31-Jährige Dritte.",
+   "datum": "2027-01-02T10:45:00.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport/langlauf-tour-de-ski-victoria-carl-massenstart-podest-ergebnis-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-7wqf3f",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "ZDFheute live",
+   "titel": "Angriff auf Iran: Reporter und Experten ordnen ein",
+   "text": "Die USA und Israel haben erneut Iran angegriffen. Laut Eisenkot sollen die Angriffe Irans Atom- und Militärkapazitäten schwächen. Iran reagierte mit Gegenangriffen. ZDFheute live ordnet ein.",
+   "datum": "2027-01-02T10:44:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/angriff-iran-usa-video-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-6zcwi4",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Neue Angriffe",
+   "titel": "USA und Israel starten Großangriff auf Iran",
+   "text": "In der Nacht auf Samstag haben die USA und Israel erneut Iran angegriffen. Dabei haben die USA nach eigenen Angaben auch ihre größte konventionelle Bombe eingesetzt.",
+   "datum": "2027-01-02T10:40:00.000Z",
+   "link": "https://www.zdfheute.de/video/politik-iran-krieg-neue-angriffe-video-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-13y50pk",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "+++ Wintersport-Blog +++",
+   "titel": "Deutsche im ersten Riesenslalom-Lauf stark",
+   "text": "Beim Riesenslalom in Kranjska Gora liegen nach dem ersten Lauf drei Deutsche in den Top Elf. Geringe Zeit-Abstände sorgen für Hochspannung. Die Wintersport-News.",
+   "datum": "2027-01-02T10:40:00.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-140.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1hfjvfw",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Newsticker",
+   "titel": "Schlagzeilen",
+   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+   "datum": "2027-01-02T10:15:00.000Z",
+   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1r7x7xf",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Neue US-Angriffe auf Iran",
+   "titel": "\"Mutter aller Bomben\" im Einsatz - Druck auf Trump wächst",
+   "text": "Die USA und Israel greifen erneut Iran an, das US-Militär nutzt die \"Mutter aller Bomben\". Was die Waffe kann und was für Trump auf dem Spiel steht.",
+   "datum": "2027-01-02T10:08:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/usa-israel-iran-angriffe-bombe-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-18y58cl",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Ski Alpin, Biathlon, Skispringen",
+   "titel": "Ergebnisse und Weltcupstände",
+   "text": "Ski Alpin, Biathlon, Skispringen, Langlauf und Nordische Kombination im Liveticker mit Ergebnissen, Weltcupständen und dem Kalender.",
+   "datum": "2027-01-02T09:22:00.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport-news-ergebnisse-liveticker-zeitplan-aktuell-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1yg4jmt",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "Preisdeckel statt \"Tankrabatt\"",
+   "titel": "Koalitionspolitiker dämpfen Erwartungen",
+   "text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel.",
+   "datum": "2027-01-02T09:05:07.733Z",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.json",
+   "stichworte": [
+    "Spritpreise",
+    "Tankrabatt",
+    "Tankstellen",
+    "Benzin",
+    "Diesel"
+   ]
+  },
+  {
+   "id": "zdf-u8diqo",
+   "quelle": "ZDFheute",
+   "thema": "Nachrichten",
+   "kontext": "Wintersport live",
+   "titel": "Ski Alpin, Langlauf und Biathlon",
+   "text": "sportstudio live mit Biathlon Männer und Frauen in Pokljuka/Slowenien, Riesenslalom Männer in Kranjska Gora. Außerdem: Langlauf Frauen in Les Rousses/Frankreich.",
+   "datum": "2027-01-02T08:50:00.000Z",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
+   "stichworte": []
+  },
+  {
+   "id": "ts-1l4idr5",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Neue Führung im US-Kongress",
+   "titel": "Hakeem Jeffries schreibt Geschichte",
+   "text": "Der neue US-Kongress schreibt gleich Geschichte. Hakeem Jeffries wird als erster Schwarzer Sprecher des Repräsentantenhauses.",
+   "datum": "2027-01-02T08:26:12.874Z",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/amerika/usa-kongress-jeffries-100.json",
+   "stichworte": [
+    "USA",
+    "Kongress"
+   ]
+  },
+  {
+   "id": "ts-1coi7tf",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Explosionen in mehreren Landesteilen",
+   "titel": "USA und Israel greifen Iran an",
+   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet.",
+   "datum": "2027-01-02T08:24:55.034Z",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/asien/usa-iran-angriffe-128.json",
+   "stichworte": [
+    "Eilmeldung",
+    "Iran",
+    "USA",
+    "Israel",
+    "Nahost"
+   ]
+  },
+  {
+   "id": "ts-tzp9lm",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "Automatisierung",
+   "titel": "Robotersteuer: sinnvoll oder Innovationsbremse?",
+   "text": "Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Robotersteuer.",
+   "datum": "2027-01-02T07:59:46.270Z",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.json",
+   "stichworte": [
+    "KI",
+    "Roboter",
+    "Arbeitsmarkt",
+    "Steuern"
+   ]
+  },
+  {
+   "id": "zdf-177kv98",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Luftschläge von USA und Israel",
+   "titel": "Nach Angriffen: Teheran droht mit \"vernichtender Antwort\"",
+   "text": "Erstmals nach Monaten bombardieren die USA und Israel wieder massiv Ziele in Iran, darunter die Atomanlage Fordo. Irans Präsident Peseschkian droht mit Vergeltung.",
+   "datum": "2027-01-02T07:38:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-iqcgxl",
+   "quelle": "ZDFheute",
+   "thema": "Wirtschaft",
+   "kontext": "Duft als Milliardenmarkt",
+   "titel": "Wie bei Parfüms die Preise entstehen",
+   "text": "Die Deutschen geben jedes Jahr mehr Geld für Parfüm aus. Doch nur ein kleiner Teil davon fließt in den Duft an sich. Wohin der Großteil des Preises geht.",
+   "datum": "2027-01-02T07:23:00.000Z",
+   "link": "https://www.zdfheute.de/wirtschaft/parfuem-preis-duft-chanel-no-5-parfum-dupes-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "ts-14pux35",
+   "quelle": "tagesschau",
+   "thema": "Wirtschaft",
+   "kontext": "Steigende Lebenshaltungskosten",
+   "titel": "Altersarmut - für viele Türken ein Überlebenskampf",
+   "text": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht.",
+   "datum": "2027-01-02T07:02:27.354Z",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+   "details": "https://www.tagesschau.de/api2u/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.json",
+   "stichworte": [
+    "Türkei",
+    "Armut",
+    "Rente",
+    "Inflation"
+   ]
+  },
+  {
+   "id": "ts-157oqpy",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Wahljahr in Frankreich",
+   "titel": "Starke Vorbehalte gegen Deutschland und die EU",
+   "text": "Frankreich wählt im April einen neuen Präsidenten - für Deutschland und die EU dürfte sich viel ändern.",
+   "datum": "2027-01-02T06:19:38.287Z",
+   "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/frankreich-wahljahr-deutschland-eu-100.json",
+   "stichworte": [
+    "Frankreich",
+    "Le Pen",
+    "Mélenchon",
+    "Deutschland",
+    "EU"
+   ]
+  },
+  {
+   "id": "ts-t8fzer",
+   "quelle": "tagesschau",
+   "thema": "Inland",
+   "kontext": "Energiepolitik",
+   "titel": "Das ändert sich 2027 in der Klimapolitik",
+   "text": "Die Stromsteuer soll sinken, Solaranlagen werden doch weiter gefördert.",
+   "datum": "2027-01-02T06:15:52.036Z",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/klimapolitik-ausblick-2027-100.json",
+   "stichworte": [
+    "Energiepolitik",
+    "Klimawandel"
+   ]
+  },
+  {
+   "id": "zdf-d179u6",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Russische Drohnen- und Raketenangriffe",
+   "titel": "Ukraine: Erster Luftalarm nach Ende der Waffenruhe",
+   "text": "Kaum ist die Neujahrs-Waffenruhe abgelaufen, heulen in der Ukraine wieder die Sirenen. Kiew meldet Drohnen- und Raketenangriffe. Schon während der Feuerpause gab es Verstöße.",
+   "datum": "2027-01-02T06:12:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html",
    "stichworte": []
   },
   {
@@ -39,30 +575,89 @@
    "kontext": "Politik",
    "titel": "Aktuelles zum Krieg in der Ukraine",
    "text": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-   "datum": "2027-01-01T22:05:00.000Z",
+   "datum": "2027-01-02T06:12:00.000Z",
    "link": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
    "stichworte": []
   },
   {
-   "id": "zdf-wgppw7",
+   "id": "zdf-1pzsmu6",
    "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Politik",
-   "titel": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-   "text": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-   "datum": "2027-01-01T22:05:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "thema": "Panorama",
+   "kontext": "Wenn es Nacht wird in Nairobi",
+   "titel": "Lucy Ngonjiri kocht jede Nacht 600.000 Mittagessen",
+   "text": "In Nairobi trifft internationales Business auf Traditionen. Während in den Szenevierteln nachts der Champagner fließt, kochen Lucy Ngonjiri und ihr Team Mittagessen für bedürftige Schulkinder.",
+   "datum": "2027-01-02T06:00:00.000Z",
+   "link": "https://www.zdfheute.de/video/panorama-nairobi-megacity-nacht-video-100.html",
    "stichworte": []
   },
   {
-   "id": "dlf-ufpcil",
-   "quelle": "Deutschlandfunk",
+   "id": "ts-3j8c47",
+   "quelle": "tagesschau",
+   "thema": "Ausland",
+   "kontext": "Krieg gegen die Ukraine",
+   "titel": "Waffenruhe endet - Raketenalarm ausgelöst",
+   "text": "Seit heute Nacht ist die Waffenruhe zwischen Russland und Ukraine auch offiziell beendet.",
+   "datum": "2027-01-02T05:47:44.472Z",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+   "details": "https://www.tagesschau.de/api2u/ausland/europa/ukraine-waffenruhe-164.json",
+   "stichworte": [
+    "Krieg gegen die Ukraine",
+    "Ukraine Waffenruhe"
+   ]
+  },
+  {
+   "id": "zdf-swjrrw",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "ZDF-Reporter Ruda blickt zurück",
+   "titel": "\"Servus, Alex!\": Erinnerungen an Laura Dahlmeier",
+   "text": "Witzig, liebevoll und immer inspirierend: Ob mit frühen Gipfel-Videos oder kleinen Gesten - Laura Dahlmeier prägte ihr Umfeld. ZDF-Reporter Alexander Ruda erinnert sich.",
+   "datum": "2027-01-02T05:00:00.000Z",
+   "link": "https://www.zdfheute.de/sport/laura-dahlmeier-biathlon-erinnerungen-alexander-ruda-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-1gf103i",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Tödliches Bergunglück in Pakistan",
+   "titel": "Laura Dahlmeier: Was damals am Laila Peak geschah",
+   "text": "Im Juli 2025 verunglückte Laura Dahlmeier beim Bergsteigen in Pakistan tödlich. Was am Laila Peak geschah und warum ihre Bergung scheiterte.",
+   "datum": "2027-01-02T05:00:00.000Z",
+   "link": "https://www.zdfheute.de/sport/laura-dahlmeier-unglueck-laila-peak-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-yawuav",
+   "quelle": "ZDFheute",
+   "thema": "Sport",
+   "kontext": "Wellinger in Garmisch stark",
+   "titel": "Ein Windhauch Hoffnung für Deutschlands Krisen-Skispringer",
+   "text": "Der historischen Tournee-Auftaktpleite folgt beim windigen Neujahrsspringen ein Hoffnungsschimmer. Ein Youngster mit bekanntem Namen überrascht bei Deutschlands Skisprung-Männern.",
+   "datum": "2027-01-02T04:47:00.000Z",
+   "link": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-halbzeitbilanz-maenner-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-12oueum",
+   "quelle": "ZDFheute",
+   "thema": "Ausland",
+   "kontext": "Burnham warnte Trump vor Angriff",
+   "titel": "Großbritannien zieht Botschaftspersonal aus Iran ab",
+   "text": "Großbritannien hat sein Botschaftspersonal vorübergehend aus Teheran evakuiert. Der britische Premier Burnham hatte Trump offenbar noch vor einer Eskalation gewarnt.",
+   "datum": "2027-01-02T01:11:00.000Z",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-grossbritannien-botschaft-personal-abzug-usa-angriff-100.html",
+   "stichworte": []
+  },
+  {
+   "id": "zdf-6vsvw2",
+   "quelle": "ZDFheute",
    "thema": "Nachrichten",
-   "kontext": "Russlands Krieg",
-   "titel": "Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
-   "text": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-100.html",
+   "kontext": "Sport Dokus",
+   "titel": "Laura - Die Welt der Laura Dahlmeier",
+   "text": "Laura Dahlmeier wollte nie nur Siegerin sein. Die erfolgreiche Biathletin, Olympiasiegerin und Weltmeisterin wollte frei sein und ihr Leben selbst bestimmen.",
+   "datum": "2027-01-01T23:00:00.000Z",
+   "link": "https://www.zdf.de/video/portraits/laura---die-welt-der-laura-dahlmeier-movie-100/laura-die-welt-der-laura-dahlmeier-100",
    "stichworte": []
   },
   {
@@ -77,28 +672,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-17jjvmq",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Nach US-Angriff",
-   "titel": "Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
-   "text": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-z0dh6c",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Silvesternacht",
-   "titel": "Angriffe auf Einsatzkräfte: NRW-Innenminister Reul spricht von \"Silvester-Heckenschützen\"",
-   "text": "Nach der Silvesternacht gibt es erneut eine Diskussion über den Umgang mit Pyrotechnik. Nordrhein-Westfalens Innenminister Reul kritisierte Angriffe auf Einsatzkräfte. Der CDU-Politiker sprach wörtlich von Silvester-Heckenschützen.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/angriffe-auf-einsatzkraefte-nrw-innenminister-reul-spricht-von-silvester-heckenschuetzen-102.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-1s5g85x",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -110,39 +683,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-yuwll9",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Neujahrsansprachen",
-   "titel": "Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
-   "text": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er sich für 2027 Kooperation statt Konfrontation.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-4p8rp2",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "US-Band",
-   "titel": "\"La Bamba\" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben",
-   "text": "Der durch den Hit \"La Bamba\" bekannte Musiker Louie Pérez ist im Alter von 73 Jahren gestorben.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/la-bamba-machte-sie-beruehmt-los-lobos-mitgruender-louie-p-rez-gestorben-108.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-87hqgf",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Afrika",
-   "titel": "UNO begrüßt Vereinbarung zur humanitären Feuerpause im Kongo",
-   "text": "Die Vereinten Nationen haben die Vereinbarung für eine humanitäre Feuerpause in der Demokratischen Republik Kongo begrüßt.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/uno-begruesst-vereinbarung-zur-humanitaeren-feuerpause-im-kongo-100.html",
-   "stichworte": []
-  },
-  {
    "id": "dlf-10656x2",
    "quelle": "Deutschlandfunk",
    "thema": "Nachrichten",
@@ -151,17 +691,6 @@
    "text": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
    "datum": "2027-01-01T21:38:32.000Z",
    "link": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-19vv9pc",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Automarkt",
-   "titel": "Norweger kaufen immer mehr chinesische E-Autos - Marktanteil bei Neuwagen mehr als 20 Prozent",
-   "text": "In Norwegen ist im vergangenen Jahr rund jeder fünfte verkaufte Neuwagen von chinesischen Herstellern produziert worden.",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/norweger-kaufen-immer-mehr-chinesische-e-autos-marktanteil-bei-neuwagen-mehr-als-20-prozent-102.html",
    "stichworte": []
   },
   {
@@ -184,17 +713,6 @@
    "text": "Zum Jahresbeginn sind gleich mehrere Neuerungen im Rentensystem in Kraft getreten.",
    "datum": "2027-01-01T21:38:32.000Z",
    "link": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1nab7y4",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Schweiz",
-   "titel": "Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
-   "text": "In der Schweiz ist der Opfer der Brandkatastrophe in Crans-Montana vor einem Jahr gedacht worden. Bundespräsident Cassis sicherte in seiner Ansprache weitere Aufklärung zu. An die Hinterbliebenen und Überlebenden gewandt, sagte er wörtlich: \"Sie haben ein Recht auf Wahrheit.\"",
-   "datum": "2027-01-01T21:38:32.000Z",
-   "link": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-100.html",
    "stichworte": []
   },
   {
@@ -550,17 +1068,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-12oueum",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Spekulationen über erneuten US-Angriff",
-   "titel": "Großbritannien zieht Botschaftspersonal aus Iran ab",
-   "text": "Großbritannien hat sein Botschaftspersonal vorübergehend aus Teheran evakuiert. Ähnlich hatte London bereits Anfang 2026 vor Beginn der US-israelischen Angriffe auf Iran reagiert.",
-   "datum": "2027-01-01T21:19:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/iran-grossbritannien-botschaft-personal-abzug-usa-angriff-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-g0hn1a",
    "quelle": "ZDFheute",
    "thema": "Panorama",
@@ -575,8 +1082,8 @@
    "id": "zdf-axaqsj",
    "quelle": "ZDFheute",
    "thema": "Ausland",
-   "kontext": "Trotz Waffenruhe im Gazastreifen",
-   "titel": "Zivilschutz meldet viele Tote bei israelischen Angriffen",
+   "kontext": "Trotz Waffenruhe",
+   "titel": "Gazastreifen: Offenbar viele Tote nach israelischen Angriffen",
    "text": "Trotz der im Gazastreifen geltenden Waffenruhe sind bei israelischen Angriffen offenbar zahlreiche Menschen getötet worden. Israels Militär spricht von Angriffen auf Terroristen.",
    "datum": "2027-01-01T20:28:00.000Z",
    "link": "https://www.zdfheute.de/politik/ausland/gazastreifen-tote-angriffe-israel-nahost-100.html",
@@ -713,8 +1220,8 @@
    "quelle": "ZDFheute",
    "thema": "Panorama",
    "kontext": "Star aus \"Marty Supreme\" und \"Dune\"",
-   "titel": "Timothée Chalamet: Nachwuchstalent mit Kontroversen",
-   "text": "Timothée Chalamet gilt als einer der bekanntesten Schauspieler seiner Generation. Doch das Image des \"Dune\"-Stars leidet unter seiner Aussage über Opern.",
+   "titel": "Timothée Chalamet: Vom Indie-Liebling zum Superstar",
+   "text": "Timothée Chalamet gilt als einer der bekanntesten Schauspieler seiner Generation. Zuletzt sorgte der \"Dune\"-Star allerdings mit Aussagen über Opern und Ballett für Diskussionen.",
    "datum": "2027-01-01T17:00:00.000Z",
    "link": "https://www.zdfheute.de/panorama/prominente/timothee-chalamet-dune-hollywood-karriere-100.html",
    "stichworte": []
@@ -958,138 +1465,6 @@
    "stichworte": []
   },
   {
-   "id": "dlf-1l9ijia",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Jahreswechsel",
-   "titel": "Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
-   "text": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-23ksks",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wetterdienste",
-   "titel": "Unwetterwarnungen für Süddeutschland - Sturmtief \"Eric\" in Frankreich und der Schweiz",
-   "text": "Der Deutsche Wetterdienst warnt in Baden-Württemberg und Bayern vor orkanartigen Windböen im Laufe des Tages.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/unwetterwarnungen-fuer-sueddeutschland-sturmtief-eric-in-frankreich-und-der-schweiz-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1mo5poi",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Skispringen",
-   "titel": "Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen",
-   "text": "In Garmisch-Partenkirchen findet heute das Neujahrsspringen der Vierschanzentournee der Männer statt. Erstmals wird der Wettbewerb unter Flutlicht ausgetragen. Der Auftakt ist wegen der erwarteten Zunahme des Windes kurzfristig vorverlegt worden.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/neujahrsspringen-der-vierschanzentournee-in-garmisch-partenkirchen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1pvz7lz",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Gazastreifen",
-   "titel": "Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
-   "text": "Bei israelischen Angriffen im Gazastreifen sind mindestens zehn Menschen getötet worden.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-2tbv01",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Silvester-Demos",
-   "titel": "Gen Z-Proteste in mehreren Städten",
-   "text": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben. In Leipzig beteiligten sich nach Angaben der Polizei knapp 1.000 Menschen an einer \"Gen Z\"-Demonstration. In Hamburg zogen mehr als tausend junge Menschen von den Landungsbrücken in Richtung Schanzenviertel.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-12qdfbl",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Ukraine-Krieg",
-   "titel": "Waffenruhe zum Jahreswechsel endet am Abend",
-   "text": "Im Ukraine-Krieg endet am Abend die Waffenruhe zum Jahreswechsel. Beide Seiten warfen sich wiederholt Verstöße vor. Der ukrainische Generalstab erklärte, es seien unter anderem mehr als 5.000 Angriffe mit Drohnen und Artillerie registriert worden. Mindestens sechs Zivilisten seien getötet worden.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1lknrgs",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Handelsstreit",
-   "titel": "China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
-   "text": "Im Handelsstreit mit den USA hat China Gegenmaßnahmen angekündigt.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-12tm1ty",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Deutschland",
-   "titel": "Rente, Gesundheit, Pflege: Sozialverband mahnt Tempo bei Reformen an",
-   "text": "Der Sozialverband Deutschland hat die Bundesregierung aufgefordert, die angekündigten Reformen im neuen Jahr zügig umzusetzen.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/rente-gesundheit-pflege-sozialverband-mahnt-tempo-bei-reformen-an-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1u86n4i",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Zollstreit",
-   "titel": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-   "text": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1ss35sc",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Vatikan",
-   "titel": "Papst ruft zum Jahresende zu Perspektivwechsel auf",
-   "text": "Papst Leo XIV. hat zum Jahresende zu einem Perspektivwechsel aufgerufen.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/papst-ruft-zum-jahresende-zu-perspektivwechsel-auf-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-18cukqk",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Medienberichte",
-   "titel": "\"Jerks\"- und \"Oh Hell\"-Autor Johannes Boss im Alter von 43 Jahren gestorben",
-   "text": "Der deutsche Drehbuchautor und Fernsehproduzent Johannes Boss ist tot. Medienberichten zufolge starb er bereits vor Weihnachten im Alter von 43 Jahren.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/jerks-und-oh-hell-autor-johannes-boss-im-alter-von-43-jahren-gestorben-106.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-1p5jffc",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Wetter",
-   "titel": "Regen, Schneeregen oder Schnee, 3 bis 10 Grad",
-   "text": "Das Wetter: Im Tagesverlauf von Westen aufkommende Schnee- oder Regenschauern. Im Bergland mitunter kräftige Schneefälle, vor allem in Thüringen. Im Süden verbreitet Sturmböen. Es gelten jeweils Unwetterwarnungen ab dem Nachmittag oder Abend. Höchstwerte 3 bis 10 Grad.",
-   "datum": "2027-01-01T12:35:11.000Z",
-   "link": "https://www.deutschlandfunk.de/regen-schneeregen-oder-schnee-3-bis-10-grad-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-1k4dloi",
    "quelle": "ZDFheute",
    "thema": "Nachrichten",
@@ -1186,17 +1561,6 @@
    ]
   },
   {
-   "id": "zdf-18y58cl",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Wintersport im Liveticker",
-   "titel": "Ergebnisse und Weltcupstände",
-   "text": "Ski Alpin, Biathlon, Skispringen, Langlauf und Nordische Kombination im Liveticker mit Ergebnissen, Weltcupständen und dem Kalender.",
-   "datum": "2027-01-01T11:15:00.000Z",
-   "link": "https://www.zdfheute.de/sport/wintersport-news-ergebnisse-liveticker-zeitplan-aktuell-100.html",
-   "stichworte": []
-  },
-  {
    "id": "zdf-1yra5t3",
    "quelle": "ZDFheute",
    "thema": "Ausland",
@@ -1216,17 +1580,6 @@
    "text": "Seit 25 Jahren ist der Euro das Zahlungsmittel für mehr als 300 Millionen Menschen in Europa. Warum die EU-Währung Euro trotz Kritik für viele ein Stabilitätsanker ist.",
    "datum": "2027-01-01T11:03:00.000Z",
    "link": "https://www.zdfheute.de/wirtschaft/euro-bargeld-25-jahre-euro-gemeinschaftswaehrung-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1hfjvfw",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Newsticker",
-   "titel": "Schlagzeilen",
-   "text": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-   "datum": "2027-01-01T10:49:00.000Z",
-   "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
    "stichworte": []
   },
   {
@@ -1486,50 +1839,6 @@
    "stichworte": []
   },
   {
-   "id": "zdf-189x6wl",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Frohes neues Jahr!",
-   "titel": "Wie klingt ein Feuerwerk?",
-   "text": "Das neue Jahr hat begonnen. Zu diesem Anlass haben einige unserer Kolleginnen und Kollegen auf kreative Weise ein Feuerwerk imitiert. Wir wünschen ein frohes neues Jahr 2027!",
-   "datum": "2026-12-31T23:05:00.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-feuerwerk-neujahr-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-eh3p0j",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "USA",
-   "titel": "Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
-   "text": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
-   "datum": "2026-12-31T21:32:45.000Z",
-   "link": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-edsvcc",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Silvester",
-   "titel": "Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
-   "text": "Am Brandenburger Tor in Berlin hat die große Silvesterparty begonnen. Die Veranstalter rechneten mit rund 25.000 Besuchern. Gefeiert wird unter dem Motto \"Yeah 2027\", unter anderem mit Loveparade-Gründer Dr. Motte.",
-   "datum": "2026-12-31T21:32:45.000Z",
-   "link": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "dlf-t1gbat",
-   "quelle": "Deutschlandfunk",
-   "thema": "Nachrichten",
-   "kontext": "Neujahrsansprache",
-   "titel": "Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
-   "text": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache.",
-   "datum": "2026-12-31T21:32:45.000Z",
-   "link": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-6bbkoj",
    "quelle": "tagesschau",
    "thema": "Ausland",
@@ -1544,83 +1853,6 @@
     "Kaschmir",
     "Lawinenunglück"
    ]
-  },
-  {
-   "id": "zdf-3m3tla",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": null,
-   "titel": "Viele Tote bei Busunglück in der Türkei",
-   "text": "Im Osten der Türkei sind bei einem Busunglück 23 Menschen gestorben und 25 verletzt worden.",
-   "datum": "2026-12-31T19:01:19.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-2z6vb7",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Shootingstar im Skispringen",
-   "titel": "Anna-Fay Scharfenberg: Aus dem Windkanal aufs Tournee-Podest",
-   "text": "Erst im November rückt Anna-Fay Scharfenberg in den Weltcup - und springt bei der Vierschanzentournee in Garmisch sensationell auf Platz drei. Dahinter steckt ein kleines Detail.",
-   "datum": "2026-12-31T18:59:00.000Z",
-   "link": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-bsqcv8",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Großbritannien",
-   "titel": "Familie hielt 84 verwahrloste Hunde",
-   "text": "Polizisten hatten vergangenes Jahr in einem Haus in Großbritannien Dutzende verwahrloste Hunde und zwei Katzen entdeckt. Jetzt fielen die Urteile.",
-   "datum": "2026-12-31T18:24:00.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-grossbritannien-hunde-verwahrlosung-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-3lnefu",
-   "quelle": "ZDFheute",
-   "thema": "Nachrichten",
-   "kontext": "Rente",
-   "titel": "Das ändert sich 2027 bei der Altersvorsorge",
-   "text": "Im neuen Jahr ändert sich einiges bei der Rente: Statt des auslaufenden Riester-Modells fördert der Staat künftig Aktiendepots für die private Altersvorsorge.",
-   "datum": "2026-12-31T18:00:00.000Z",
-   "link": "https://www.zdfheute.de/video/heute-nachrichten/altersvorsorge-depot-reform-video-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1jqphrd",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Neujahr in Australien",
-   "titel": "Sydney lässt es krachen und begrüßt 2027",
-   "text": "Während Deutschland noch auf den Jahreswechsel wartet, hat 2027 in der Südsee, Asien und in Australien bereits begonnen.",
-   "datum": "2026-12-31T17:58:00.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-sydyney-neujahr-feuerwerk-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1u6uru2",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Skisprung-Newcomerin",
-   "titel": "Furioser Sprung: Skispringerin jubelt über Podestplatz",
-   "text": "Anna-Fay Scharfenberg jubelt nach ihrem zweiten Sprung bei der Vierschanzentournee in Garmisch-Partenkirchen. Da weiß sie noch gar nicht, dass es sie bis aufs Podest gehen wird.",
-   "datum": "2026-12-31T17:49:15.000Z",
-   "link": "https://www.zdfheute.de/sport/video/scharfenberg-104.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-1srutbf",
-   "quelle": "ZDFheute",
-   "thema": "Ausland",
-   "kontext": "Die Midterms als Wendepunkt",
-   "titel": "2026: Das Jahr, in dem Trump an Grenzen stieß",
-   "text": "Von Venezuela über Iran bis Kuba: Trump demonstriert militärische Macht. Doch zu Hause wächst der Widerstand. Eine Bilanz seines zweiten Amtsjahres und ein Ausblick auf 2027.",
-   "datum": "2026-12-31T17:14:00.000Z",
-   "link": "https://www.zdfheute.de/politik/ausland/trump-bilanz-epstein-midterms-kuba-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1mxwy02",
@@ -1653,17 +1885,6 @@
     "Silvester",
     "2027"
    ]
-  },
-  {
-   "id": "zdf-q7tz9x",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "+++ Wintersport-Blog +++",
-   "titel": "Acht DSV-Adler für Neujahrsspringen qualifziert",
-   "text": "Acht von neun deutschen Skispringern haben sich für das Neujahrsspringen qualifiziert. Die Wintersport-News.",
-   "datum": "2026-12-31T17:02:00.000Z",
-   "link": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-132.html",
-   "stichworte": []
   },
   {
    "id": "ts-ue6xpi",
@@ -1702,17 +1923,6 @@
    ]
   },
   {
-   "id": "zdf-12zfs7w",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Schwere Schneefälle in Indien",
-   "titel": "Dutzende Tote nach Lawinenunglück in Kaschmir",
-   "text": "In Kaschmir hat eine Lawine ein ganzes Dorf verschüttet. Mindestens 31 Menschen sind gestorben, weitere werden vermisst. In der Region schneit es seit Tagen heftig.",
-   "datum": "2026-12-31T15:48:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/kaschmir-lawine-mehrere-tote-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-17pbsbm",
    "quelle": "tagesschau",
    "thema": "Wirtschaft",
@@ -1731,17 +1941,6 @@
    ]
   },
   {
-   "id": "zdf-16p5e38",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Region Kaschmir",
-   "titel": "Dutzende Tote bei Lawinenunglück in Indien",
-   "text": "Im indischen Teil der Region Kaschmir sind bei einem Lawinenunglück dutzende Menschen ums Leben gekommen.",
-   "datum": "2026-12-31T15:37:00.000Z",
-   "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html",
-   "stichworte": []
-  },
-  {
    "id": "ts-vh3l97",
    "quelle": "tagesschau",
    "thema": "Inland",
@@ -1754,39 +1953,6 @@
    "stichworte": [
     "Jahresrückblick"
    ]
-  },
-  {
-   "id": "zdf-15q4947",
-   "quelle": "ZDFheute",
-   "thema": "Sport",
-   "kontext": "Vierschanzentournee in Garmisch",
-   "titel": "Scharfenberg sensationell auf Podest, Sieg geht an Strøm",
-   "text": "Die junge Deutsche Anna-Fay Scharfenberg ist bei der Vierschanzentournee überraschend aufs Podest in Garmisch-Partenkirchen gesprungen. Den Tagessieg holte die Norwegerin Strøm.",
-   "datum": "2026-12-31T15:13:00.000Z",
-   "link": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-garmisch-partenkirchen-scharfenberg-reisch-freitag-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-5pmd2o",
-   "quelle": "ZDFheute",
-   "thema": "Inland",
-   "kontext": "Hammer des Jahres",
-   "titel": "Bürokratie und Behördenstreit: Was 2026 für Aufregung sorgte",
-   "text": "Bußgeld für Bierbänke, absurder Ampelstreit, Farb-Vorschrift für Garagentore: Welcher Fall ist der größte Aufreger 2026?",
-   "datum": "2026-12-31T14:28:00.000Z",
-   "link": "https://www.zdfheute.de/politik/deutschland/buerokratie-behoerde-amt-streit-garagentor-ampel-biertischgarnitur-100.html",
-   "stichworte": []
-  },
-  {
-   "id": "zdf-16espge",
-   "quelle": "ZDFheute",
-   "thema": "Panorama",
-   "kontext": "Optimistischer Rückblick aufs Jahr 2026",
-   "titel": "Wovon es nächstes Jahr gerne mehr geben darf - echt jetzt",
-   "text": "Dass 2026 ein großartiges Jahr war, werden viele für übertrieben halten. Mindestens. Aber war deshalb alles schlecht? Auch nicht. Manches machte Freude - man muss es nur erkennen.",
-   "datum": "2026-12-31T14:26:00.000Z",
-   "link": "https://www.zdfheute.de/panorama/jahresrueckblick-2026-positives-mut-klopp-jugend-raumfahrt-100.html",
-   "stichworte": []
   },
   {
    "id": "ts-1u9hsip",
@@ -1830,163 +1996,6 @@
    "stichworte": [
     "Bus",
     "Türkei"
-   ]
-  },
-  {
-   "id": "ts-shi5ot",
-   "quelle": "tagesschau",
-   "thema": "Wirtschaft",
-   "kontext": "Schwer statt spritzig",
-   "titel": "Wie der Klimawandel den Sekt gefährdet",
-   "text": "Der Klimawandel erschwert die Sektproduktion. Wie Hersteller reagieren.",
-   "datum": "2026-12-31T11:55:13.279Z",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
-   "details": "https://www.tagesschau.de/api2u/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.json",
-   "stichworte": [
-    "Klimawandel",
-    "Sekt",
-    "Getränke",
-    "Landwirtschaft"
-   ]
-  },
-  {
-   "id": "ts-1fe6oih",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Ukraine und Russland",
-   "titel": "Bislang größter Gefangenenaustausch abgeschlossen",
-   "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen.",
-   "datum": "2026-12-31T11:11:31.253Z",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/ukraine-russland-gefangenenaustausch-136.json",
-   "stichworte": [
-    "Ukraine",
-    "Russland"
-   ]
-  },
-  {
-   "id": "ts-cu4be8",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Suchtprävention",
-   "titel": "Mehr Steuern, weniger Alkohol?",
-   "text": "Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie?",
-   "datum": "2026-12-31T10:18:28.929Z",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/innenpolitik/bundesregierung-alkohol-praevention-100.json",
-   "stichworte": [
-    "Alkohol",
-    "Steuer"
-   ]
-  },
-  {
-   "id": "ts-33047u",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "UNIFIL-Einsatz im Libanon",
-   "titel": "Blauhelm-Mission endet, die Spannungen wachsen",
-   "text": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht.",
-   "datum": "2026-12-31T09:58:44.521Z",
-   "link": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/asien/libanon-ende-unifil-100.json",
-   "stichworte": [
-    "Libanon",
-    "UNIFIL",
-    "Israel"
-   ]
-  },
-  {
-   "id": "ts-v1oy3j",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Massive Kritik aus Peking",
-   "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
-   "text": "China protestiert scharf und wirft den USA Protektionismus vor.",
-   "datum": "2026-12-31T09:39:06.320Z",
-   "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/asien/china-usa-automobile-100.json",
-   "stichworte": [
-    "USA",
-    "China",
-    "Autobranche"
-   ]
-  },
-  {
-   "id": "ts-tbbk68",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Ein Jahr nach Brand von Crans-Montana",
-   "titel": "Schritt für Schritt zurück ins Leben",
-   "text": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche.",
-   "datum": "2026-12-31T09:01:51.192Z",
-   "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.json",
-   "stichworte": [
-    "Schweiz",
-    "Crans-Montana",
-    "Silvester"
-   ]
-  },
-  {
-   "id": "ts-1y4plac",
-   "quelle": "tagesschau",
-   "thema": "Inland",
-   "kontext": "Vorbereitungen für Silvester",
-   "titel": "Partys, Demos und viel Polizei",
-   "text": "Silvester bedeutet für Polizei und Rettungskräfte eine arbeitsreiche Nacht.",
-   "datum": "2026-12-31T07:46:08.994Z",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-   "details": "https://www.tagesschau.de/api2u/inland/gesellschaft/silvester-vorbereitungen-100.json",
-   "stichworte": [
-    "Silvester",
-    "Polizei",
-    "Jahreswechsel"
-   ]
-  },
-  {
-   "id": "ts-1m73cl1",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Argentinien nach drei Jahren Milei",
-   "titel": "Ein Land der zwei Geschwindigkeiten",
-   "text": "Argentiniens \"Anarcho-Kapitalist\" Milei will bei der Präsidentschaftswahl im Oktober erneut kandidieren.",
-   "datum": "2026-12-31T07:32:48.856Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/milei-argentinien-100.json",
-   "stichworte": [
-    "Argentinien",
-    "Milei"
-   ]
-  },
-  {
-   "id": "ts-83rjoc",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Silvesterfeier in New York",
-   "titel": "\"Es ist ein magischer Moment\"",
-   "text": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab.",
-   "datum": "2026-12-31T04:25:46.704Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/neujahr-ball-drop-new-york-100.json",
-   "stichworte": [
-    "Neujahr",
-    "Silvester",
-    "New York"
-   ]
-  },
-  {
-   "id": "ts-cawxc1",
-   "quelle": "tagesschau",
-   "thema": "Ausland",
-   "kontext": "Nach US-Angriff auf Kuba",
-   "titel": "Das Verhandlungskalkül mit dem Kapital",
-   "text": "Die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen.",
-   "datum": "2026-12-31T04:10:29.997Z",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
-   "details": "https://www.tagesschau.de/api2u/ausland/amerika/kuba-usa-gespraeche-100.json",
-   "stichworte": [
-    "Kuba",
-    "USA"
    ]
   }
  ]
